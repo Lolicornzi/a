@@ -14834,7 +14834,7 @@
    "option_d": "Z, Y, X",
    "answer": "A",
    "explanation": "",
-   "image": "fig_06_michaelis_menten_inhibitors.png",
+   "image": "fig_06b_mm_xyz.png",
    "alt": "Michaelis-Menten curves for normal, competitive, and non-competitive inhibition"
   },
   {
@@ -15346,14 +15346,14 @@
    "alt": "Absorption Spectrum of Pigments I, II, III"
   },
   {
-   "question": "An absorption spectrum of photosynthetic pigments is shown. Which pigments correspond to the three curves?",
+   "question": "An absorption spectrum of photosynthetic pigments I, II and III is shown. Which pigments correspond to curves I, II and III?",
    "option_a": "Carotenoids, Chl a, Chl b",
    "option_b": "Carotenoids, Chl b, Chl a",
    "option_c": "Chl a, Chl b, Carotenoids",
    "option_d": "Chl b, Carotenoids, Chl a",
    "answer": "C",
    "explanation": "",
-   "image": "fig_08_absorption_spectrum.png",
+   "image": "fig_08b_absorption_I_II_III.png",
    "alt": "Absorption spectrum of chlorophyll a, chlorophyll b, and carotenoids"
   },
   {
@@ -15507,7 +15507,7 @@
    "option_d": "Chlorophyll b Carotenoids Chlorophyll a",
    "answer": "C",
    "explanation": "",
-   "image": "fig_08_absorption_spectrum.png",
+   "image": "fig_08b_absorption_I_II_III.png",
    "alt": "Absorption spectrum of chlorophyll a, chlorophyll b, and carotenoids"
   },
   {
