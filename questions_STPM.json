@@ -14816,15 +14816,15 @@
    "alt": "Sem 1 Chapter 5 (2022 Q8)"
   },
   {
-   "question": "What is used to determine the Km value of an enzyme from the Lineweaver-Burk plot?",
-   "option_a": "The intercept on the x-axis",
-   "option_b": "The intercept on the y-axis",
-   "option_c": "The reciprocal of the intercept on the x-axis",
-   "option_d": "The reciprocal of the intercept on the y-axis",
+   "question": "Point P on the Lineweaver-Burk plot is where the line cuts the x-axis, and Q is where it cuts the y-axis. What is used to determine the Km value of the enzyme?",
+   "option_a": "The intercept on the x-axis (P)",
+   "option_b": "The intercept on the y-axis (Q)",
+   "option_c": "The reciprocal of the intercept on the x-axis (P)",
+   "option_d": "The reciprocal of the intercept on the y-axis (Q)",
    "answer": "C",
-   "explanation": "",
-   "image": "fig_07_lineweaver_burk_inhibitors.png",
-   "alt": "Lineweaver-Burk plot showing x-intercept (-1/Km) and y-intercept (1/Vmax)"
+   "explanation": "The x-intercept equals -1/Km, so Km is the negative reciprocal of that intercept. The y-intercept gives 1/Vmax.",
+   "image": "fig_07c_lb_single.png",
+   "alt": "Lineweaver-Burk line with P marked on the x-axis and Q on the y-axis."
   },
   {
    "question": "Based on the Michaelis-Menten graph showing curves X, Y and Z, which combination is true for Without inhibitor, Competitive inhibitor, and Non-competitive inhibitor?",
@@ -14845,8 +14845,8 @@
    "option_d": "Lower slope",
    "answer": "A",
    "explanation": "",
-   "image": "fig_07_lineweaver_burk_inhibitors.png",
-   "alt": "Lineweaver-Burk plots comparing competitive and non-competitive inhibition"
+   "image": "",
+   "alt": ""
   },
   {
    "question": "Which statement is true of non-competitive inhibitor?",
@@ -15124,15 +15124,15 @@
    "alt": ""
   },
   {
-   "question": "The graph below shows Lineweaver-Burk plot of a reaction which is catalysed by an enzyme with and without of substance X. With substance X Without substance X Substance X is",
+   "question": "The graph below shows the Lineweaver-Burk plot of a reaction catalysed by an enzyme with and without substance X. Substance X is",
    "option_a": "an enzyme cofactor",
    "option_b": "a metabolic poison",
    "option_c": "a competitive inhibitor",
    "option_d": "a non-competitive inhibitor",
    "answer": "C",
-   "explanation": "",
-   "image": "fig_07_lineweaver_burk_inhibitors.png",
-   "alt": "Lineweaver-Burk plots comparing competitive and non-competitive inhibition"
+   "explanation": "Both lines have the same y-intercept (1/Vmax is unchanged) but the line with X is steeper and its x-intercept (-1/Km) is closer to zero, so Km increases. Vmax unchanged with higher Km is competitive inhibition.",
+   "image": "fig_07b_lb_substance_x.png",
+   "alt": "Lineweaver-Burk plot: both lines meet on the y-axis at the same 1/V value, and the line with substance X is steeper and cuts the x-axis closer to the origin."
   },
   {
    "question": "Penicillin blocks the formation of bacterial wall by mimicking substrate for the enzyme transpeptidase. Which is true of penicillin?",
