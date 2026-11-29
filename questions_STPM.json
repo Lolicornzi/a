@@ -8374,10 +8374,10 @@
    "question": "Which is not the main abiotic factor to determine the distribution of communities in a deep fresh water lake?",
    "option_a": "The depth of water",
    "option_b": "The degree of light penetration",
-   "option_c": "The degree of light penetration",
+   "option_c": "The concentration of dissolved oxygen",
    "option_d": "The sedimentation rate",
    "answer": "D",
-   "explanation": ""
+   "explanation": "Depth, light penetration and dissolved oxygen are the main abiotic factors that shape communities in a deep lake. Sedimentation rate is not a main one."
   },
   {
    "question": "Which is the available form of chemical element to producers in sulphur cycle?",
@@ -8667,9 +8667,9 @@
    "option_a": "euploidy",
    "option_b": "aneuploidy",
    "option_c": "allopolyploidy",
-   "option_d": "allopolyploidy",
+   "option_d": "autopolyploidy",
    "answer": "B",
-   "explanation": ""
+   "explanation": "Klinefelter syndrome (XXY, 47 chromosomes) is a gain of one chromosome, which is aneuploidy."
   },
   {
    "question": "The diagram below shows the structure of chromosome which has undergone mutation. What type of mutation is shown above?",
@@ -9281,13 +9281,13 @@
    "explanation": ""
   },
   {
-   "question": "The function of enzymes used in recombinant DNA technology are given in the table below. Function of enzyme Enzyme L: Produce DNA fragment I. DNA polymerase M: Copy DNA Sequence II. Reverse transcriptase N: Produce cDNA III. Restriction endonuclease Which functions of enzyme correspond correctly to their enzymes? I II III",
+   "question": "The functions and enzymes used in recombinant DNA technology are listed. Which functions correspond correctly to their enzymes?\n| Function | Enzyme |\n| L: Produce DNA fragment | I. DNA polymerase |\n| M: Copy DNA sequence | II. Reverse transcriptase |\n| N: Produce cDNA | III. Restriction endonuclease |",
    "option_a": "I: L; II: M; III: N",
    "option_b": "I: L; II: N; III: M",
    "option_c": "I: M; II: N; III: L",
    "option_d": "I: M; II: L; III: N",
    "answer": "C",
-   "explanation": ""
+   "explanation": "Restriction endonuclease cuts DNA to produce fragments (L, III). DNA polymerase copies a DNA sequence (M, I). Reverse transcriptase makes cDNA from mRNA (N, II)."
   },
   {
    "question": "Which is not true about cDNA library?",
@@ -14185,13 +14185,13 @@
    "alt": ""
   },
   {
-   "question": "The result of an analysis of rat's DNA of the relative amount of four nitrogenous bases are shown in the table below (Pyrimidine: Thymine 29.3%, P 19.8%; Purine: Q 20.4%, R 30.5%). What are P, Q and R?",
+   "question": "The result of an analysis of rat's DNA for the relative amount of four nitrogenous bases is shown below. What are P, Q and R?\n| Type | Base | Amount (%) |\n| Pyrimidine | Thymine | 29.3 |\n| Pyrimidine | P | 19.8 |\n| Purine | Q | 20.4 |\n| Purine | R | 30.5 |",
    "option_a": "P: Cytosine, Q: Adenine, R: Guanine",
    "option_b": "P: Cytosine, Q: Guanine, R: Adenine",
    "option_c": "P: Guanine, Q: Cytosine, R: Adenine",
    "option_d": "P: Guanine, Q: Adenine, R: Cytosine",
    "answer": "B",
-   "explanation": "",
+   "explanation": "Thymine pairs with adenine, so adenine is also about 30% (R). Cytosine pairs with guanine, so P and Q are the ~20% bases: P is the pyrimidine cytosine and Q is the purine guanine.",
    "image": "",
    "alt": ""
   },
@@ -15341,9 +15341,9 @@
    "option_c": "Chl a: II, Chl b: I, Carotenoid: III",
    "option_d": "Chl a: III, Chl b: II, Carotenoid: I",
    "answer": "A",
-   "explanation": "",
-   "image": "bio_sem1_07_Q5.png",
-   "alt": "Absorption Spectrum of Pigments I, II, III"
+   "explanation": "Chlorophyll a peaks near 430 and 665 nm (I). Chlorophyll b peaks near 455 and 645 nm (II). Carotenoids absorb only blue-green light, about 450–500 nm (III).",
+   "image": "fig_08b_absorption_I_II_III.png",
+   "alt": "Absorption spectrum of three pigments I, II and III"
   },
   {
    "question": "An absorption spectrum of photosynthetic pigments I, II and III is shown. Which pigments correspond to curves I, II and III?",
@@ -16177,9 +16177,9 @@
    "option_a": "I and II",
    "option_b": "I and IV",
    "option_c": "II and III",
-   "option_d": "III and IV",
+   "option_d": "II, III and IV",
    "answer": "D",
-   "explanation": "",
+   "explanation": "Prokaryotes divide by binary fission (not mitosis); they lack centrioles and 80S ribosomes (they have 70S), have peptidoglycan walls, and have simple flagella without 9+2 microtubules.",
    "image": "",
    "alt": ""
   },
@@ -16747,13 +16747,13 @@
    "alt": ""
   },
   {
-   "question": "Which of the following statements are true about respiration?",
-   "option_a": "The Krebs cycle involves decarboxylation and dehydrogenation.",
-   "option_b": "Glycolysis causes the removal of hydrogen from substrate.",
-   "option_c": "In the electron transport system, oxygen is reduced to water.",
-   "option_d": "During the conversion of pyruvic acid to acetyl coenzyme A. CO2 is released and NADH is formed.",
+   "question": "Which of the following statements is true about respiration?",
+   "option_a": "The Krebs cycle involves only decarboxylation and no dehydrogenation.",
+   "option_b": "Glycolysis requires oxygen to remove hydrogen from the substrate.",
+   "option_c": "In the electron transport system, oxygen is oxidised to water.",
+   "option_d": "During the conversion of pyruvic acid to acetyl coenzyme A, CO2 is released and NADH is formed.",
    "answer": "D",
-   "explanation": "",
+   "explanation": "The link reaction decarboxylates pyruvate (CO2 released) and reduces NAD+ to NADH. The Krebs cycle has both decarboxylation and dehydrogenation, glycolysis needs no oxygen, and oxygen is reduced (not oxidised) to water.",
    "image": "",
    "alt": ""
   },
