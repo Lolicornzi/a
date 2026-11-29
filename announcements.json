@@ -1,5 +1,12 @@
 [
  {
+  "id": "2026-11-29-review",
+  "date": "2026-11-29",
+  "icon": "↩️",
+  "title": "See the answer, review the last question",
+  "body": "After a wrong answer, drag the feedback bar down (or tap its handle) to see the options with the correct one highlighted. Tap ↩ Previous next to the question number to look back at earlier questions in the lesson."
+ },
+ {
   "id": "2026-11-29-draw",
   "date": "2026-11-29",
   "icon": "✏️",
