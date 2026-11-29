@@ -1950,8 +1950,8 @@
    "option_b": "carbon.",
    "option_c": "lead.",
    "option_d": "silicon.",
-   "answer": "A",
-   "explanation": ""
+   "answer": "C",
+   "explanation": "PbCl4 is unstable (Pb(IV) is a strong oxidising state, the inert pair effect), so it decomposes at room temperature to PbCl2 + Cl2, and it is easily hydrolysed. GeCl4, SiCl4 and CCl4 are stable to heat."
   },
   {
    "question": "Which of the following statements best explains the decreasing stability of the +4 oxidation state of the Group 14 elements with increasing proton number?",
@@ -15430,7 +15430,7 @@
    "option_d": "RuBP regeneration, CO2 fixation, CO2 reduction",
    "answer": "B",
    "explanation": "The Calvin cycle runs in order: carbon fixation (CO2 combines with RuBP via rubisco), reduction (3-PGA to G3P using ATP and NADPH), then regeneration of RuBP from G3P. This corresponds to I, II, III respectively.",
-   "image": "fig_11_calvin_cycle.png",
+   "image": "fig_11b_calvin_phases_neutral.png",
    "alt": "Calvin cycle showing CO2 fixation, reduction, and RuBP regeneration"
   },
   {
@@ -15915,7 +15915,7 @@
    "option_d": "II and IV",
    "answer": "A",
    "explanation": "Chlorophyll absorbs mainly blue and red light and reflects green, so these are its characteristics (I and III). Absorbing yellow and green light, or reflecting yellow, does not describe chlorophyll.",
-   "image": "sem_1_chapter_7_2021_q13.png",
+   "image": "sem_1_chapter_7_2021_q13_v2.png",
    "alt": "Sem 1 Chapter 7 (2021 Q13)"
   },
   {
@@ -15930,15 +15930,15 @@
    "alt": ""
   },
   {
-   "question": "The wavelengths of light absorbed by photosynthetic pigments are shown in the graph (Q is the dashed curve representing chlorophyll b). Which are true about Q? I. The photosynthetic pigment is chlorophyll a. II. The photosynthetic pigment is chlorophyll b. III. The maximum absorbance colours are red and blue. IV. The maximum absorbance colours are yellow and green.",
+   "question": "The wavelengths of light absorbed by photosynthetic pigments are shown in the graph below. Which are true about Q? I. The photosynthetic pigment is chlorophyll a. II. The photosynthetic pigment is chlorophyll b. III. The maximum absorbance colours are red and blue. IV. The maximum absorbance colours are yellow and green.",
    "option_a": "I and III",
    "option_b": "I and IV",
    "option_c": "II and III",
    "option_d": "II and IV",
    "answer": "C",
    "explanation": "Q is given as chlorophyll b (II true), which absorbs mainly red and blue light and reflects green (III true). Yellow-green is the poorly absorbed region, and the pigment is not chlorophyll a.",
-   "image": "sem_1_chapter_7_2026_q18.png",
-   "alt": "Sem 1 Chapter 7 (2026 Q18)",
+   "image": "sem_1_chapter_7_2026_q18_paper.png",
+   "alt": "Absorbance against wavelength for two pigments; Q is the dashed curve.",
    "src": "STPM 2026 (964/1) Q18"
   },
   {
@@ -16930,12 +16930,12 @@
   },
   {
    "question": "Which is not true about chemiosmosis in mitochondria?",
-   "option_a": "H+ is pumped from matrix to intermembrane space",
+   "option_a": "H+ diffuses from matrix to intermembrane space",
    "option_b": "H+ diffuses back into matrix",
    "option_c": "H+ pumped against concentration gradient",
-   "option_d": "H+ pumped following concentration gradient",
-   "answer": "D",
-   "explanation": "H+ is pumped from the matrix into the intermembrane space against its concentration gradient, then diffuses back through ATP synthase. \"Pumped following the gradient\" is false.",
+   "option_d": "H+ flows back into the matrix through ATP synthase, following the concentration gradient",
+   "answer": "A",
+   "explanation": "H+ is actively pumped (not diffused) from the matrix into the intermembrane space, against its concentration gradient, by the electron transport chain. It then flows back through ATP synthase down its gradient. So A is the false statement.",
    "image": "",
    "alt": ""
   },
@@ -17140,15 +17140,15 @@
    "alt": ""
   },
   {
-   "question": "A commonly found molecule in living organisms (ATP, with W = Adenine, R = Ribose, Bond X = ester bond between ribose and first phosphate) is shown in the diagram. Which are true about the above molecule? I. R is a ribose sugar. II. The molecule acts as the immediate source of energy in cells. III. The molecule cannot be regenerated once undergoes hydrolysis. IV. Bond X between the phosphate and R is broken to release energy.",
+   "question": "A commonly found molecule in living organisms is shown in the diagram below. Which are true about the above molecule? I. R is a ribose sugar. II. The molecule acts as the immediate source of energy in cells. III. The molecule cannot be regenerated once undergoes hydrolysis. IV. Bond X between the phosphate and R is broken to release energy.",
    "option_a": "I and II",
    "option_b": "I and III",
    "option_c": "II and IV",
    "option_d": "III and IV",
    "answer": "A",
    "explanation": "R is ribose (I) and ATP is the immediate energy source (II). ATP can be regenerated from ADP (III false), and energy is released from the terminal phosphate bonds, not from the ester bond to ribose (IV false).",
-   "image": "sem_1_chapter_6_2026_q17.png",
-   "alt": "Sem 1 Chapter 6 (2026 Q17)",
+   "image": "sem_1_chapter_6_2026_q17_paper.png",
+   "alt": "Adenine (W) joined to a five-carbon sugar R with three phosphates; Bond X marked between the first phosphate and R.",
    "src": "STPM 2026 (964/1) Q17"
   },
   {
