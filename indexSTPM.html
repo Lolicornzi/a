@@ -1495,9 +1495,9 @@ async function loadAdmin() {
     S.adm = { pending: reqs.filter(r => !okSet.has(r.pid) && !noSet.has(r.pid)), approved: reqs.filter(r => okSet.has(r.pid)), okCount: okSet.size, posts: [] };
     try {
       const map = {}; Object.keys(QUESTIONS).forEach(u => QUESTIONS[u].forEach(q => { map[qh(q[0])] = { u, q: q[0] }; }));
-      const cm = await sb(`/rest/v1/kv?scope=eq.s&key=like.${enc('cm:')}*&select=value,updated_at&order=updated_at.desc&limit=100`);
-      S.adm.posts = (cm || []).map(r => r.value).filter(v => v && v.id && v.text).map(v => ({ ...v, info: map[v.qh] || null })).sort((a, b) => b.ts - a.ts);
-    } catch (e) { S.adm.postsErr = true; }
+      const cm = await DB.listValues('cm:', true, { limit: 300, order: 'updated_at.desc' });
+      S.adm.posts = (cm || []).filter(v => v && v.id && v.text).map(v => ({ ...v, info: map[v.qh] || null })).sort((a, b) => b.ts - a.ts);
+    } catch (e) { S.adm.postsErr = (e && e.message) || 'error'; }
   } catch (e) { S.adm = { pending: [], approved: [], okCount: 0, err: true, posts: [] }; }
   S.admBusy = false; if (S.screen === 'main' && S.tab === 'me') render();
 }
@@ -1511,7 +1511,7 @@ function adminHTML() {
     ${A.pending.length ? `<ul class="lb">${A.pending.map(r => rowH(r, `<button class="btn" style="width:auto;padding:6px 12px" data-act="accOk" data-pid="${esc(r.pid)}">Approve</button><button class="btn ghost" style="width:auto;padding:6px 12px" data-act="accNo" data-pid="${esc(r.pid)}">Decline</button>`)).join('')}</ul>` : '<p class="sub" style="margin:0 0 8px">No pending requests.</p>'}
     <button class="btn ghost" data-act="accAll" style="margin-top:8px">Approve all current players</button>
     <h3 class="pg2">Discussion updates</h3>
-    ${A.postsErr ? '<p class="sub">Could not load discussion posts.</p>' : ''}
+    ${A.postsErr ? `<p class="sub">Could not load discussion posts (${esc(String(A.postsErr).slice(0, 120))}).</p>` : ''}
     <div class="row" style="margin:4px 0 8px;gap:6px"><button class="btn${S.admOnlyRep ? ' ghost' : ''}" style="width:auto;padding:5px 12px" data-act="admAll">All posts (${(A.posts || []).length})</button><button class="btn${S.admOnlyRep ? '' : ' ghost'}" style="width:auto;padding:5px 12px" data-act="admRep">Reports only (${(A.posts || []).filter(p => p.kind !== 'doubt' && p.kind !== 'reply').length})</button><button class="btn ghost" style="width:auto;padding:5px 12px" data-act="admRefresh">↻ Refresh</button></div>
     ${(A.posts || []).filter(p => !S.admOnlyRep || (p.kind !== 'doubt' && p.kind !== 'reply')).slice(0, 30).map(p => `<div class="frq" style="display:block;padding:8px 0;border-top:1px solid var(--line,#ddd)"><small><b>${esc({ doubt: 'Doubt', answer: 'Answer wrong?', question: 'Question error', diagram: 'Diagram problem', reply: 'Reply' }[p.kind] || p.kind)}</b> · ${esc(p.name || 'Player')} · ${new Date(p.ts).toLocaleString()}</small><div>${esc(String(p.text).slice(0, 300))}</div><small style="opacity:.7">${p.info ? esc(p.info.u + ': ' + p.info.q.slice(0, 90)) + '…' : 'Question no longer in the bank'}</small></div>`).join('') || `<p class="sub">${S.admOnlyRep ? 'No reports yet. Doubts and replies are under All posts.' : 'No posts yet.'}</p>`}
     ${A.approved.length ? `<h3 class="pg2">Approved (${A.approved.length})</h3><ul class="lb">${A.approved.map(r => rowH(r, `<button class="rm" data-act="accRevoke" data-pid="${esc(r.pid)}" aria-label="Revoke">✕</button>`)).join('')}</ul>` : ''}</div>`;
