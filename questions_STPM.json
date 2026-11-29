@@ -6884,8 +6884,8 @@
    "option_b": "The tertiary structure of a protein is determined by its peptide bond",
    "option_c": "The characteristic of a protein molecule is determined by its peptide bond",
    "option_d": "The peptide bond is formed between two amino acids with the same characteristics",
-   "answer": "A",
-   "explanation": "",
+   "answer": "B",
+   "explanation": "Official MPM key: B. The peptide bonds link the amino acids into the polypeptide chain, and this sequence is what ultimately determines how the chain folds into its tertiary structure.",
    "image": "",
    "alt": ""
   },
