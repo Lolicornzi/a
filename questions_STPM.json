@@ -7184,7 +7184,8 @@
    "answer": "B",
    "explanation": "B is false because hydrogen bonds are attractions between water molecules; they do not themselves dissociate into ions (water molecules slightly ionise). A, C and D are correct for hydrogen bonding in water.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM 2026 (964/1) Q1"
   },
   {
    "question": "In the formation of a disaccharide from two monosaccharides, the bond that links the monomers is",
@@ -7250,7 +7251,8 @@
    "answer": "C",
    "explanation": "Each of the three positions can be any of 10 amino acids, so the number of tripeptide combinations is 10 x 10 x 10 = 1000.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM 2026 (964/1) Q5"
   },
   {
    "question": "Washing silk garment at temperature above 65°C will cause it to crumple because",
@@ -7283,7 +7285,8 @@
    "answer": "C",
    "explanation": "The beta-1,4 glycosidic bond (as in cellulose) occurs when successive glucose units are inverted 180 degrees to each other. Alpha-1,4 bonds have units in the same orientation, and 1,6 bonds are branch points.",
    "image": "sem_1_chapter_1_2026_q2_v2.png",
-   "alt": "Two glucose units joined by glycosidic bond R, second unit inverted 180 degrees"
+   "alt": "Two glucose units joined by glycosidic bond R, second unit inverted 180 degrees",
+   "src": "STPM 2026 (964/1) Q2"
   },
   {
    "question": "Which examples correspond correctly to its protein structures?",
@@ -7294,7 +7297,8 @@
    "answer": "D",
    "explanation": "Fibroin (silk) is mainly beta-pleated sheet (secondary), plasma proteins such as albumin are globular with tertiary structure, and haemoglobin has four subunits (quaternary). The other options misclassify keratin, collagen, hormones or enzymes.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM 2026 (964/1) Q3"
   }
  ],
  "b15": [
@@ -14435,7 +14439,8 @@
    "answer": "D",
    "explanation": "Phosphoric acid condenses with the pentose sugar to form the phosphate-sugar linkage, and the phosphate groups give nucleic acid its acidic nature.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM 2026 (964/1) Q4"
   },
   {
    "question": "Which is the intermediate molecule of DNA and ribosomes?",
@@ -14446,7 +14451,8 @@
    "answer": "C",
    "explanation": "Messenger RNA carries the genetic information from DNA in the nucleus to the ribosomes, so it is the intermediate molecule between DNA and ribosomes.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM 2026 (964/1) Q7"
   },
   {
    "question": "The genetic codes for specific amino acids (Ala: GCU/GCC/GCA/GCG; Gly: GGU/GGC/GGA/GGG; Arg: CGU/CGC/CGA/CGG; Val: GUU/GUC/GUA/GUG) and a polypeptide (Gly-Ala-Arg-Val) are given. Which segment of DNA codes for the production of the above polypeptide?",
@@ -14457,7 +14463,8 @@
    "answer": "A",
    "explanation": "The mRNA is GGN GCN CGN GUN. Option A, 3' CCT CGA GCT CAG 5', is the template; it gives mRNA GGA GCU CGA GUC: Gly-Ala-Arg-Val. The other options do not give this sequence.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM 2026 (964/1) Q6"
   }
  ],
  "b04": [
@@ -14756,7 +14763,8 @@
    "answer": "D",
    "explanation": "A peripheral protein attached to the cytoskeleton helps anchor and support the membrane/cytoskeleton, maintaining cell shape. It does not regulate fluidity or transport molecules.",
    "image": "sem_1_chapter_4_2026_q13.png",
-   "alt": "Sem 1 Chapter 4 (2026 Q13)"
+   "alt": "Sem 1 Chapter 4 (2026 Q13)",
+   "src": "STPM 2026 (964/1) Q13"
   },
   {
    "question": "The pressure potential, Ψp, and solute potential, Ψs, of two plant cells, P (Ψp = 400 kPa, Ψs = -1800 kPa) and Q (Ψp = 600 kPa, Ψs = -1400 kPa), are shown. What is the water potential of both plant cells at equilibrium?",
@@ -14767,7 +14775,8 @@
    "answer": "B",
    "explanation": "Water potential P = 400 + (-1800) = -1400 kPa; Q = 600 + (-1400) = -800 kPa. At equilibrium both equal the mean, (-1400 + -800)/2 = -1100 kPa.",
    "image": "sem_1_chapter_4_2026_q14.png",
-   "alt": "Sem 1 Chapter 4 (2026 Q14)"
+   "alt": "Sem 1 Chapter 4 (2026 Q14)",
+   "src": "STPM 2026 (964/1) Q14"
   },
   {
    "question": "ATP molecules are required in the following processes in a cell except in the:",
@@ -14978,7 +14987,8 @@
    "answer": "D",
    "explanation": "An enzyme increases the rate at which substrate is converted to product. It lowers activation energy, does not change free energy, and does not convert all substrate.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM 2026 (964/1) Q11"
   },
   {
    "question": "Which is the important part of amino acids for the binding of substrates at the enzyme active site?",
@@ -14989,7 +14999,8 @@
    "answer": "A",
    "explanation": "The R (side) groups of amino acids differ in charge, polarity and size. They form the specific interactions that bind the substrate at the active site. The amino and carboxyl groups are involved in peptide bonding.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM 2026 (964/1) Q12"
   },
   {
    "question": "Enzymatic reactions normally have a temperature coefficient (Q10) of 2 in the range of 0 °C to about 40 °C. Which statement best describe Q10?",
@@ -15816,7 +15827,8 @@
    "answer": "A",
    "explanation": "Dragon fruit is a CAM plant. By day its stomata are closed and malate stored in vacuoles is decarboxylated to supply CO2 for the Calvin cycle.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM 2026 (964/1) Q20"
   },
   {
    "question": "The following graph shows the relationship between the rates of photosynthesis with environmental factor P P most probably represents I. Carbon dioxide concentration II. Oxygen concentration III. Light intensity IV. Temperature",
@@ -15926,7 +15938,20 @@
    "answer": "C",
    "explanation": "Q is given as chlorophyll b (II true), which absorbs mainly red and blue light and reflects green (III true). Yellow-green is the poorly absorbed region, and the pigment is not chlorophyll a.",
    "image": "sem_1_chapter_7_2026_q18.png",
-   "alt": "Sem 1 Chapter 7 (2026 Q18)"
+   "alt": "Sem 1 Chapter 7 (2026 Q18)",
+   "src": "STPM 2026 (964/1) Q18"
+  },
+  {
+   "question": "Which products of non cyclic photophosphorylation are used in the Calvin cycle?",
+   "option_a": "ATP and water",
+   "option_b": "ATP and NADPH",
+   "option_c": "Water and oxygen",
+   "option_d": "Oxygen and NADPH",
+   "answer": "B",
+   "explanation": "Non-cyclic photophosphorylation makes ATP and NADPH, which the Calvin cycle uses to reduce CO2 to sugar. Oxygen is a by-product released, and water is the electron source (a reactant, not a product used in the Calvin cycle).",
+   "image": "",
+   "alt": "",
+   "src": "STPM 2026 (964/1) Q19"
   }
  ],
  "b03": [
@@ -16302,7 +16327,8 @@
    "answer": "D",
    "explanation": "The Golgi apparatus modifies, sorts and packages polypeptides (e.g., adds carbohydrates). Folding and synthesis occur in ER and ribosomes.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM 2026 (964/1) Q9"
   },
   {
    "question": "Which components can be found in the cell wall of plants?",
@@ -16313,7 +16339,8 @@
    "answer": "A",
    "explanation": "Plant cell walls contain cellulose, pectin and, in some cells, lignin. Chitin occurs in fungal walls and amylopectin is a storage starch, not a wall component.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM 2026 (964/1) Q10"
   },
   {
    "question": "Which of the flowing blood cells function as phagocytes? I. Moncyte II. Neutrophiles III. Lymphocytes IV. Basophil",
@@ -16621,7 +16648,8 @@
    "answer": "D",
    "explanation": "Circular DNA is found only in prokaryotes (eukaryotic nuclear DNA is linear). Flagella, ribosomes and cell walls can be found in both cell types.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM 2026 (964/1) Q8"
   },
   {
    "question": "The longitudinal section of a plant stem is shown in the micrograph below. Which tissue is shown by the micrograph?",
@@ -16953,7 +16981,8 @@
    "answer": "D",
    "explanation": "Oxidative phosphorylation (the ETC and chemiosmosis) takes place in mitochondria. Glycolysis is in the cytosol and photophosphorylation is in chloroplasts.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM 2026 (964/1) Q15"
   },
   {
    "question": "The process that occurs during the transformation of pyruvic acid to lactic acid in an aerobic respiration of the muscle cell is",
@@ -17063,7 +17092,8 @@
    "answer": "D",
    "explanation": "Fermentation has no electron transport chain, so ATP comes only from substrate-level phosphorylation in glycolysis.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM 2026 (964/1) Q16"
   },
   {
    "question": "Which is true of the fermentation process?",
@@ -17118,7 +17148,8 @@
    "answer": "A",
    "explanation": "R is ribose (I) and ATP is the immediate energy source (II). ATP can be regenerated from ADP (III false), and energy is released from the terminal phosphate bonds, not from the ester bond to ribose (IV false).",
    "image": "sem_1_chapter_6_2026_q17.png",
-   "alt": "Sem 1 Chapter 6 (2026 Q17)"
+   "alt": "Sem 1 Chapter 6 (2026 Q17)",
+   "src": "STPM 2026 (964/1) Q17"
   },
   {
    "question": "In mitochondria, the pH of the intermembrane space is lower than that of the matrix due to the",
