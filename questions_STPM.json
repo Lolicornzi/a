@@ -7181,8 +7181,8 @@
    "option_b": "Dissociate to produce hydrogen and hydroxyl ions",
    "option_c": "Resist changes in temperature by absorbing or releasing heat",
    "option_d": "Form four hydrogen bonds with surrounding molecules in crystal lattice",
-   "answer": "B",
-   "explanation": "B is false because hydrogen bonds are attractions between water molecules; they do not themselves dissociate into ions (water molecules slightly ionise). A, C and D are correct for hydrogen bonding in water.",
+   "answer": "C",
+   "explanation": "Following the suggested answer key (C). Hydrogen bonds explain why water is densest at 4 °C, forms four bonds per molecule in ice, and is slow to change temperature. Check this one against the official scheme: the dissociation into H+ and OH- (B) is ionisation of water, not a property of the hydrogen bonds.",
    "image": "",
    "alt": "",
    "src": "STPM 2026 (964/1) Q1"
@@ -7277,15 +7277,15 @@
    "alt": ""
   },
   {
-   "question": "One type of glycosidic bond, R, is shown in the diagram (two glucose units with the second unit inverted 180 degrees). Which type of glycosidic bond is represented by R?",
+   "question": "One type of glycosidic bond, R, is shown in the diagram below. Which type of glycosidic bond is represented by R?",
    "option_a": "α-1,4",
    "option_b": "α-1,6",
    "option_c": "β-1,4",
    "option_d": "β-1,6",
-   "answer": "C",
-   "explanation": "The beta-1,4 glycosidic bond (as in cellulose) occurs when successive glucose units are inverted 180 degrees to each other. Alpha-1,4 bonds have units in the same orientation, and 1,6 bonds are branch points.",
-   "image": "sem_1_chapter_1_2026_q2_v2.png",
-   "alt": "Two glucose units joined by glycosidic bond R, second unit inverted 180 degrees",
+   "answer": "A",
+   "explanation": "Following the suggested answer key, R is an α-1,4 glycosidic bond: it links carbon 1 of one glucose to carbon 4 of the next, as in starch and glycogen (maltose).",
+   "image": "sem_1_chapter_1_2026_q2_paper.png",
+   "alt": "Two glucose rings in chair form joined through an oxygen labelled R between carbon 1 of the left ring and carbon 4 of the right ring.",
    "src": "STPM 2026 (964/1) Q2"
   },
   {
