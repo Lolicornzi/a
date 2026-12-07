@@ -9776,7 +9776,8 @@
    "explanation": "Chloride shift (Cl- enters RBC as HCO3- leaves) maintains electrical neutrality.",
    "image": "",
    "alt": "",
-   "src": "STPM-964-2024-MAIN-Q01"
+   "src": "STPM-964-2024-MAIN-Q01",
+   "ans_src": "mpm-official"
   },
   {
    "question": "Which of the following triggers the activation of proton pump in the guard cells?",
@@ -9788,7 +9789,8 @@
    "explanation": "Blue light activates H+-ATPase proton pumps in guard cell plasma membranes.",
    "image": "",
    "alt": "",
-   "src": "STPM-964-2024-MAIN-Q02"
+   "src": "STPM-964-2024-MAIN-Q02",
+   "ans_src": "mpm-official"
   },
   {
    "question": "Which is the function of surfactant produced by alveoli?",
@@ -11397,7 +11399,8 @@
    "explanation": "P = atrial depolarisation/systole; T = ventricular repolarisation/diastole.",
    "image": "STPM-964-2024-MAIN-Q03.jpg",
    "alt": "",
-   "src": "STPM-964-2024-MAIN-Q03"
+   "src": "STPM-964-2024-MAIN-Q03",
+   "ans_src": "mpm-official"
   },
   {
    "question": "Casparian strips prevent water and solutes from entering the pericycle. The Casparian strips are located at which tissue?",
@@ -11409,7 +11412,8 @@
    "explanation": "Casparian strips are in the endodermis.",
    "image": "",
    "alt": "",
-   "src": "STPM-964-2024-MAIN-Q04"
+   "src": "STPM-964-2024-MAIN-Q04",
+   "ans_src": "mpm-official"
   },
   {
    "question": "The blood pressure at the venous end of the capillary drops due to I. The lost of fluid volume in the capillary II. The volume of red blood cells decreases III. The presence of net absorption pressure in the capillary IV. The hydrostatic pressure is higher than osmotic pressure",
