@@ -10802,7 +10802,8 @@
    "answer": "D",
    "explanation": "Casparian strip on radial/transverse walls (II), forces water through cytoplasm (IV), aids root pressure (V).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-1999-MAIN-Q24"
   },
   {
    "question": "Translocation may occur as the mass flow hypothesis. The pressure involved in this hypothesis originated from",
@@ -10813,7 +10814,8 @@
    "answer": "D",
    "explanation": "Mass flow pressure originates from osmotic water intake into sieve tubes at leaves.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-1999-MAIN-Q23"
   },
   {
    "question": "The basic theory of cohesion-tension is",
@@ -10824,7 +10826,8 @@
    "answer": "D",
    "explanation": "Cohesion-tension relies on H-bonds between water molecules and vessel walls.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2000-MAIN-Q21"
   },
   {
    "question": "Which of the following is/are involved in the transport of organic substances in the stem of a flowering plant? I. Xylem II. Companion cell III. Sieve tube IV. Collenchyma V. Sclerenchyma",
@@ -10835,7 +10838,8 @@
    "answer": "C",
    "explanation": "Phloem (companion cells II, sieve tubes III) transports organic substances.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2000-MAIN-Q22"
   },
   {
    "question": "Which of the following are involved in the production of root pressure? I.  Water and ion flow into the endodermis II.  The movement of water molecules through the mass flow mechanism and transpirational III.  Ions are actively transferred through the cell membrane of the root into the cytoplasm IV.  Ions in the cytoplasm are transferred freely into the stele through plasmodesmata.",
@@ -10846,7 +10850,8 @@
    "answer": "D",
    "explanation": "Active ion uptake (III), symplastic transfer (IV), water/ion flow into endodermis (I).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2001-MAIN-Q18"
   },
   {
    "question": "The following structures are found in the heart: I.  Bundle of His II.  Purkinje tissue III.  Atrioventricular node IV.  Sinoatrial node     Which of the following shows the correct sequence for impulse conduction in the heart?",
@@ -10857,7 +10862,8 @@
    "answer": "C",
    "explanation": "SA node (IV) -> AV node (III) -> Bundle of His (I) -> Purkinje tissue (II).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2002-MAIN-Q15"
   },
   {
    "question": "Which of the following statements is true about hypertension? I.  Hypertension is caused by arteriosclerosis. II.  Hypertension causes gout. III.  A diet rich in fats and cholesterol can cause hypertension. IV.  Smoking increases the frequency of hypertension.",
@@ -10868,7 +10874,8 @@
    "answer": "D",
    "explanation": "Hypertension linked to arteriosclerosis (I), high fat/cholesterol (III), smoking (IV).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2002-MAIN-Q17"
   },
   {
    "question": "In a study of the movement of substances in plants, aphids were used. The study showed that",
@@ -10879,7 +10886,8 @@
    "answer": "C",
    "explanation": "Aphid studies showed phloem transports organic substances.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2003-MAIN-Q17"
   },
   {
    "question": "Which of the following explain how water molecules are transported in the root? I. Through vacuole pathway II. Through apoplast III. Through symplast IV. Mass flow mechanism V. Protoplasm flow mechanism",
@@ -10890,7 +10898,8 @@
    "answer": "A",
    "explanation": "Vacuolar (I), apoplast (II), symplast (III) pathways.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2004-MAIN-Q16"
   },
   {
    "question": "Which of the following statements are true about the Casparian strip? I.  It covers the whole endodermis cell. II.  It consists of suberin which is impermeable to water. III.  It is a thickening strip of endodermis cells. IV.  It ensures that water crosses the root through the apoplast only.",
@@ -10901,7 +10910,8 @@
    "answer": "C",
    "explanation": "Casparian strip consists of impermeable suberin (II) thickening endodermal walls (III).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2004-MAIN-Q14"
   },
   {
    "question": "Which of the following statements about the control of heart beat is true?",
@@ -10912,7 +10922,8 @@
    "answer": "A",
    "explanation": "Adrenaline increases heart rate.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2005-MAIN-Q15"
   },
   {
    "question": "Which of the following is true of atrioventricular node?",
@@ -10923,7 +10934,8 @@
    "answer": "C",
    "explanation": "AV node initiates ventricular systole.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2005-MAIN-Q16"
   },
   {
    "question": "Which of the following is the role of the Casparian strip in the endodermis cell of the root?",
@@ -10934,7 +10946,8 @@
    "answer": "D",
    "explanation": "Casparian strip ensures water/minerals enter stele via symplastic route.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2005-MAIN-Q17"
   },
   {
    "question": "Which of the following have osmoreceptors to detect changes in osmotic pressure in the blood? I.  Aorta II.  Carotid sinus III.  Hypothalamus",
@@ -10945,7 +10958,8 @@
    "answer": "B",
    "explanation": "Hypothalamus (III) and Aorta (I).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2005-MAIN-Q18"
   },
   {
    "question": "The opening of the semilunar valves at the aorta occurs during",
@@ -10956,7 +10970,8 @@
    "answer": "C",
    "explanation": "Aortic semilunar valves open during ventricular systole.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2006-MAIN-Q18"
   },
   {
    "question": "Which are true of the sinoatrial node? I.  It is situated at the posterior wall of the right atrium. II.  It acts as the pacemaker. III.  It can start the contraction of the atrium and ventricle almost simultaneously IV.  It causes the contraction of the left and right ventricles almost simultaneously",
@@ -10967,7 +10982,8 @@
    "answer": "A",
    "explanation": "SA node is at posterior wall of right atrium (I) and acts as pacemaker (II).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2007-MAIN-Q16"
   },
   {
    "question": "What happens when the ventricles of the heart contract? I.  The semi-lunar valves open. II.  The semi-lunar valves close. III.  The atrioventricular valves open. IV.  The atrioventricular valves close.",
@@ -10978,7 +10994,8 @@
    "answer": "B",
    "explanation": "Ventricles contract -> semilunar open (I), AV valves close (IV).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2008-MAIN-Q18"
   },
   {
    "question": "The movement of water through the cell wall is called",
@@ -10989,7 +11006,8 @@
    "answer": "B",
    "explanation": "Water movement through cell walls is apoplast pathway.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2009-MAIN-Q14"
   },
   {
    "question": "Which blood vessel supplies oxygen and nutrients directly to the myocardium?",
@@ -11000,7 +11018,8 @@
    "answer": "B",
    "explanation": "Coronary artery supplies myocardium.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2009-MAIN-Q15"
   },
   {
    "question": "Which structures play a role in translocation in plants? I.  Stomata II.  Sieve plates III.  Mitochondria IV.  Casparian strips",
@@ -11011,7 +11030,8 @@
    "answer": "C",
    "explanation": "Sieve plates (II) and mitochondria (III) play roles in translocation.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2009-MAIN-Q18"
   },
   {
    "question": "What is able to trigger the contraction of cardiac muscle?",
@@ -11022,7 +11042,8 @@
    "answer": "B",
    "explanation": "Sinoatrial node triggers cardiac contraction.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2010-MAIN-Q14"
   },
   {
    "question": "The factor that does not influence water absorption in plants is",
@@ -11033,7 +11054,8 @@
    "answer": "B",
    "explanation": "Air humidity does not directly influence soil water absorption.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2010-MAIN-Q15"
   },
   {
    "question": "Which is the correct sequence of a cardiac cycle?",
@@ -11044,7 +11066,8 @@
    "answer": "A",
    "explanation": "Atrial diastole -> atrial systole -> ventricular systole -> ventricular diastole.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2011-MAIN-Q16"
   },
   {
    "question": "Which blood vessel is dependent on skeletal muscles contraction to assist blood flow through it?",
@@ -11055,7 +11078,8 @@
    "answer": "A",
    "explanation": "Veins depend on skeletal muscle contraction.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2011-MAIN-Q15"
   },
   {
    "question": "Which are true of the atrioventricular node? I.  It is located between two atria II.  It acts as a primary pacemaker III.  It speeds up the transmission of impulse IV.  It transmits impulse to the Purkinje fibres",
@@ -11066,7 +11090,8 @@
    "answer": "B",
    "explanation": "AV node is between atria/ventricles (I) and transmits to Purkinje fibres (IV).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2013-MAIN-Q03"
   },
   {
    "question": "The risk factors which are associated with the development of diseases are given below. I.  Gout II.  Diabetes mellitus III.  Elevated oestrogen level IV.  Elevated cholesterol level Which are the risk factors that are associated with the cardiovascular diseases?",
@@ -11077,7 +11102,8 @@
    "answer": "D",
    "explanation": "Diabetes mellitus (II) and elevated cholesterol (IV).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2013-MAIN-Q04"
   },
   {
    "question": "Which is not a cardiovascular disease?",
@@ -11088,7 +11114,8 @@
    "answer": "A",
    "explanation": "Arthritis is not a cardiovascular disease.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2013-U2-Q03"
   },
   {
    "question": "Several steps in the impulse transmission of a cardiac cycle are given below. I.  The impulse travels down the Purkinje fibre II.  The ventricular contraction begins from the apex upwards III.  The atrioventricular node receives the impulse transmission IV.  The impulses from the sinoatrial node are relayed to both atria causing atrial contraction Which sequence of events in the impulse transmission of a cardiac cycle is correct?",
@@ -11099,7 +11126,8 @@
    "answer": "D",
    "explanation": "SA node to atria (IV) -> AV node (III) -> Purkinje (I) -> apex upwards (II).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2013-U2-Q04"
   },
   {
    "question": "Which are true of myocardial infarction? I. Arterial wall hardens II. Known as ‘heart muscle death’ III. Blood supply to the heart is insufficient IV. A condition in which a blood vessel bursts in the brain",
@@ -11110,7 +11138,8 @@
    "answer": "C",
    "explanation": "Myocardial infarction: heart muscle death (II) due to insufficient blood supply (III).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2014-U2-Q03"
   },
   {
    "question": "Which of the following occurs during ventricular systole?",
@@ -11121,7 +11150,8 @@
    "answer": "B",
    "explanation": "During ventricular systole, blood is pumped into aorta.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2015-U2-Q03"
   },
   {
    "question": "Which statement is not true of cohesion-tension hypothesis?",
@@ -11132,7 +11162,8 @@
    "answer": "A",
    "explanation": "Air water potential is MORE negative than xylem.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2015-U2-Q04"
   },
   {
    "question": "Which statement is true about the Casparian strip in plant roots?",
@@ -11143,7 +11174,8 @@
    "answer": "D",
    "explanation": "Casparian strip ensures water/solutes pass through cells before stele.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2016-MAIN-Q03"
   },
   {
    "question": "The flows of lymph and vein blood are dependent on",
@@ -11154,7 +11186,8 @@
    "answer": "D",
    "explanation": "Lymph and venous flow depend on skeletal muscle contraction and thoracic pressure.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2016-U2-Q03"
   },
   {
    "question": "Which statement about transport in plants is not true?",
@@ -11165,7 +11198,8 @@
    "answer": "A",
    "explanation": "Transpiration pull is caused by evaporation from leaves, not root pressure.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2017-MAIN-Q03"
   },
   {
    "question": "The electrocardiogram of a normal cardiac cycle with waves, P and T, is shown below. The waves, P and T, represent the P T Depolarisation of the ventricles Repolarisation of the ventricles",
@@ -11175,8 +11209,9 @@
    "option_d": "Depolarisation of the ventricles Depolarisation of the atria Repolarisation of the atria",
    "answer": "B",
    "explanation": "P = atrial depolarisation; T = ventricular repolarisation.",
-   "image": "",
-   "alt": ""
+   "image": "STPM-964-2018-MAIN-Q03.jpg",
+   "alt": "",
+   "src": "STPM-964-2018-MAIN-Q03"
   },
   {
    "question": "Which of the following initiates depolarisation waves of the heart?",
@@ -11187,7 +11222,8 @@
    "answer": "B",
    "explanation": "Sinoatrial node initiates depolarisation waves.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2018-U2-Q03"
   },
   {
    "question": "Which statement is not true about the pressure flow hypothesis?",
@@ -11198,7 +11234,8 @@
    "answer": "A",
    "explanation": "Bulk flow in phloem is passive (driven by hydrostatic pressure).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2018-U2-Q04"
   },
   {
    "question": "Which are true about the symplast pathway? I.  Transports water and ions at higher rates II.  Transport minerals through the extracellular spaces of the root cells III.  Involves the movement of solutes along the cell walls and the spaces between cells IV.  Involves the movement of substances from the cytosol of one cell to the cytosol of an adjacent cell via plasmodesmata",
@@ -11209,7 +11246,8 @@
    "answer": "B",
    "explanation": "Symplast transports water/ions (I) via cytosol and plasmodesmata (IV).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2019-MAIN-Q03"
   },
   {
    "question": "The blood vessels that transport substances between maternal and foetal tissues in human are derived from",
@@ -11220,7 +11258,8 @@
    "answer": "A",
    "explanation": "Umbilical blood vessels are derived from allantois.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2019-MAIN-Q05"
   },
   {
    "question": "Which of the following is not a pathway of blood in humans?",
@@ -11231,7 +11270,8 @@
    "answer": "C",
    "explanation": "Pulmonary vein goes to LEFT atrium, not right atrium.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2020-MAIN-Q03"
   },
   {
    "question": "Based on cohesion-tension theory, which is the cause of transpirational pull?",
@@ -11242,7 +11282,8 @@
    "answer": "D",
    "explanation": "Hydrogen bonds between water molecules transmit transpirational pull.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2020-MAIN-Q04"
   },
   {
    "question": "Which statement is true about the transpiration system in vascular plants?",
@@ -11253,7 +11294,8 @@
    "answer": "D",
    "explanation": "Passive transport (osmosis) moves water from soil to root.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2020-U2-Q03"
   },
   {
    "question": "During an experiment which involves the transport of water in plant, the students observed the reactions below   Plant sap continuously flows out from a freshly cut stem   An addition of cyanide stops the flow of plant sap Which is true about the transport of water in the plant during the experiment?",
@@ -11264,7 +11306,8 @@
    "answer": "C",
    "explanation": "Cyanide stops active pumping of mineral ions into xylem that generates root pressure.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2021-MAIN-Q03"
   },
   {
    "question": "Which blood vessel is involved in returning of lymph into the blood circulatory system?",
@@ -11275,7 +11318,8 @@
    "answer": "B",
    "explanation": "Subclavian vein returns lymph to blood circulation.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2021-U2-Q03"
   },
   {
    "question": "Which statement is true about the pressure-flow hypothesis?",
@@ -11286,7 +11330,8 @@
    "answer": "A",
    "explanation": "Sucrose is actively loaded into phloem.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2021-U2-Q04"
   },
   {
    "question": "The ORS wave of a man’s heart is shown by the electrocardiogram below. What happens to the heart during the QRS wave?",
@@ -11296,8 +11341,9 @@
    "option_d": "The propagation of impulse to the heart apex from the bundle branches",
    "answer": "B",
    "explanation": "QRS wave = propagation of impulse throughout ventricles.",
-   "image": "",
-   "alt": ""
+   "image": "STPM-964-2022-MAIN-Q03.jpg",
+   "alt": "",
+   "src": "STPM-964-2022-MAIN-Q03"
   },
   {
    "question": "Which process causes the phenomenon of guttation that could be seen in the early morning?",
@@ -11308,7 +11354,8 @@
    "answer": "D",
    "explanation": "Guttation is caused by upward movement of water/minerals by root pressure.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2022-MAIN-Q04"
   },
   {
    "question": "Which is the consequence of atherosclerosis?",
@@ -11319,7 +11366,8 @@
    "answer": "C",
    "explanation": "Atherosclerosis reduces blood supply to tissues.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2022-U2-Q03"
   },
   {
    "question": "Which are true about root hairs of a plant? I.  The extension of one epidermal cell II.  Deposition of suberin in the cell walls III.  Mostly found in the zone of elongation IV.  The water potential is higher than that of the cortex",
@@ -11330,7 +11378,8 @@
    "answer": "B",
    "explanation": "Root hair is extension of one epidermal cell (I) with higher water potential than cortex (IV).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2023-U2-Q04"
   },
   {
    "question": "An electrocardiogram (ECG) is shown below. Which events occur at P and T? P I.  Atrial depolarisation II.  Atrial systole III.  Atrial repolarisation IV.  Atrial diastole T Ventricular repolarisation Ventricular diastole Ventricular depolarisation Ventricular systole",
@@ -11340,8 +11389,9 @@
    "option_d": "III and IV",
    "answer": "A",
    "explanation": "P = atrial depolarisation/systole; T = ventricular repolarisation/diastole.",
-   "image": "",
-   "alt": ""
+   "image": "STPM-964-2024-MAIN-Q03.jpg",
+   "alt": "",
+   "src": "STPM-964-2024-MAIN-Q03"
   },
   {
    "question": "Casparian strips prevent water and solutes from entering the pericycle. The Casparian strips are located at which tissue?",
@@ -11352,7 +11402,8 @@
    "answer": "B",
    "explanation": "Casparian strips are in the endodermis.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2024-MAIN-Q04"
   },
   {
    "question": "The blood pressure at the venous end of the capillary drops due to I. The lost of fluid volume in the capillary II. The volume of red blood cells decreases III. The presence of net absorption pressure in the capillary IV. The hydrostatic pressure is higher than osmotic pressure",
@@ -11363,7 +11414,8 @@
    "answer": "A",
    "explanation": "Venous pressure drops due to fluid loss (I) and net absorption pressure (III).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2024-U2-Q03"
   },
   {
    "question": "Which of the process of forcing out water from the leaves of herbaceous plants due to high root pressure in the morning?",
@@ -11374,7 +11426,8 @@
    "answer": "C",
    "explanation": "Guttation forces water out of herbaceous leaves.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2024-U2-Q04"
   },
   {
    "question": "The events involved in the contraction of the heart to pump blood to the lungs and the whole body are given below I.  When the adrenaline is released II.  When the acetylcholine is released III.  When the impulse is transmitted from the sympathetic nerve IV.  When the impulse is transmitted from the parasympathetic nerve Which events would slow down the rate of the heart beat?",
@@ -11385,7 +11438,8 @@
    "answer": "D",
    "explanation": "Acetylcholine (II) from parasympathetic nerve (IV) slows heart rate.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2025-MAIN-Q03"
   },
   {
    "question": "Which event occurs during ventricular systole?",
@@ -11396,7 +11450,8 @@
    "answer": "B",
    "explanation": "Ventricular systole pumps blood into large arteries.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2025-MAIN-Q05"
   },
   {
    "question": "Which parts of plants serve as the sink in the concept of source and sink?",
@@ -11407,7 +11462,8 @@
    "answer": "B",
    "explanation": "Bud, root, and stem act as sinks.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2025-U2-Q03"
   },
   {
    "question": "Which statement is not true about the transportation of water and mineral ions in the vascular system of plants?",
@@ -11418,7 +11474,294 @@
    "answer": "A",
    "explanation": "Pressure-flow hypothesis is for phloem translocation, not xylem.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2025-U2-Q04"
+  },
+  {
+   "question": "The graph below shows the changes in pressure in the atrium, ventricle, and aorta during a complete\ncardiac cycle.\nBased on the graph, which statement about the regulation of blood pressure is not true?",
+   "option_a": "Blood pressure is highest in the artery when the heart muscles contract during ventricular systole.",
+   "option_b": "X represents ventricular pressure, Y represents atrial pressure, and Z represents aortic pressure.",
+   "option_c": "Changes in cardiac output and diameters of blood vessels are among important factors which control blood pressure.",
+   "option_d": "An increase in blood pressure causes the vasomotor centre to transmit information through the parasympathetic system to the arteriole, causing the arteriole to undergo dilation and the blood pressure to decrease.",
+   "answer": "B",
+   "explanation": "Curve X is the low trace (atrium), Y is the sharply rising dashed trace (ventricle) and Z is the aorta. So B, which swaps X and Y, is the statement that is not true.",
+   "image": "STPM-964-2003-MAIN-Q18.jpg",
+   "alt": "",
+   "src": "STPM-964-2003-MAIN-Q18",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The diagram below shows the hydrostatic pressure (HP) and osmotic pressure (OP) in mmHg at the\narteriole end and venule end.\nIf the osmotic pressure of the tissue fluid is 3 mmHg and the hydrostatic pressure of tissue fluid is zero,\nwhat is the net pressure which caused the fluid to move out of the arteriole end?",
+   "option_a": "7 mmHg",
+   "option_b": "10 mmHg",
+   "option_c": "31 mmHg",
+   "option_d": "63 mmHg",
+   "answer": "B",
+   "explanation": "Net outward pressure = (blood HP - tissue HP) - (blood OP - tissue OP) = (35 - 0) - (28 - 3) = 10 mmHg.",
+   "image": "STPM-964-2004-MAIN-Q17.jpg",
+   "alt": "",
+   "src": "STPM-964-2004-MAIN-Q17",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The table below shows the heart sound activities and their causes.\nHeart sound activity: a) First heart sound | b) Second heart sound\nCause:\nI. Closing of semilunar valves\nII. Closing of bicuspid and tricuspid valves\nIII. Occurs during ventricular systole\nIV. Occurs during ventricular diastole\nWhich of the following is correct for the heart sound activities and their causes?",
+   "option_a": "I: (a); II: (a); III: (b); IV: (b)",
+   "option_b": "I: (a); II: (b); III: (a); IV: (b)",
+   "option_c": "I: (b); II: (a); III: (a); IV: (b)",
+   "option_d": "I: (b); II: (a); III: (b); IV: (a)",
+   "answer": "C",
+   "explanation": "First sound (\"lub\") is the closing of the bicuspid and tricuspid valves at the start of ventricular systole; the second sound (\"dub\") is the closing of the semilunar valves at the start of ventricular diastole.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2004-MAIN-Q15",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which of the following events occur during ventricular systole?",
+   "option_a": "Tricuspid valves: Open; Bicuspid valves: Open; Semilunar valves: Close",
+   "option_b": "Tricuspid valves: Close; Bicuspid valves: Close; Semilunar valves: Open",
+   "option_c": "Tricuspid valves: Open; Bicuspid valves: Close; Semilunar valves: Close",
+   "option_d": "Tricuspid valves: Close; Bicuspid valves: Open; Semilunar valves: Open",
+   "answer": "B",
+   "explanation": "During ventricular systole pressure closes the tricuspid and bicuspid valves and forces the semilunar valves open.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2006-MAIN-Q17",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which are the physical characteristics and evidence that support the cohesion-tension theory? \nI. Accumulation of ions causes water to move into the xylem from surrounding root cells, creating a\npositive pressure that forces the water up the xylem to the shoot\nII. Xylem vessels in higher plants form a continuous system from the leaves to the roots where\nevaporation and absorption of water occur respectively\nIII. Evaporation of water from leaves increases their water potential and causes water to move by\nosmosis from xylem to stomata across leave tissues\nIV. Gradients in water potential are established along transpiration pathway in the xylem, pulling water\ncolumn upwards from the roots to the leaves",
+   "option_a": "I and II",
+   "option_b": "I and III",
+   "option_c": "II and IV",
+   "option_d": "III and IV",
+   "answer": "C",
+   "explanation": "Evidence for cohesion-tension: continuous xylem from root to leaf (II) and the water potential gradient pulling the water column up (IV). I describes root pressure, and evaporation lowers, not raises, the water potential of leaf cells (III).",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2014-MAIN-Q03",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "A cross section of a monocot vascular bundle is shown in the diagram below.\nWhich statement is true of the water potential in the above cells?",
+   "option_a": "It is less negative in G than in E and F",
+   "option_b": "It is less negative in F than in E and G",
+   "option_c": "It is more negative in E than in F and G",
+   "option_d": "It is more negative in F and G than in E",
+   "answer": "D",
+   "explanation": "Water moves into the xylem vessel G down a water potential gradient, and xylem sap is under tension, so G and the phloem cells F have more negative water potential than the outer cells E.",
+   "image": "STPM-964-2014-MAIN-Q04.jpg",
+   "alt": "",
+   "src": "STPM-964-2014-MAIN-Q04",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The effective pressures in a blood capillary are shown in the diagram below.\nWhich is true of the X end?",
+   "option_a": "Net filtration value (mmHg): -8; X end: Venule",
+   "option_b": "Net filtration value (mmHg): -8; X end: Arteriole",
+   "option_c": "Net filtration value (mmHg): 12; X end: Venule",
+   "option_d": "Net filtration value (mmHg): 12; X end: Arteriole",
+   "answer": "D",
+   "explanation": "X is the high-pressure end, the arteriole end. Net filtration = 35 - 28 + 5 = 12 mmHg (outward). At the venule end it is 15 - 28 + 5 = -8 mmHg.",
+   "image": "STPM-964-2014-U2-Q05.jpg",
+   "alt": "",
+   "src": "STPM-964-2014-U2-Q05",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The cell walls of endodermal cell found in plant roots are impregnated with structure P is shown in the\ndiagram below. \nWhat is the advantage of structure P?",
+   "option_a": "Able to draw up large amount of water and mineral ions from the roots to the leaves",
+   "option_b": "Able to control the movement of water and mineral ions into the xylem",
+   "option_c": "To prevent the damage of cell wall due to high hydrostatic pressure",
+   "option_d": "Enable the mineral ions to enter xylem passively",
+   "answer": "B",
+   "explanation": "Structure P is the Casparian strip. It is waterproof, so water and ions must pass through the endodermal cell membranes, letting the plant control what enters the xylem.",
+   "image": "STPM-964-2015-MAIN-Q02_1.jpg",
+   "alt": "",
+   "src": "STPM-964-2015-MAIN-Q02",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The different blood pressures in blood vessels P, Q, R and S are shown in the graph below.\nWhich statements explain the blood pressure which drops?\nI. R is elastic and has a small number of smooth muscles as in S\nII. R slows the blood flow to allow the exchange of substances in S\nIII. R reduces risk of damage to S and itself\nIV. Valves in R lower the resistance in it",
+   "option_a": "I and II",
+   "option_b": "I and IV",
+   "option_c": "II and III",
+   "option_d": "III and IV",
+   "answer": "C",
+   "explanation": "The drop in pressure occurs in the arterioles (R), which are muscular and narrow. They resist flow and slow the blood so substances can be exchanged in the capillaries (S), protecting the thin capillary walls. Arterioles have no valves.",
+   "image": "STPM-964-2015-MAIN-Q03.jpg",
+   "alt": "",
+   "src": "STPM-964-2015-MAIN-Q03",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The changes in blood pressure during cardiac cycle are shown in the diagram below.\nIn what states are the atrium and semilunar valve at X?",
+   "option_a": "Atrium: Diastole; Semilunar valve: Close",
+   "option_b": "Atrium: Diastole; Semilunar valve: Open",
+   "option_c": "Atrium: Systole; Semilunar valve: Close",
+   "option_d": "Atrium: Systole; Semilunar valve: Open",
+   "answer": "A",
+   "explanation": "X is the dicrotic notch: the ventricle is relaxing and the semilunar valve is closing while the atrium is in diastole and filling with blood.",
+   "image": "STPM-964-2015-MAIN-Q05.jpg",
+   "alt": "",
+   "src": "STPM-964-2015-MAIN-Q05",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The changes of pressure in aorta, left atrium and left ventricle are shown in the graph below.\nWhich point shows the correct valves condition?",
+   "option_a": "Point: P; AV valve: Open; Semi-lunar valve: Open",
+   "option_b": "Point: Q; AV valve: Open; Semi-lunar valve: Close",
+   "option_c": "Point: R; AV valve: Close; Semi-lunar valve: Close",
+   "option_d": "Point: S; AV valve: Close; Semi-lunar valve: Open",
+   "answer": "C",
+   "explanation": "At R the ventricular pressure falls below the aortic pressure, so the semilunar valve closes while the AV valve is still closed.",
+   "image": "STPM-964-2016-U2-Q06.jpg",
+   "alt": "",
+   "src": "STPM-964-2016-U2-Q06",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The pathways of water and dissolved mineral in root cells are shown in the diagram below. \nWhich statements are true about pathways X and Y?\nI. Water and minerals pass through the porous cell walls to the xylem in pathway X\nII. Water and minerals pass through the endodermis cell before entering xylem vessel for both pathways\nIII. Water and minerals are transported laterally from the outside of the cells to the inside of the root cells\nfor both pathways\nIV. Water and minerals pass through cytoplasm of one cell to another cell via plasmodesmata in pathway Y",
+   "option_a": "I and II",
+   "option_b": "I and IV",
+   "option_c": "II and III",
+   "option_d": "III and IV",
+   "answer": "C",
+   "explanation": "Both pathways must cross the endodermal cell membrane at the Casparian strip before reaching the xylem (II), and both carry water inward from the soil (III). Pathway X cannot reach the xylem through walls alone, so I is false. (Low confidence: statement IV also appears true.)",
+   "image": "STPM-964-2017-U2-Q03.jpg",
+   "alt": "",
+   "src": "STPM-964-2017-U2-Q03",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "A pressure flow model with two bulbs, P and Q, for phloem transport is shown in the diagram below.\nWhich statements are true about the model?\nI. The pressure potential in P is less than that of Q\nII. The water potential in P is more negative than that of Q\nIII. The solute concentration in Q must be higher than that of P\nIV. The water potential in Q is more negative than that of the outside",
+   "option_a": "I and II",
+   "option_b": "I and IV",
+   "option_c": "II and III",
+   "option_d": "III and IV",
+   "answer": "B",
+   "explanation": "Q is the source bulb: its high solute concentration draws water in by osmosis, so its pressure potential is higher than in P (I) and its water potential is more negative than the surrounding water (IV). Water potential in P is less negative than in Q, so II is false.",
+   "image": "STPM-964-2018-MAIN-Q04.jpg",
+   "alt": "",
+   "src": "STPM-964-2018-MAIN-Q04",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which statements are true about translocation according to pressure-flow hypothesis? \nI. The substances move at different rates, in opposite directions in the sieve tube\nII. Water is pulled up the xylem as a result of a tension produced at the top of the plant\nIII. Sieve tube elements near the sink have higher solute potential than the surrounding tissues\nIV. The difference in hydrostatic pressure drives the bulk flow of phloem sap from the source to the sink",
+   "option_a": "I and II",
+   "option_b": "I and III",
+   "option_c": "II and IV",
+   "option_d": "III and IV",
+   "answer": "D",
+   "explanation": "In pressure-flow, a hydrostatic pressure difference drives bulk flow from source to sink (IV); near the sink solutes are unloaded so the sieve tubes have a higher (less negative) solute potential (III). Opposite flow rates and xylem tension are not part of it.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2019-U2-Q04",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The events of a cardiac cycle are shown in the diagram below. \nWhich is true about the above diagram?",
+   "option_a": "When the ventricular pressure decreases, Y opens and T closes",
+   "option_b": "When the ventricular pressure increases, T opens and Y closes",
+   "option_c": "During ventricular diastole, X closes and R opens",
+   "option_d": "During ventricular systole, X closes and R opens",
+   "answer": "C",
+   "explanation": "At the start of ventricular diastole the semilunar valve (X) closes and the AV valve (R) opens. At the start of systole T closes and Y opens.",
+   "image": "STPM-964-2020-U2-Q06.jpg",
+   "alt": "",
+   "src": "STPM-964-2020-U2-Q06",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The lymphatic capillary, interstitial fluid and effective pressures of the capillary are shown in the diagram below.\nWhich is true about Y?",
+   "option_a": "Y: Arteriole; Net Absorption (mmHg): 12",
+   "option_b": "Y: Venule; Net Absorption (mmHg): -8",
+   "option_c": "Y: Venule; Net Absorption (mmHg): 12",
+   "option_d": "Y: Arteriole; Net Absorption (mmHg): -8",
+   "answer": "B",
+   "explanation": "Y is the venule end (hydrostatic pressure 15 mmHg): 15 - 28 + 5 = -8 mmHg, i.e. net reabsorption of fluid.",
+   "image": "STPM-964-2021-MAIN-Q05.jpg",
+   "alt": "",
+   "src": "STPM-964-2021-MAIN-Q05",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which statements are true about the transportation of water and mineral ions in plant roots? \nI. Mineral ions are absorbed by root hairs through active transport\nII. Water is absorbed by root hairs through osmosis and active transport\nIII. The transportation of water and mineral ions stops at Casparian strip in apoplast pathway\nIV. The transportation of water and mineral ions from cells to cells through the cell wall is known as the\nsymplast pathway",
+   "option_a": "I and III",
+   "option_b": "I and IV",
+   "option_c": "II and III",
+   "option_d": "III and IV",
+   "answer": "A",
+   "explanation": "Ions enter root hairs by active transport (I), and the apoplast pathway is blocked at the Casparian strip (III). Water enters by osmosis only, and movement through cell walls is the apoplast pathway.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2022-U2-Q04",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The pressures of the blood capillary and tissue fluid are shown in the table below.\nBlood capillary: Hydrostatic = 34 mmHg, Osmotic = 23 mmHg\nTissue fluid: Hydrostatic = 4 mmHg, Osmotic = 12 mmHg\nWhich pressure difference between the blood capillary and tissue fluid corresponds correctly to the direction of movement of fluids?",
+   "option_a": "Pressure difference (mmHg): 3; Movement of fluid: From blood capillary to tissue fluid",
+   "option_b": "Pressure difference (mmHg): 19; Movement of fluid: From blood capillary to tissue fluid",
+   "option_c": "Pressure difference (mmHg): 3; Movement of fluid: From tissue fluid to blood capillary",
+   "option_d": "Pressure difference (mmHg): 19; Movement of fluid: From tissue fluid to blood capillary",
+   "answer": "B",
+   "explanation": "Net = (34 - 4) - (23 - 12) = 30 - 11 = 19 mmHg, outward, so fluid moves from blood capillary to tissue fluid.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2023-MAIN-Q03",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The set up of an experiment to study the uptake and the loss of water by a plant is shown in the diagram\nbelow. \nThe insertion of the capillary tube into the xylem resulted in the xylem sap flows out of the capillary tube\ndue to\nI. Capillarity\nII. Evaporation\nIII. Transpiration\nIV. Hydrostatic pressure",
+   "option_a": "I and III",
+   "option_b": "I and IV",
+   "option_c": "II and III",
+   "option_d": "III and IV",
+   "answer": "B",
+   "explanation": "Oil stops evaporation. The sap that flows out of the capillary tube is pushed by root pressure (hydrostatic pressure) and helped by capillarity; transpiration would pull water in, not out.",
+   "image": "STPM-964-2023-MAIN-Q05.jpg",
+   "alt": "",
+   "src": "STPM-964-2023-MAIN-Q05",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The electrocardiogram of a normal cardiac cycle is shown in the diagram below. \nWhich is the event that occurs at X?",
+   "option_a": "Atrial depolarisation",
+   "option_b": "Ventricular depolarisation",
+   "option_c": "Atrial repolarisation",
+   "option_d": "Ventricular repolarisation",
+   "answer": "A",
+   "explanation": "X is the P wave: depolarisation of the atria.",
+   "image": "STPM-964-2023-U2-Q03.jpg",
+   "alt": "",
+   "src": "STPM-964-2023-U2-Q03",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Four medical conditions that affect the health of the heart are given below\nI. Hypertension\nII. Arteriosclerosis\nIII. The blockage of the coronary artery\nIV. The oxygen deprivation of the cardiac muscle\nWhich medical conditions may cause myocardial infarction?",
+   "option_a": "I and II",
+   "option_b": "I and III",
+   "option_c": "II and IV",
+   "option_d": "III and IV",
+   "answer": "D",
+   "explanation": "Myocardial infarction occurs when a blocked coronary artery (III) deprives the cardiac muscle of oxygen (IV).",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2025-MAIN-Q04",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which section of the vascular plant has the lowest water potential in relation to the soil?",
+   "option_a": "Section A",
+   "option_b": "Section B",
+   "option_c": "Section C",
+   "option_d": "Section D",
+   "answer": "B",
+   "explanation": "The leaf has the lowest (most negative) water potential, because transpiration creates the tension that draws water up from the soil. Section B is a leaf.",
+   "image": "STPM-964-2025-U2-Q05.jpg",
+   "alt": "",
+   "src": "STPM-964-2025-U2-Q05",
+   "ans_src": "claude-reasoned"
   }
  ],
  "b10": [
