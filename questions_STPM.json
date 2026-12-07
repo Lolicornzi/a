@@ -9731,15 +9731,16 @@
  ],
  "b08": [
   {
-   "question": "Which terminologies correspond correctly to their descriptions regarding lung volume? Description The volume of inhaled and exhaled air of each breathing The volume of maximal inhalation and exhalation of air The air that cannot be expired with force exhalation Terminology",
-   "option_a": "Vital capacity",
-   "option_b": "Tidal volume",
-   "option_c": "Residual volume",
-   "option_d": "Expiratory reserve volume The maximal reservoir of air in the lungs",
+   "question": "Which terminologies correspond correctly to their descriptions regarding lung volume?",
+   "option_a": "Vital capacity | The volume of inhaled and exhaled air of each breathing",
+   "option_b": "Tidal volume | The volume of maximal inhalation and exhalation of air",
+   "option_c": "Residual volume | The air that cannot be expired with force exhalation",
+   "option_d": "Expiratory reserve volume | The maximal reservoir of air in the lungs",
    "answer": "C",
    "explanation": "Residual volume is air remaining in lungs after forced exhalation.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2025-U2-Q02"
   },
   {
    "question": "Which is true about the Bohr effect?",
@@ -9750,7 +9751,8 @@
    "answer": "C",
    "explanation": "Bohr effect: lower pH (higher CO2) decreases Hb affinity for O2, shifting ODC right.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2025-MAIN-Q01"
   },
   {
    "question": "Which is the definition of vital capacity?",
@@ -9761,7 +9763,8 @@
    "answer": "B",
    "explanation": "Vital capacity = Tidal volume + IRV + ERV.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2024-U2-Q02"
   },
   {
    "question": "Which condition is maintained by the chloride shift in the red blood cells?",
@@ -9772,7 +9775,8 @@
    "answer": "C",
    "explanation": "Chloride shift (Cl- enters RBC as HCO3- leaves) maintains electrical neutrality.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2024-MAIN-Q01"
   },
   {
    "question": "Which of the following triggers the activation of proton pump in the guard cells?",
@@ -9783,7 +9787,8 @@
    "answer": "B",
    "explanation": "Blue light activates H+-ATPase proton pumps in guard cell plasma membranes.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2024-MAIN-Q02"
   },
   {
    "question": "Which is the function of surfactant produced by alveoli?",
@@ -9794,7 +9799,8 @@
    "answer": "B",
    "explanation": "Surfactant reduces surface tension in alveoli, preventing collapse.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2023-U2-Q01"
   },
   {
    "question": "Which is the main method of CO2 transportation in the blood?",
@@ -9805,7 +9811,8 @@
    "answer": "D",
    "explanation": "~70-85% of CO2 is transported as hydrogen carbonate ions (HCO3-) in plasma.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2023-MAIN-Q01"
   },
   {
    "question": "Which is true about the mechanism of inhalation of humans?",
@@ -9816,7 +9823,8 @@
    "answer": "A",
    "explanation": "Inhalation involves contraction of the diaphragm and external intercostal muscles.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2023-MAIN-Q02"
   },
   {
    "question": "Which of the following causes stomatal opening?",
@@ -9827,7 +9835,8 @@
    "answer": "C",
    "explanation": "Higher osmotic concentration draws water into guard cells, opening stomata.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2022-U2-Q02"
   },
   {
    "question": "Which factor of the blood is detected by the chemoreceptors of a person at high altitude?",
@@ -9838,7 +9847,8 @@
    "answer": "A",
    "explanation": "[Updated to official MPM 2022/1 key: A] At high altitude, hyperventilation due to low PO2 blows off CO2, causing a decrease in blood CO2 concentration (corrected from B).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2022-MAIN-Q01"
   },
   {
    "question": "Which processes occur during the opening of stomata? I.   The pumping of protons into the guard cells II.  The activation of the proton pump by the blue light III. The movement of potassium ions into the guard cells IV. The outward movement of chloride ions from the guard cells",
@@ -9849,7 +9859,8 @@
    "answer": "C",
    "explanation": "Blue light activates proton pumps (II), driving K+ influx into guard cells (III).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2022-MAIN-Q02"
   },
   {
    "question": "The dissociation of carbonic acid into bicarbonate ions and hydrogen ions is catalysed by carbonic anhydrase. Which component of blood enables the dissociation reaction to occur?",
@@ -9860,7 +9871,8 @@
    "answer": "B",
    "explanation": "Carbonic anhydrase is located inside erythrocytes.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2021-MAIN-Q01"
   },
   {
    "question": "What happens when the chemoreceptors in the carotid artery are stimulated? I. The stimulation of the expiratory centre in the hindbrain II. The decreased in the volume of the lungs III. The contraction of the diaphragm muscles IV. The expansion of the lungs",
@@ -9871,7 +9883,8 @@
    "answer": "D",
    "explanation": "Carotid chemoreceptor stimulation triggers diaphragm contraction (III) and lung expansion (IV).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2021-MAIN-Q02"
   },
   {
    "question": "Which is not the function of surfactant in gaseous exchange in the lungs?",
@@ -9882,7 +9895,8 @@
    "answer": "C",
    "explanation": "Surfactant reduces (not increases) surface tension.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2020-U2-Q01"
   },
   {
    "question": "The lung capacity of a man is given below. Tidal volume Inspiratory reserve volume Expiratory reserve volume Residual volume Vital capacity = 0.40 dm3 = 1.55 dm3 = 1.50 dm3 = 1.45 dm3 = 3.45 dm3 What is the total lung capacity of the man?",
@@ -9893,10 +9907,11 @@
    "answer": "D",
    "explanation": "Total lung capacity = VC + RV = 3.45 + 1.45 = 4.90 dm3.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2020-U2-Q02"
   },
   {
-   "question": "The events in breathing mechanisms are given below. I.  Nerve impulses are sent to the inspiratory centre II.  External intercostal muscles and diaphragm contract faster III. IV.  Medulla sends impulses to external intercostal muscles and diaphragm via vagus nerve",
+   "question": "The events in breathing mechanisms are given below.\nI. Nerve impulses are sent to the inspiratory centre\nII. External intercostal muscles and diaphragm contract faster\nIII. The chemoreceptors detect the decrease in CO2 concentration\nIV. Medulla sends impulses to external intercostal muscles and diaphragm via vagus nerve",
    "option_a": "I and II",
    "option_b": "I and III",
    "option_c": "II and IV",
@@ -9904,7 +9919,8 @@
    "answer": "A",
    "explanation": "Impulses go to inspiratory centre (I), making external intercostals & diaphragm contract faster (II).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2020-MAIN-Q01"
   },
   {
    "question": "Which are true about stomata? I.  Reduce water loss II.  Not involved in photosyhthesis III.  Regulate the opening and closing of the pores IV.  Enable gas exchange between atmosphere and plants",
@@ -9915,7 +9931,8 @@
    "answer": "B",
    "explanation": "[Updated to official MPM 2020/2 key: B] Stomata regulate pore opening/closing (III) to enable gas exchange (IV).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2020-MAIN-Q02"
   },
   {
    "question": "Which are true about the process of inspiration? I. The inspiratory centre sends out nerve impulse via phrenic nerves to the external intercostal muscles and via thoracic nerves to the diaphragm II. The level of CO₂ increases in blood plasma which is detected by the chemoreceptors III. The external intercostal muscles contract IV. The diaphragm muscles relax",
@@ -9926,7 +9943,8 @@
    "answer": "C",
    "explanation": "High blood CO2 detected by chemoreceptors (II); external intercostal muscles contract (III).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2019-U2-Q02"
   },
   {
    "question": "Which is the main factor in the blood detected by chemoreceptors located in the carotid and aortic bodies during vigorous activity?",
@@ -9937,7 +9955,8 @@
    "answer": "D",
    "explanation": "Increased H+ concentration is the main stimulus for carotid/aortic chemoreceptors.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2019-MAIN-Q01"
   },
   {
    "question": "Which of the following occur in the guard cells of a plant during the day? I. Guard cells lose their turgidity II. Hydrogen ions are actively transported into the guard cells III. Water potential of the guard cells becomes more negative IV. Guard cells actively accumulate potassium ions from neighbouring cells",
@@ -9948,10 +9967,11 @@
    "answer": "D",
    "explanation": "Guard cells actively accumulate K+ (IV), making water potential more negative (III).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2019-MAIN-Q02"
   },
   {
-   "question": "Which situations would promote the opening of stomata of Hibiscus rosa-sinensis? I. The plants are supplied with sufficient water II. The leaves are exposed to blue light III. The roots are supplied with fertilisers rich in potassium ions IV. The plants are exposed to high concentration of abscisic acid",
+   "question": "Which situations would promote the opening of stomata of Hibiscus rosa-sinensis?\nI. The plants are supplied with sufficient water\nII. The roots are supplied with fertilisers rich in potassium ions\nIII. The leaves are exposed to blue light\nIV. The plants are exposed to high concentration of abscisic acid",
    "option_a": "I and II",
    "option_b": "I and III",
    "option_c": "II and IV",
@@ -9959,7 +9979,8 @@
    "answer": "B",
    "explanation": "Sufficient water (I) and blue light exposure (III) promote stomatal opening.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2018-U2-Q02"
   },
   {
    "question": "Which is true about haemoglobin when blood pH increases from 7.2 to 7.4?",
@@ -9970,7 +9991,8 @@
    "answer": "C",
    "explanation": "Increasing blood pH (7.2 to 7.4) increases haemoglobin's affinity for O2.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2018-MAIN-Q01"
   },
   {
    "question": "Which is true about the vital capacity of the lung?",
@@ -9981,7 +10003,8 @@
    "answer": "A",
    "explanation": "Vital capacity is the maximum volume of air exhaled after deepest inhalation.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2018-MAIN-Q02"
   },
   {
    "question": "Which is the main factor detected by chemoreceptor that controls the breathing rate?",
@@ -9992,7 +10015,8 @@
    "answer": "B",
    "explanation": "Chemoreceptors mainly detect changes in H+ concentration (pH).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2017-U2-Q01"
   },
   {
    "question": "The main function of cilia which line the respiratory surface is to",
@@ -10003,7 +10027,8 @@
    "answer": "C",
    "explanation": "Cilia sweep mucus and trapped particles upward to the pharynx.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2017-MAIN-Q02"
   },
   {
    "question": "What would happen to the oxyhaemoglobin dissociation curve during vigorous exercise?",
@@ -10014,7 +10039,8 @@
    "answer": "D",
    "explanation": "During vigorous exercise, lower pH reduces haemoglobin's affinity for O2.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2016-U2-Q01"
   },
   {
    "question": "Which external factor would maximise the opening of stomata if the factor is decreased?",
@@ -10025,7 +10051,8 @@
    "answer": "B",
    "explanation": "Lower wind speed reduces transpiration stress, allowing stomata to open more fully.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2016-U2-Q02"
   },
   {
    "question": "Which statements are true about human myoglobin? I.  Myoglobin releases oxygen easily to muscle cells II.  Myoglobin retains its oxygen in resting cells III.  Myoglobin only releases its oxygen when the supply of oxyhaemoglobin is insufficient IV.  Myoglobin has a low affinity towards carbon dioxide",
@@ -10036,7 +10063,8 @@
    "answer": "C",
    "explanation": "Myoglobin retains O2 in resting muscle (II) and releases it when oxyhaemoglobin is insufficient (III).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2016-MAIN-Q01"
   },
   {
    "question": "Which part of the brain controls the breathing rate?",
@@ -10047,7 +10075,8 @@
    "answer": "D",
    "explanation": "Respiratory control centre is in the medulla oblongata.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2016-MAIN-Q02"
   },
   {
    "question": "Which condition will force the haemoglobin to release its oxygen load?",
@@ -10058,18 +10087,20 @@
    "answer": "A",
    "explanation": "Increased H+ in RBCs (Bohr effect) forces haemoglobin to release O2.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2014-U2-Q01"
   },
   {
-   "question": "What causes the guard cells to open and close? Guard cells open Guard cells close Solute pressure is high in guard cells Solute pressure is low in guard cells Influx of potassium ions into the guard cells",
-   "option_a": "Solute pressure is low in guard cells",
-   "option_b": "Solute pressure is high in guard cells",
-   "option_c": "High level of abscisic acid in the leaves Low level of abscisic acid in the leaves",
-   "option_d": "Efflux of potassium ions from the guard cells",
+   "question": "What causes the guard cells to open and close?",
+   "option_a": "Guard cells open: Solute pressure is low in guard cells | Guard cells close: Solute pressure is high in guard cells",
+   "option_b": "Guard cells open: Solute pressure is high in guard cells | Guard cells close: Solute pressure is low in guard cells",
+   "option_c": "Guard cells open: High level of abscisic acid in the leaves | Guard cells close: Low level of abscisic acid in the leaves",
+   "option_d": "Guard cells open: Efflux of potassium ions from the guard cells | Guard cells close: Influx of potassium ions into the guard cells",
    "answer": "B",
    "explanation": "High solute pressure in guard cells opens stomata; low solute pressure closes them.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2014-U2-Q02"
   },
   {
    "question": "Which statement explains the presence of myoglobin in active tissue?",
@@ -10080,7 +10111,8 @@
    "answer": "B",
    "explanation": "Myoglobin stores O2 and enhances oxygen supply in active muscle.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2014-MAIN-Q01"
   },
   {
    "question": "The events that lead to the closing of stomata are as follows: I. The loss of K⁺ ions from the cells II. The loss of Cl⁻ ions from the cells III. The transfer of Ca²⁺ ions from the vacuole to the cytoplasm IV. The binding of abscisic acid to receptors on the surface of the plasma membrane of the guard cells. Which sequence of events is correct for the closing of the stomata?",
@@ -10091,7 +10123,8 @@
    "answer": "D",
    "explanation": "ABA binds receptors (IV) -> Ca2+ release (III) -> K+ loss (I) and Cl- loss (II).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2014-MAIN-Q02"
   },
   {
    "question": "The chemoreceptor at the carotid body is stimulated when",
@@ -10102,7 +10135,8 @@
    "answer": "D",
    "explanation": "Carotid body chemoreceptors are stimulated when blood CO2 is high.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2013-U2-Q01"
   },
   {
    "question": "Which is the main stimulus that controls the breathing rate of humans under a resting condition?",
@@ -10113,7 +10147,8 @@
    "answer": "D",
    "explanation": "Blood CO2 concentration is the main resting stimulus for breathing rate.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2013-U2-Q02"
   },
   {
    "question": "Chloride shift is a process in which",
@@ -10124,7 +10159,8 @@
    "answer": "C",
    "explanation": "Chloride shift: Cl- diffuses into RBCs to replace HCO3- diffusing out.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2013-MAIN-Q02"
   },
   {
    "question": "The process involved in the regulation of stomatal opening and closing are as follows: I.  Moving out of potassium ions from the guard cell II.  Active accumulation of potassium ions in the guard cell III.  Conversion of starch into glucose in the guard cell IV.  The expansion of the outer wall is more than that of the inner wall Which processes cause the opening of the stomata?",
@@ -10135,7 +10171,8 @@
    "answer": "D",
    "explanation": "K+ accumulation (II), starch->glucose (III), and outer wall expansion (IV) open stomata.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2011-MAIN-Q14"
   },
   {
    "question": "Carbon dioxide is transported in the red blood cell as",
@@ -10146,7 +10183,8 @@
    "answer": "A",
    "explanation": "Inside RBCs, CO2 binds haemoglobin as carbaminohaemoglobin.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2010-MAIN-Q13"
   },
   {
    "question": "Which condition causes the closing of a stoma?",
@@ -10157,7 +10195,8 @@
    "answer": "D",
    "explanation": "High abscisic acid (ABA) during stress triggers stomatal closure.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2008-MAIN-Q20"
   },
   {
    "question": "The main function of a stoma is to",
@@ -10168,7 +10207,8 @@
    "answer": "D",
    "explanation": "Stomata allow gas diffusion while regulating water loss.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2007-MAIN-Q14"
   },
   {
    "question": "The Bohr's effect is very important to actively respiring cells because",
@@ -10179,7 +10219,8 @@
    "answer": "A",
    "explanation": "Bohr effect: high CO2 causes faster release of O2 to active cells.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2007-MAIN-Q15"
   },
   {
    "question": "During respiration, chemoreceptors are stimulated by the level of",
@@ -10190,7 +10231,8 @@
    "answer": "D",
    "explanation": "Chemoreceptors are stimulated by blood CO2 level.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2006-MAIN-Q14"
   },
   {
    "question": "The opening and closing of a stoma are controlled by I.  the presence of light II.  the osmotic pressure of the guard cells III.  the accumulation of potassium ions in the guard cells IV.  an excess of carbon dioxide in the air space between the cells",
@@ -10201,7 +10243,8 @@
    "answer": "A",
    "explanation": "Light (I), osmotic pressure (II), and K+ accumulation (III) control stomata.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2006-MAIN-Q16"
   },
   {
    "question": "The lowering of pH of human blood causes",
@@ -10212,7 +10255,8 @@
    "answer": "B",
    "explanation": "Lower blood pH stimulates chemoreceptors, increasing heart rate.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2005-MAIN-Q14"
   },
   {
    "question": "Which of the following factors cause the stomata to open? I.  Light II.  Inadequate water supply III.  Moderate temperature IV.  Low carbon dioxide concentration",
@@ -10223,7 +10267,8 @@
    "answer": "C",
    "explanation": "Light (I), moderate temp (III), and low CO2 (IV) open stomata.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2004-MAIN-Q18"
   },
   {
    "question": "Which molecules can bind to haemoglobin? I.  Oxygen II.  Carbon monoxide III.  Carbon dioxide",
@@ -10234,7 +10279,8 @@
    "answer": "D",
    "explanation": "Haemoglobin binds O2, CO, and CO2.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2003-MAIN-Q12"
   },
   {
    "question": "The maximum tidal volume during forced breathing is called",
@@ -10245,7 +10291,8 @@
    "answer": "A",
    "explanation": "Maximum tidal volume during forced breathing is vital capacity.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2003-MAIN-Q13"
   },
   {
    "question": "Which of the following is responsible for the transportation of carbon dioxide in the blood cells?",
@@ -10256,7 +10303,8 @@
    "answer": "D",
    "explanation": "Most CO2 is transported as hydrogen carbonate ions (HCO3-).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2003-MAIN-Q15"
   },
   {
    "question": "Which statements are true for myoglobin and haemoglobin molecules? I.  Both are conjugated proteins. II.  Both are efficient oxygen carriers. III.  Their prosthetic group is haem. IV.  Both are secondary proteins.",
@@ -10267,7 +10315,8 @@
    "answer": "B",
    "explanation": "Both are conjugated proteins (I), O2 carriers (II), with haem (III).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2003-MAIN-Q16"
   },
   {
    "question": "In the respiratory rate regulatory, when the partial pressure of carbon dioxide in the leg muscle increases following a workout, the action that does not happen to correct the situation is",
@@ -10278,7 +10327,8 @@
    "answer": "B",
    "explanation": "Diaphragm and intercostals contract more forcefully, not relax.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2002-MAIN-Q14"
   },
   {
    "question": "The reversible reaction between haemoglobin and oxygen during respiration occurs according to the following equation: Haemoglobin + O₂ ⇌ Oxyhaemoglobin. What will happen to the above reaction if the carbon dioxide concentration in the blood increases?",
@@ -10289,7 +10339,8 @@
    "answer": "A",
    "explanation": "High CO2 lowers pH, shifting Hb + 4O2 <-> HbO8 left.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2001-MAIN-Q13"
   },
   {
    "question": "Which of these are correct about myoglobin and haemoglobin molecules? I.  Both are structured as quarterner protein. II.  Both are conjugate protein. III.  Both are efficient oxygen carriers. IV.  Both have haem.",
@@ -10300,7 +10351,8 @@
    "answer": "D",
    "explanation": "Both are conjugated (II), O2 carriers (III), with haem (IV).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2001-MAIN-Q14"
   },
   {
    "question": "Which of these are the roles of carbonic anhydrase enzyme in the process of gas exchange in humans? I. Increases the release of CO₂ gas to the lungs II. Increases the capillary wall's absorbability of oxygen gas III. Increases the concentration of H⁺ in the red blood cell at tissue level IV. Increases the concentration of HCO₃⁻ in the red blood cell at tissue level",
@@ -10311,7 +10363,8 @@
    "answer": "C",
    "explanation": "Carbonic anhydrase speeds CO2 release in lungs (I) and H+/HCO3- formation in tissues (III, IV).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2001-MAIN-Q15"
   },
   {
    "question": "Myoglobin is found in large quantities in depressor as well as elevator muscles in flying animals",
@@ -10322,7 +10375,8 @@
    "answer": "B",
    "explanation": "Myoglobin supplies O2 to flight muscles when PO2 is very low.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2001-MAIN-Q16"
   },
   {
    "question": "Which of the following explains Bohr effect?",
@@ -10333,7 +10387,8 @@
    "answer": "D",
    "explanation": "Bohr effect: influence of CO2 concentration on oxyhaemoglobin dissociation.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2000-MAIN-Q20"
   },
   {
    "question": "The opening of the stoma involves",
@@ -10344,7 +10399,8 @@
    "answer": "A",
    "explanation": "Stomatal opening involves increased osmotic concentration in guard cells.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-1999-MAIN-Q22"
   },
   {
    "question": "The following reaction occurs in the human blood: Oxyhaemoglobin ⇌ haemoglobin + oxygen. The reaction shifts to the right when: I. blood flows through the capillaries in the lung II. blood flows through the capillaries in the liver III. the concentration of hydrogen ion in the blood increases IV. the partial pressure of carbon dioxide in the blood decreases",
@@ -10355,7 +10411,99 @@
    "answer": "D",
    "explanation": "In original numbering (I=lung, II=liver, III=H+ increases, IV=PCO2 decreases), reaction shifts right in liver (II) and high H+ (III) -> D.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-1999-MAIN-Q25"
+  },
+  {
+   "question": "Which are true about the guard cells of a leaf?\nI. Lack of chloroplast\nII. The outer wall can extend\nIII. Modified from mesophyll cells\nIV. Adjacent to the subsidiary cells",
+   "option_a": "I and III",
+   "option_b": "I and IV",
+   "option_c": "II and III",
+   "option_d": "II and IV",
+   "answer": "D",
+   "explanation": "Guard cells are modified epidermal cells that contain chloroplasts, so I and III are false. Their outer walls are thinner and can stretch as the cell becomes turgid (II), and they lie next to subsidiary cells (IV). Answer: II and IV.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2021-U2-Q02",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The lung volumes and the lung capacities of a student are shown in the table below.\n| Lung volume/capacity | Vital capacity | Inspiratory reserve volume | Expiratory reserve volume | Residual volume |\n| Volume (cm3) | 3000 | 1300 | 1300 | 1500 |\nWhat is the tidal volume of the student?",
+   "option_a": "400cm3",
+   "option_b": "1500cm3",
+   "option_c": "2600cm3",
+   "option_d": "4500cm3",
+   "answer": "A",
+   "explanation": "Vital capacity = tidal volume + inspiratory reserve + expiratory reserve. So tidal volume = 3000 - 1300 - 1300 = 400 cm3.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2017-U2-Q02",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The pathways of nerve impulses which occur during and after exercise in the respiratory control centre in humans are given below.\nI. Respiratory centre receives nerve impulses from stretch receptors\nII. Respiratory centre sends nerve impulses to diaphragm and intercostal muscles\nIII. Respiratory centre receives nerve impulses from chemoreceptor cells\nIV. Respiratory centre sends nerve impulses to diaphragm and intercostal muscles to decrease breathing rate back to normal\nWhich is the correct sequence of the pathways?",
+   "option_a": "I, II, III and IV",
+   "option_b": "I, III, II and IV",
+   "option_c": "III, I, II and IV",
+   "option_d": "III, II, I and IV",
+   "answer": "D",
+   "explanation": "During exercise the chemoreceptors detect the rise in CO2 (III), the respiratory centre signals the diaphragm and intercostal muscles (II), stretch receptors then send feedback to the centre (I), and the centre slows breathing back to normal (IV): III, II, I and IV.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2015-U2-Q02",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The oxygen dissociation curve for the haemoglobin of an individual is further left compared to the\noxygen dissociation curve for the haemoglobin of a normal individual. \nWhich statements are true of that individual?\nI. The individual migrates from a low altitude to a high altitude.\nII. The individual migrates from a high altitude to a low altitude.\nIII. The total haemoglobin and red blood cell count of the individual increases.\nIV. The total haemoglobin and red blood cell count of the individual decreases.",
+   "option_a": "I and III",
+   "option_b": "I and IV",
+   "option_c": "II and III",
+   "option_d": "II and IV",
+   "answer": "A",
+   "explanation": "A curve shifted to the left means haemoglobin has a higher affinity for oxygen, as in people moving to a high altitude, where low oxygen makes the body raise its haemoglobin and red blood cell count: I and III.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2008-MAIN-Q14",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The events which lead to the opening of a stoma are as follows:\nI. The stoma is open.\nII. The guard cells become turgid.\nIII. The water potential of the guard cells decreases.\nIV. Water enters the guard cells osmotically.\nV. Potassium ions are actively transported into the guard cells.\nWhich sequence of events is correct?",
+   "option_a": "III, IV, V, II, I",
+   "option_b": "III, V, IV, II, I",
+   "option_c": "V, III, IV, II, I",
+   "option_d": "V, IV, III, II, I",
+   "answer": "C",
+   "explanation": "Potassium ions are actively pumped into the guard cells (V), lowering their water potential (III), so water enters by osmosis (IV), the guard cells become turgid (II), and the stoma opens (I).",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2008-MAIN-Q15",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which of the following are the effects of abscisic acid on a stoma?\nI. The guard cells become turgid.\nII. The guard cells become flaccid.\nIII. The potassium ions are transported out of the guard cells.\nIV. The potassium ions are actively transported into the guard cells.",
+   "option_a": "I and III",
+   "option_b": "I and IV",
+   "option_c": "II and III",
+   "option_d": "II and IV",
+   "answer": "C",
+   "explanation": "Abscisic acid makes potassium ions leave the guard cells, so water leaves by osmosis and the guard cells become flaccid, closing the stoma: II and III.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2006-MAIN-Q15",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which of the following describe the chemoreceptor at the carotid body in the regulation of the rate of respiration in humans?\nI. Sensitive to the rise of blood pH\nII. Sensitive to the rise in osmotic pressure of blood\nIII. Sensitive to the very low partial pressure of blood oxygen\nIV. Sensitive to the rise in partial pressure of blood carbon dioxide",
+   "option_a": "I and II",
+   "option_b": "I and IV",
+   "option_c": "II and III",
+   "option_d": "III and IV",
+   "answer": "D",
+   "explanation": "The carotid body chemoreceptors respond to a very low partial pressure of oxygen (III) and a rise in the partial pressure of carbon dioxide (IV). Blood pH falls, not rises, and they do not sense osmotic pressure.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2005-MAIN-Q13",
+   "ans_src": "claude-reasoned"
   }
  ],
  "b09": [
