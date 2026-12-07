@@ -9966,7 +9966,8 @@
    "explanation": "Increased H+ concentration is the main stimulus for carotid/aortic chemoreceptors.",
    "image": "",
    "alt": "",
-   "src": "STPM-964-2019-MAIN-Q01"
+   "src": "STPM-964-2019-MAIN-Q01",
+   "ans_src": "mpm-official"
   },
   {
    "question": "Which of the following occur in the guard cells of a plant during the day? I. Guard cells lose their turgidity II. Hydrogen ions are actively transported into the guard cells III. Water potential of the guard cells becomes more negative IV. Guard cells actively accumulate potassium ions from neighbouring cells",
@@ -9978,7 +9979,8 @@
    "explanation": "Guard cells actively accumulate K+ (IV), making water potential more negative (III).",
    "image": "",
    "alt": "",
-   "src": "STPM-964-2019-MAIN-Q02"
+   "src": "STPM-964-2019-MAIN-Q02",
+   "ans_src": "mpm-official"
   },
   {
    "question": "Which situations would promote the opening of stomata of Hibiscus rosa-sinensis?\nI. The plants are supplied with sufficient water\nII. The roots are supplied with fertilisers rich in potassium ions\nIII. The leaves are exposed to blue light\nIV. The plants are exposed to high concentration of abscisic acid",
@@ -11257,7 +11259,8 @@
    "explanation": "Symplast transports water/ions (I) via cytosol and plasmodesmata (IV).",
    "image": "",
    "alt": "",
-   "src": "STPM-964-2019-MAIN-Q03"
+   "src": "STPM-964-2019-MAIN-Q03",
+   "ans_src": "mpm-official"
   },
   {
    "question": "The blood vessels that transport substances between maternal and foetal tissues in human are derived from",
@@ -11269,7 +11272,8 @@
    "explanation": "Umbilical blood vessels are derived from allantois.",
    "image": "",
    "alt": "",
-   "src": "STPM-964-2019-MAIN-Q05"
+   "src": "STPM-964-2019-MAIN-Q05",
+   "ans_src": "mpm-official"
   },
   {
    "question": "Which of the following is not a pathway of blood in humans?",
