@@ -10004,7 +10004,8 @@
    "explanation": "Increasing blood pH (7.2 to 7.4) increases haemoglobin's affinity for O2.",
    "image": "",
    "alt": "",
-   "src": "STPM-964-2018-MAIN-Q01"
+   "src": "STPM-964-2018-MAIN-Q01",
+   "ans_src": "mpm-official"
   },
   {
    "question": "Which is true about the vital capacity of the lung?",
@@ -10016,7 +10017,8 @@
    "explanation": "Vital capacity is the maximum volume of air exhaled after deepest inhalation.",
    "image": "",
    "alt": "",
-   "src": "STPM-964-2018-MAIN-Q02"
+   "src": "STPM-964-2018-MAIN-Q02",
+   "ans_src": "mpm-official"
   },
   {
    "question": "Which is the main factor detected by chemoreceptor that controls the breathing rate?",
@@ -11223,7 +11225,8 @@
    "explanation": "P = atrial depolarisation; T = ventricular repolarisation.",
    "image": "STPM-964-2018-MAIN-Q03.jpg",
    "alt": "",
-   "src": "STPM-964-2018-MAIN-Q03"
+   "src": "STPM-964-2018-MAIN-Q03",
+   "ans_src": "mpm-official"
   },
   {
    "question": "Which of the following initiates depolarisation waves of the heart?",
@@ -11660,12 +11663,12 @@
    "option_b": "I and IV",
    "option_c": "II and III",
    "option_d": "III and IV",
-   "answer": "B",
-   "explanation": "Q is the source bulb: its high solute concentration draws water in by osmosis, so its pressure potential is higher than in P (I) and its water potential is more negative than the surrounding water (IV). Water potential in P is less negative than in Q, so II is false.",
+   "answer": "D",
+   "explanation": "Official MPM key is D. Q is the source bulb, so its solute concentration is higher than in P (III) and its water potential is more negative than the surrounding water (IV), which is why water enters Q by osmosis.",
    "image": "STPM-964-2018-MAIN-Q04.jpg",
    "alt": "",
    "src": "STPM-964-2018-MAIN-Q04",
-   "ans_src": "claude-reasoned"
+   "ans_src": "mpm-official"
   },
   {
    "question": "Which statements are true about translocation according to pressure-flow hypothesis? \nI. The substances move at different rates, in opposite directions in the sieve tube\nII. Water is pulled up the xylem as a result of a tension produced at the top of the plant\nIII. Sieve tube elements near the sink have higher solute potential than the surrounding tissues\nIV. The difference in hydrostatic pressure drives the bulk flow of phloem sap from the source to the sink",
