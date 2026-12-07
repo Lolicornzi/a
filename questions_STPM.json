@@ -9812,7 +9812,8 @@
    "explanation": "~70-85% of CO2 is transported as hydrogen carbonate ions (HCO3-) in plasma.",
    "image": "",
    "alt": "",
-   "src": "STPM-964-2023-MAIN-Q01"
+   "src": "STPM-964-2023-MAIN-Q01",
+   "ans_src": "mpm-official"
   },
   {
    "question": "Which is true about the mechanism of inhalation of humans?",
@@ -9824,7 +9825,8 @@
    "explanation": "Inhalation involves contraction of the diaphragm and external intercostal muscles.",
    "image": "",
    "alt": "",
-   "src": "STPM-964-2023-MAIN-Q02"
+   "src": "STPM-964-2023-MAIN-Q02",
+   "ans_src": "mpm-official"
   },
   {
    "question": "Which of the following causes stomatal opening?",
@@ -9848,7 +9850,8 @@
    "explanation": "[Updated to official MPM 2022/1 key: A] At high altitude, hyperventilation due to low PO2 blows off CO2, causing a decrease in blood CO2 concentration (corrected from B).",
    "image": "",
    "alt": "",
-   "src": "STPM-964-2022-MAIN-Q01"
+   "src": "STPM-964-2022-MAIN-Q01",
+   "ans_src": "mpm-official"
   },
   {
    "question": "Which processes occur during the opening of stomata? I.   The pumping of protons into the guard cells II.  The activation of the proton pump by the blue light III. The movement of potassium ions into the guard cells IV. The outward movement of chloride ions from the guard cells",
@@ -9860,7 +9863,8 @@
    "explanation": "Blue light activates proton pumps (II), driving K+ influx into guard cells (III).",
    "image": "",
    "alt": "",
-   "src": "STPM-964-2022-MAIN-Q02"
+   "src": "STPM-964-2022-MAIN-Q02",
+   "ans_src": "mpm-official"
   },
   {
    "question": "The dissociation of carbonic acid into bicarbonate ions and hydrogen ions is catalysed by carbonic anhydrase. Which component of blood enables the dissociation reaction to occur?",
@@ -11343,7 +11347,8 @@
    "explanation": "QRS wave = propagation of impulse throughout ventricles.",
    "image": "STPM-964-2022-MAIN-Q03.jpg",
    "alt": "",
-   "src": "STPM-964-2022-MAIN-Q03"
+   "src": "STPM-964-2022-MAIN-Q03",
+   "ans_src": "mpm-official"
   },
   {
    "question": "Which process causes the phenomenon of guttation that could be seen in the early morning?",
@@ -11355,7 +11360,8 @@
    "explanation": "Guttation is caused by upward movement of water/minerals by root pressure.",
    "image": "",
    "alt": "",
-   "src": "STPM-964-2022-MAIN-Q04"
+   "src": "STPM-964-2022-MAIN-Q04",
+   "ans_src": "mpm-official"
   },
   {
    "question": "Which is the consequence of atherosclerosis?",
@@ -11709,7 +11715,7 @@
    "image": "",
    "alt": "",
    "src": "STPM-964-2023-MAIN-Q03",
-   "ans_src": "claude-reasoned"
+   "ans_src": "mpm-official"
   },
   {
    "question": "The set up of an experiment to study the uptake and the loss of water by a plant is shown in the diagram\nbelow. \nThe insertion of the capillary tube into the xylem resulted in the xylem sap flows out of the capillary tube\ndue to\nI. Capillarity\nII. Evaporation\nIII. Transpiration\nIV. Hydrostatic pressure",
@@ -11722,7 +11728,7 @@
    "image": "STPM-964-2023-MAIN-Q05.jpg",
    "alt": "",
    "src": "STPM-964-2023-MAIN-Q05",
-   "ans_src": "claude-reasoned"
+   "ans_src": "mpm-official"
   },
   {
    "question": "The electrocardiogram of a normal cardiac cycle is shown in the diagram below. \nWhich is the event that occurs at X?",
