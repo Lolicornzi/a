@@ -9878,7 +9878,8 @@
    "explanation": "Carbonic anhydrase is located inside erythrocytes.",
    "image": "",
    "alt": "",
-   "src": "STPM-964-2021-MAIN-Q01"
+   "src": "STPM-964-2021-MAIN-Q01",
+   "ans_src": "mpm-official"
   },
   {
    "question": "What happens when the chemoreceptors in the carotid artery are stimulated? I. The stimulation of the expiratory centre in the hindbrain II. The decreased in the volume of the lungs III. The contraction of the diaphragm muscles IV. The expansion of the lungs",
@@ -9890,7 +9891,8 @@
    "explanation": "Carotid chemoreceptor stimulation triggers diaphragm contraction (III) and lung expansion (IV).",
    "image": "",
    "alt": "",
-   "src": "STPM-964-2021-MAIN-Q02"
+   "src": "STPM-964-2021-MAIN-Q02",
+   "ans_src": "mpm-official"
   },
   {
    "question": "Which is not the function of surfactant in gaseous exchange in the lungs?",
@@ -11313,7 +11315,8 @@
    "explanation": "Cyanide stops active pumping of mineral ions into xylem that generates root pressure.",
    "image": "",
    "alt": "",
-   "src": "STPM-964-2021-MAIN-Q03"
+   "src": "STPM-964-2021-MAIN-Q03",
+   "ans_src": "mpm-official"
   },
   {
    "question": "Which blood vessel is involved in returning of lymph into the blood circulatory system?",
@@ -11693,7 +11696,7 @@
    "image": "STPM-964-2021-MAIN-Q05.jpg",
    "alt": "",
    "src": "STPM-964-2021-MAIN-Q05",
-   "ans_src": "claude-reasoned"
+   "ans_src": "mpm-official"
   },
   {
    "question": "Which statements are true about the transportation of water and mineral ions in plant roots? \nI. Mineral ions are absorbed by root hairs through active transport\nII. Water is absorbed by root hairs through osmosis and active transport\nIII. The transportation of water and mineral ions stops at Casparian strip in apoplast pathway\nIV. The transportation of water and mineral ions from cells to cells through the cell wall is known as the\nsymplast pathway",
