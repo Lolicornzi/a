@@ -10764,6 +10764,32 @@
    "option_b": "ODC: Shifted to the left; Explanation: More oxygen can be released by haemoglobin",
    "option_c": "ODC: Shifted to the right; Explanation: More oxygen can be absorbed by haemoglobin",
    "option_d": "ODC: Shifted to the right; Explanation: More oxygen can be released by haemoglobin"
+  },
+  {
+   "question": "The oxygen dissociation curves for haemoglobin are shown in the graph below. Which statement is true of the above curves?",
+   "option_a": "X is obtained when the partial pressure of oxygen increases.",
+   "option_b": "X indicates that the affinity of haemoglobin for oxygen decreases.",
+   "option_c": "Y indicates that the affinity of haemoglobin for oxygen decreases.",
+   "option_d": "The affinity of haemoglobin for oxygen is higher in Y than in X.",
+   "answer": "C",
+   "explanation": "Y lies below X, so haemoglobin in Y is less saturated at the same PO2, meaning its affinity for oxygen is lower than in X. (The printed option C says \"V\", taken to be a typo for Y.)",
+   "image": "STPM-964-2010-MAIN-Q17.jpg",
+   "alt": "",
+   "src": "STPM-964-2010-MAIN-Q17",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which process does not occur during the opening of stomata?",
+   "option_a": "Sugar is converted into starch.",
+   "option_b": "Starch is converted into malic acid.",
+   "option_c": "Water enters osmotically into the guard cells.",
+   "option_d": "Potassium ions diffuse into the guard cells from the adjacent cells.",
+   "answer": "A",
+   "explanation": "When stomata open, starch in the guard cells is broken down to malic acid and sugar, K+ enters and water follows by osmosis. Converting sugar into starch happens when stomata close.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2003-MAIN-Q14",
+   "ans_src": "claude-reasoned"
   }
  ],
  "b09": [
