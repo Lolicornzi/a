@@ -13284,6 +13284,19 @@
    "alt": "",
    "src": "STPM-964-2013-U2-Q08",
    "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which hormones will increase the production of cAMP in its mechanism of action?\nI. Glucagon\nII. Oestrogen\nIII. Adrenaline\nIV. Aldosterone",
+   "option_a": "I and III",
+   "option_b": "I and IV",
+   "option_c": "II and III",
+   "option_d": "III and IV",
+   "answer": "A",
+   "explanation": "Glucagon and adrenaline are non-steroid hormones that bind surface receptors and raise cAMP as a second messenger. Oestrogen and aldosterone are steroids that act on intracellular receptors. Note: the printed paper option A reads \"I and II\", but no printed option gives I and III, so option A was corrected to \"I and III\".",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2016-U2-Q04",
+   "ans_src": "claude-reasoned"
   }
  ],
  "b11": [
