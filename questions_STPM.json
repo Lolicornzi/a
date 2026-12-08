@@ -13258,6 +13258,19 @@
    "alt": "",
    "src": "STPM-964-2008-MAIN-Q22",
    "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The table shows some parts of the neuron and their functions. Parts: I synaptic knobs; II cell body; III Schwann cells; IV axon; V dendrites. Functions: a) to receive information from the receptor; b) to transmit the information received; c) to transmit information to a target organ; d) to coordinate all metabolic activities of cells; e) to wrap the axon and dendron. Which of the following is correct for the parts of the neuron and their functions?",
+   "option_a": "I: c; II: a; III: d; IV: e; V: b",
+   "option_b": "I: c; II: d; III: e; IV: b; V: a",
+   "option_c": "I: e; II: a; III: d; IV: b; V: c",
+   "option_d": "I: d; II: b; III: e; IV: c; V: a",
+   "answer": "B",
+   "explanation": "Synaptic knobs transmit information to the target organ (c), the cell body coordinates metabolic activities (d), Schwann cells wrap the axon (e), the axon transmits the information (b) and the dendrites receive information (a).",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2003-MAIN-Q22",
+   "ans_src": "claude-reasoned"
   }
  ],
  "b11": [
