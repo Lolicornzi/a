@@ -13271,6 +13271,19 @@
    "alt": "",
    "src": "STPM-964-2003-MAIN-Q22",
    "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The hormones secreted by the pituitary gland and their functions: Hormone: LH, ADH, oxytocin. Function: I induces uterine contraction; II produces more concentrated urine; III maintains progesterone production by the corpus luteum. Which hormones correspond correctly to their function?",
+   "option_a": "LH: I; ADH: II; Oxytocin: III",
+   "option_b": "LH: I; ADH: III; Oxytocin: II",
+   "option_c": "LH: II; ADH: III; Oxytocin: I",
+   "option_d": "LH: III; ADH: II; Oxytocin: I",
+   "answer": "D",
+   "explanation": "LH maintains the corpus luteum and its progesterone production (III), ADH makes more concentrated urine (II) and oxytocin induces uterine contraction (I).",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2013-U2-Q08",
+   "ans_src": "claude-reasoned"
   }
  ],
  "b11": [
