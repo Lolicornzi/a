@@ -11798,7 +11798,8 @@
    "answer": "A",
    "explanation": "Curare binds postsynaptic receptors (I) and blocks neurotransmitter binding (II).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2025-U2-Q06"
   },
   {
    "question": "What happens when sympathetic nerve is stimulated? I.  Constriction of pupil II. III. IV. Inhibition of peristalsis Stimulate the production of saliva Inhibition of the emptying of bladder",
@@ -11809,7 +11810,9 @@
    "answer": "D",
    "explanation": "Sympathetic inhibits peristalsis (II) and bladder emptying (IV).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2024-MAIN-Q05",
+   "ans_src": "mpm-official"
   },
   {
    "question": "Which of the following increases the speed of conduction of impulse along a neurone?",
@@ -11820,7 +11823,8 @@
    "answer": "C",
    "explanation": "Large axon diameter increases conduction speed.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2022-U2-Q05"
   },
   {
    "question": "The signalling pathway of the human nervous system is given below. What are represented by P, Q, and R? P",
@@ -11831,7 +11835,9 @@
    "answer": "D",
    "explanation": "P = Sensory neuron, Q = Motor neuron, R = Adrenal gland.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2022-MAIN-Q05",
+   "ans_src": "mpm-official"
   },
   {
    "question": "Potassium ions continuously outflow after an action potential. Hence, the membrane potential becomes more negative than the resting potential. Which is the phase that represents the event?",
@@ -11842,7 +11848,9 @@
    "answer": "C",
    "explanation": "Hyperpolarisation: membrane potential more negative than resting.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2022-MAIN-Q06",
+   "ans_src": "mpm-official"
   },
   {
    "question": "Which neurotransmitter is inhibited from binding with the receptor on the postsynaptic membrane in the presence of curare?",
@@ -11853,7 +11861,9 @@
    "answer": "D",
    "explanation": "Curare inhibits acetylcholine binding.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2021-MAIN-Q04",
+   "ans_src": "mpm-official"
   },
   {
    "question": "Which structure stores calcium ions in muscle fibres?",
@@ -11864,7 +11874,8 @@
    "answer": "B",
    "explanation": "Sarcoplasmic reticulum stores Ca2+.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2020-U2-Q04"
   },
   {
    "question": "Which structure is true about steroid hormones? I. Enter the nucleus II. Produces cascade effect III.  Causes long term effect IV. Presence of membrane receptor",
@@ -11875,7 +11886,8 @@
    "answer": "B",
    "explanation": "Steroid hormones enter nucleus (I) and cause long-term effects (III).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2020-U2-Q05"
   },
   {
    "question": "Which statement is true about the mechanism of action of cocaine?",
@@ -11886,7 +11898,9 @@
    "answer": "B",
    "explanation": "Cocaine blocks dopamine reuptake into presynaptic neurone.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2020-MAIN-Q05",
+   "ans_src": "mpm-official"
   },
   {
    "question": "Which structure does not increase the speed of impulse transmission along the axon?",
@@ -11897,7 +11911,8 @@
    "answer": "B",
    "explanation": "Dendrites do not increase impulse speed along axon.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2019-U2-Q03"
   },
   {
    "question": "Which statements are true about myelin sheath?",
@@ -11908,7 +11923,9 @@
    "answer": "A",
    "explanation": "Myelin sheath acts as an electrical insulator.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2018-MAIN-Q05",
+   "ans_src": "mpm-official"
   },
   {
    "question": "Some South American tribes use extracts from plants as poisons on the tip of arrows to hunt animals. These poisons show similar effects to curare which cause the animals unable to move far and escape. Which is the possible effect of the poisons on the animals that are /being hunt?",
@@ -11919,7 +11936,9 @@
    "answer": "B",
    "explanation": "Blocks acetylcholine at neuromuscular junction.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2018-MAIN-Q06",
+   "ans_src": "mpm-official"
   },
   {
    "question": "Which neurotransmitter is prevented from binding to its protein receptor at the neuromuscular junction by curare?",
@@ -11930,7 +11949,8 @@
    "answer": "C",
    "explanation": "Curare prevents acetylcholine binding.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2017-U2-Q06"
   },
   {
    "question": "The depolarisation of a neurone membrane is caused by the",
@@ -11941,7 +11961,8 @@
    "answer": "D",
    "explanation": "Depolarisation caused by Na+ influx reaching threshold.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2017-U2-Q07"
   },
   {
    "question": "The events during skeletal muscle contraction are given below. I.  Troponin changes shape exposing the actin binding site II.  Calcium is released and binds to the troponin complex III.  Tranverse tubules depolarise the sarcoplasmic reticulum IV.  Bending of the myosin heads exerts force on the thin filaments V.  Production of action potential across the post-synaptic membrane Which sequence of events is correct?",
@@ -11952,7 +11973,8 @@
    "answer": "D",
    "explanation": "V -> III -> II -> I -> IV.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2015-MAIN-Q06"
   },
   {
    "question": "The role of tropomyosin in skeletal muscle is to",
@@ -11963,7 +11985,8 @@
    "answer": "D",
    "explanation": "Tropomyosin blocks myosin-binding site on actin.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2014-MAIN-Q05"
   },
   {
    "question": "The following events occur during the transmission of an impulse across synapses I.   The acetylcholine is released into the presynaptic cleft II.  The calcium ion concentration increases in the synaptic knob III. The vesicles move towards the presynaptic membrane IV. The sodium ion from the synaptic cleft influxs into the postsynaptic neurone Which sequence of events during the transmission of an impulse is correct?",
@@ -11974,7 +11997,8 @@
    "answer": "B",
    "explanation": "II -> III -> I -> IV.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2013-U2-Q06"
   },
   {
    "question": "What is the advantage of using curare in surgical operation?",
@@ -11985,7 +12009,8 @@
    "answer": "B",
    "explanation": "Curare relaxes muscles in operated region.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2011-MAIN-Q22"
   },
   {
    "question": "The role of calcium ions during muscle contraction is to",
@@ -11996,7 +12021,8 @@
    "answer": "D",
    "explanation": "Ca2+ exposes myosin-binding site on actin.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2009-MAIN-Q23"
   },
   {
    "question": "The function of the sympathetic nervous system is to",
@@ -12007,7 +12033,8 @@
    "answer": "C",
    "explanation": "Sympathetic speeds up heartbeat.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2008-MAIN-Q21"
   },
   {
    "question": "Which is true of the presynaptic membrane?",
@@ -12018,7 +12045,8 @@
    "answer": "C",
    "explanation": "Presynaptic membrane has Ca2+ channels.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2007-MAIN-Q19"
   },
   {
    "question": "During muscle contraction, the calcium ion binds to the",
@@ -12029,7 +12057,8 @@
    "answer": "C",
    "explanation": "Ca2+ binds to troponin.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2007-MAIN-Q20"
   },
   {
    "question": "Which of the following statements are true of a resting neuron? I. Facilitated diffusion occurs. II. Sodium-potassium pump stops. III. Three sodium ions are pumped in for every two potassium ions pumped out. IV. Three sodium ions are pumped out for every two potassium ions pumped in.",
@@ -12040,7 +12069,8 @@
    "answer": "B",
    "explanation": "Facilitated diffusion (I) and 3 Na+ out / 2 K+ in (IV).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2006-MAIN-Q21"
   },
   {
    "question": "When a skeletal muscle contracts,",
@@ -12051,7 +12081,8 @@
    "answer": "A",
    "explanation": "Sarcomere shortens during contraction.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2006-MAIN-Q22"
   },
   {
    "question": "The formation of action potential in muscle fibre will cause the calcium ions to be released from the",
@@ -12062,7 +12093,8 @@
    "answer": "D",
    "explanation": "Ca2+ released from sarcoplasmic reticulum.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2004-MAIN-Q21"
   },
   {
    "question": "The following are events that occur during muscle contraction. I.  Calcium ions bind to troponin. II.  Binding forms between actin and myosin. III.  Calcium ions are released from the sarcoplasmic reticulum. IV.  Tropomyosin moves exposing the binding site. Which of the following sequences is correct after impulse reaches the muscle?",
@@ -12073,7 +12105,8 @@
    "answer": "C",
    "explanation": "III -> I -> IV -> II.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2004-MAIN-Q23"
   },
   {
    "question": "The following events occur during the formation of an action potential. I.  Depolarisation occurs due to entry of Na+. II.  The axon membrane is in a polarised state. III.  The stimulation exceeds the threshold level. IV.  Repolarisation of the axon membrane occurs due to outflow of K+. The correct sequence for the events above is",
@@ -12084,7 +12117,8 @@
    "answer": "A",
    "explanation": "II -> III -> I -> IV.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2002-MAIN-Q21"
   },
   {
    "question": "Which of these statements is/ are correct about a reflex are? I.  Its action is not controllable. II.  The arc is specialized for certain stimulation only. III.  The same arc gives the same response.",
@@ -12095,7 +12129,8 @@
    "answer": "D",
    "explanation": "I, II, and III are all true of reflex arc.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2001-MAIN-Q21"
   },
   {
    "question": "Which of the following will occur when the stimulus depolarize the axon membrane?",
@@ -12106,7 +12141,8 @@
    "answer": "D",
    "explanation": "Membrane potential changes from resting to action potential.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2000-MAIN-Q25"
   },
   {
    "question": "The following table shows the concentration of the main ions inside and outside of the nerve cell during resting phase. Ion Concentration in the cell/ moldm-3 Concentration outside cell/ moldm-3 Na+       Cl-       K+ 150 150 110 What would happen when the nerve cell receives the correct stimulus?",
@@ -12117,7 +12153,8 @@
    "answer": "A",
    "explanation": "Upon stimulus, Na+ ions enter the cell.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-1999-MAIN-Q31"
   },
   {
    "question": "The descriptions of a plant hormone are given below  Inhibit cell elongation   Promote leaf abscission   Exist in the form of gas Which plant hormone is represented by the above descriptions?",
@@ -12128,7 +12165,8 @@
    "answer": "B",
    "explanation": "Ethylene is a gas that inhibits cell elongation and promotes abscission.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2025-U2-Q07"
   },
   {
    "question": "Which is true about the characteristics of the steroid and non-steroid hormones? Steroid hormones",
@@ -12139,7 +12177,8 @@
    "answer": "D",
    "explanation": "Steroid: long-term; Non-steroid: short-term.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2025-MAIN-Q06"
   },
   {
    "question": "The hormones involved in the development of fruits are",
@@ -12150,7 +12189,8 @@
    "answer": "A",
    "explanation": "Auxin and gibberellin develop fruits.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2025-MAIN-Q07"
   },
   {
    "question": "Which is true about steroid hormones?",
@@ -12161,7 +12201,8 @@
    "answer": "B",
    "explanation": "Steroid hormones are non-polar molecules.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2024-U2-Q06"
   },
   {
    "question": "Which plant hormone corresponds correctly to its function?",
@@ -12172,7 +12213,8 @@
    "answer": "C",
    "explanation": "Abscisic acid promotes seed dormancy.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2024-U2-Q07"
   },
   {
    "question": "Which is the function of auxin?",
@@ -12183,7 +12225,8 @@
    "answer": "C",
    "explanation": "Auxin promotes apical dominance.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2023-U2-Q05"
   },
   {
    "question": "Which is not true about hormones in humans?",
@@ -12194,7 +12237,8 @@
    "answer": "A",
    "explanation": "Hormones are secreted by endocrine, not exocrine, glands.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2023-U2-Q06"
   },
   {
    "question": "Which hormones increase the body metabolic rate? I.  Glucagon II.  Thyroxine III.  Aldosterone IV.  Norepinephrine",
@@ -12205,7 +12249,9 @@
    "answer": "D",
    "explanation": "Thyroxine (II) and norepinephrine (IV) increase metabolic rate.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2023-MAIN-Q04",
+   "ans_src": "mpm-official"
   },
   {
    "question": "The information about the mechanism of action for a hormone is given below. Involves transcription and translation   Hormone-receptor complex is formed inside the cytoplasm of the target cell ",
@@ -12216,7 +12262,8 @@
    "answer": "A",
    "explanation": "Testosterone (steroid) acts via cytoplasmic receptor and transcription/translation.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2022-U2-Q06"
   },
   {
    "question": "Initially, a long day plant is exposed to far red light. Then, the plant is exposed to red light. Which is the effect of the exposures to the lights on the long day plant?",
@@ -12227,7 +12274,9 @@
    "answer": "B",
    "explanation": "Red light cancels far-red, converting Pr -> Pfr, so long-day plant flowers.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2022-MAIN-Q07",
+   "ans_src": "mpm-official"
   },
   {
    "question": "Which is not true about phytochromes, Pr and Pfr?",
@@ -12238,7 +12287,8 @@
    "answer": "A",
    "explanation": "Pr absorbs red light (~660 nm), not infrared.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2021-U2-Q06"
   },
   {
    "question": "Which are true about steroid hormones? I.  Enters the nucleus II.  Produces cascade effect III.  Causes long term effects IV.  Presence of membrane receptor",
@@ -12249,7 +12299,8 @@
    "answer": "B",
    "explanation": "Steroid hormones enter nucleus (I) and cause long-term effects (III).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2020-U2-Q05"
   },
   {
    "question": "Which of the following are not plant growth inhibitors? I.  Ethylene II.  Gibberellin III.  Abscisic acid IV.  Indoleacetic acid",
@@ -12260,7 +12311,8 @@
    "answer": "D",
    "explanation": "Gibberellin (II) and IAA (IV) are growth promoters.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2020-U2-Q07"
   },
   {
    "question": "Which of the following will be induced by aldosterone?",
@@ -12271,7 +12323,8 @@
    "answer": "B",
    "explanation": "Aldosterone (steroid) induces mRNA formation.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2019-U2-Q05"
   },
   {
    "question": "Which are true about the mechanism of action of peptide hormone? I. Activates gene expression II. Activates G protein III. Does not enter the cytoplasm IV. Binds to the receptor in the cytoplasm",
@@ -12282,7 +12335,9 @@
    "answer": "C",
    "explanation": "Peptide hormones activate G protein (II) and do not enter cytoplasm (III).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2019-MAIN-Q06",
+   "ans_src": "mpm-official"
   },
   {
    "question": "Which are the roles of auxin? I.  Inhibits the growth of lateral bud II.  Increases the rate of leaf senescence III.  Inhibits the growth of root at a very low concentration IV.  Promotes the enlargement of cell in region behind the apex",
@@ -12293,7 +12348,9 @@
    "answer": "B",
    "explanation": "Auxin inhibits lateral bud (I) and promotes cell enlargement (IV).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2019-MAIN-Q07",
+   "ans_src": "mpm-official"
   },
   {
    "question": "Which plant hormone corresponds correctly to its main function?",
@@ -12304,7 +12361,8 @@
    "answer": "C",
    "explanation": "Gibberellins promote stem elongation.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2018-U2-Q06"
   },
   {
    "question": "Which hormones are responsible for the formation of roots or shoots in plant tissue culture? I.  Auxin II.  Cytokinin III.  Gibberellin IV.  Abscisic acid",
@@ -12315,7 +12373,9 @@
    "answer": "A",
    "explanation": "Auxin (I) and cytokinin (II) control root/shoot formation.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2018-MAIN-Q07",
+   "ans_src": "mpm-official"
   },
   {
    "question": "The hormone for lateral bud growth in plant is",
@@ -12326,7 +12386,8 @@
    "answer": "C",
    "explanation": "Cytokinin promotes lateral bud growth.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2017-U2-Q05"
   },
   {
    "question": "Which are true of phytochrome? I.  It is a blue-green proteinaceous pigment II.  It regulates  photoperiodism in flowering plants III.  It inhibits flowering in short and long day plants IV.  Photochrome Pr absorbs light at the wavelength of 730nm and phytochrome Pfr absorbs light at the wavelength of 660nm",
@@ -12337,7 +12398,8 @@
    "answer": "A",
    "explanation": "Phytochrome is a blue-green proteinaceous pigment (I) regulating photoperiodism (II).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2017-MAIN-Q05"
   },
   {
    "question": "A short day plant will flower when placed in a dark period longer than the critical night length. However, when the dark period is interrupted by a flash of red light, the plant will not flower. What causes the plant not to flower?",
@@ -12348,7 +12410,8 @@
    "answer": "D",
    "explanation": "Red light flash converts Pr to Pfr, inhibiting SDP flowering.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2017-MAIN-Q06"
   },
   {
    "question": "A hormone that could overcome dwarfism in plants is",
@@ -12359,7 +12422,8 @@
    "answer": "C",
    "explanation": "Gibberellic acid overcomes dwarfism.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2016-U2-Q10"
   },
   {
    "question": "What would happen to a plant several weeks after its apical bud is removed?",
@@ -12370,7 +12434,8 @@
    "answer": "B",
    "explanation": "Removing apical bud allows lateral buds to grow into branches.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2016-MAIN-Q06"
   },
   {
    "question": "Which are true about phytochromes? I.  Red pigment acts as a photoreceptor II.  Regulates the absorption of light III.  Converted to active form by red light IV.  Regulates flowering in some plants",
@@ -12381,7 +12446,8 @@
    "answer": "D",
    "explanation": "Converted to active Pfr by red light (III); regulates flowering (IV).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2016-MAIN-Q07"
   },
   {
    "question": "Some hormones and their types are given below. Hormone I.  Cortisol II.  Androgen III.  Glucagon IV.  Oxytocin Type Steroid Peptide Peptide Steroid Which hormones correspond correctly to their types?",
@@ -12392,7 +12458,8 @@
    "answer": "B",
    "explanation": "Cortisol = Steroid (I); Glucagon = Peptide (III).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2015-U2-Q05"
   },
   {
    "question": "The hormone which is responsible for uniformity in flowering of pineapple is",
@@ -12403,7 +12470,8 @@
    "answer": "D",
    "explanation": "Ethylene induces uniform pineapple flowering.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2015-U2-Q06"
   },
   {
    "question": "Which plant hormone corresponds correctly to its function?",
@@ -12414,7 +12482,8 @@
    "answer": "D",
    "explanation": "Gibberellin stimulates seed germination.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2015-MAIN-Q07"
   },
   {
    "question": "Which statement about the mechanism of action of steroid hormones is true?",
@@ -12425,7 +12494,8 @@
    "answer": "C",
    "explanation": "Steroid action involves transcription and translation.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2014-MAIN-Q06"
   },
   {
    "question": "Which is not true of animal hormones?",
@@ -12436,7 +12506,8 @@
    "answer": "A",
    "explanation": "Animal hormones are secreted in minute, not large, quantities.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2013-MAIN-Q06"
   },
   {
    "question": "The following are the steps in a hormonal action. I.  Binding of the hormone to the receptor II.  Phosphorylation of enzyme III.  Conversion of ATP to cAMP Which sequence of steps is correct for the hormonal action?",
@@ -12447,7 +12518,8 @@
    "answer": "B",
    "explanation": "I -> III -> II.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2010-MAIN-Q21"
   },
   {
    "question": "In what way are hormones and enzymes similar?",
@@ -12458,7 +12530,8 @@
    "answer": "B",
    "explanation": "Basic units of peptide hormones and enzymes are amino acids.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2010-MAIN-Q22"
   },
   {
    "question": "Which statement is not true of auxin?",
@@ -12469,7 +12542,8 @@
    "answer": "C",
    "explanation": "Auxin inhibits, not promotes, lateral shoot formation.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2008-MAIN-Q23"
   },
   {
    "question": "Green bananas change colour when exposed to the hormone",
@@ -12480,7 +12554,8 @@
    "answer": "D",
    "explanation": "Ethylene ripens green bananas.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2007-MAIN-Q21"
   },
   {
    "question": "Which of the following is true of a non-steroid hormone?",
@@ -12491,7 +12566,8 @@
    "answer": "D",
    "explanation": "Non-steroid binds receptor on plasma membrane.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2006-MAIN-Q23"
   },
   {
    "question": "A hormone is produced by the cells rich in smooth endoplasmic reticulum. Which of the following is true of the mechanism of the action of this hormone?",
@@ -12502,7 +12578,8 @@
    "answer": "A",
    "explanation": "Smooth ER produces steroid hormones, which bind DNA/activate genes.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2006-MAIN-Q24"
   },
   {
    "question": "Which of the following is true of non-steroid hormone action mechanism?",
@@ -12513,7 +12590,8 @@
    "answer": "D",
    "explanation": "Non-steroid binds specific receptor on cell membrane.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2005-MAIN-Q24"
   },
   {
    "question": "A plant hormone plays the following functions. o Inhibits side branching o  Triggers parthenocarpy o  Stimulates secondary growth o  Stimulates fruit ripening The hormone that plays all of the above functions is the",
@@ -12524,7 +12602,8 @@
    "answer": "B",
    "explanation": "Auxin.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2004-MAIN-Q24"
   },
   {
    "question": "The peptide hormone action mechanism involves the first and second messengers. Which of the following explains the role of the second messenger in the peptide hormone action mechanism?",
@@ -12535,7 +12614,8 @@
    "answer": "A",
    "explanation": "Second messenger (cAMP) activates protein kinase.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2004-MAIN-Q26"
   },
   {
    "question": "Which of the following distinguishes between the two mechanisms of hormonal actions? Gene activation",
@@ -12546,7 +12626,8 @@
    "answer": "A",
    "explanation": "Gene activation lasts longer; cAMP lasts shorter.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2003-MAIN-Q25"
   },
   {
    "question": "Below are the functions of a plant hormone -Prevents lateral branching -Ignites parthenocarpy -Stimulates secondary growth - Stimulates ripening of fruit",
@@ -12557,7 +12638,8 @@
    "answer": "A",
    "explanation": "Auxin.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2002-MAIN-Q22"
   },
   {
    "question": "Which of the following are true about the mechanism of action for steroid hormone? I.  The hormone crosses the plasma membrane. II.  The hormone acts on DNA. III.  Transcription and translation occur. IV.  The hormone combines with its receptor at the plasma membrane V.  ATP charges to cyclic AMP.",
@@ -12568,7 +12650,8 @@
    "answer": "A",
    "explanation": "Steroid: crosses membrane (I), acts on DNA (II), transcription/translation (III).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2002-MAIN-Q23"
   },
   {
    "question": "The phase in the action of steroid hormone that causes long-term effects on its user is",
@@ -12579,7 +12662,8 @@
    "answer": "A",
    "explanation": "mRNA production causes long-term effects.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2001-MAIN-Q24"
   },
   {
    "question": "Which of the following is true about non-steroid hormone reaction?",
@@ -12590,7 +12674,8 @@
    "answer": "A",
    "explanation": "cAMP activates the enzyme.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2000-MAIN-Q27"
   },
   {
    "question": "Which of the following statements about phytochromes are true? I.  PR is converted to PFR by absorbing red light. II.  PFR is converted to PR slowly at night. III.  Phytochromes are conjugated protein. IV.  PR activates or inhibits stimulation of florigen in plants",
@@ -12601,7 +12686,8 @@
    "answer": "A",
    "explanation": "I, II, and III are true of phytochromes.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-CH10_2-Q64"
   },
   {
    "question": "Which of the following statements about the effect of phytochromes is true? I.  High concentration of PFR activates florigens in long-day plants II.  High concentration of PFR activates florigens in short-day plants III.  Low concentration of PFR activates florigens in long-day plants IV.  Low concentration of PFR activates florigens in short-day plants",
@@ -12612,7 +12698,8 @@
    "answer": "B",
    "explanation": "High Pfr activates LDP (I); low Pfr activates SDP (IV).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-CH10_2-Q65"
   },
   {
    "question": "If plant X is a short day plant with a critical day length of 8.5 hour, in which of these conditions will plant X not flower? I.  Exposed to red light for 9 hours II.  Kept in darkness for 8 hours III.  Exposed to infrared light for 12 hours IV.  Kept in darkness for 15 hours before exposed to red light for 1 hour",
@@ -12623,7 +12710,411 @@
    "answer": "C",
    "explanation": "SDP won't flower in I, II, and IV.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-CH10_2-Q66"
+  },
+  {
+   "question": "The events that occur during muscle contraction are given below. \nI. Ca2+ is released from the sarcoplasmic reticulum\nII. ATPs energise the myosin causing the myosin head to tilt\nIII. Ca2+ binds to troponin exposes the binding site for myosin head\nIV. Myosin head pulls actin filament towards the centre of the sarcomere\nV. Myosin head binds to active site on the actin filament forming a cross-bridge\nWhich is the correct sequence of events for muscle contraction to occur?",
+   "option_a": "I, III, II, IV, V",
+   "option_b": "V, III, I, IV, II",
+   "option_c": "I, III, II, V, IV",
+   "option_d": "V, III, II, I, IV",
+   "answer": "C",
+   "explanation": "Ca2+ is released from the sarcoplasmic reticulum (I) and binds troponin to expose the myosin-binding sites (III). ATP energises the myosin head (II), which binds actin forming a cross-bridge (V) and then pulls the actin towards the sarcomere centre (IV).",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2024-MAIN-Q06",
+   "ans_src": "mpm-official"
+  },
+  {
+   "question": "The comparison of the effects of the sympathetic nervous system and parasympathetic nervous system\non organ are shown in the table below. \nSympathetic nervous system\nI. Dilates the pupils of the eyes\nII. Decreases the cardiac output of the heart\nIII. Dilates the bronchioles in the lungs\nIV Stimulates the activity of the pancreas\nParasympathetic nervous system\nConstricts the pupils of the eyes\nIncreases the cardiac output of the heart\nConstricts the bronchioles in the lungs\nInhibits the activity of the pancreas\nWhich are true of the above comparison?",
+   "option_a": "I and III",
+   "option_b": "I and IV",
+   "option_c": "II and III",
+   "option_d": "II and IV",
+   "answer": "A",
+   "explanation": "Sympathetic stimulation dilates the pupils and bronchioles; parasympathetic constricts them. Sympathetic increases cardiac output, and parasympathetic stimulates pancreatic secretion, so II and IV are reversed.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2013-MAIN-Q05",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The events that occur during muscle contraction as explain by sliding filament theory are as follow:\nI. The releasing of ADP + P, from myosin head\nII. The binding of myosin head to the actin filament forming i cross bridge\nIII. The stimulation by the nerve impulse releasing calcium ion into sacroplasm\nIV. The sliding of the actin filament over myosin filament towards the centre of sacroplasm\nV. The binding of new molecule of ATP releasing the myosin head from its binding site",
+   "option_a": "I, IV, V, II, III",
+   "option_b": "I, V, IV, II, III",
+   "option_c": "I, II, V, IV, III",
+   "option_d": "III, II, IV, I, V",
+   "answer": "D",
+   "explanation": "Nerve impulse releases Ca2+ (III), the myosin head binds actin (II), the filaments slide (IV), ADP + Pi are released (I) and a new ATP releases the head (V).",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2011-MAIN-Q20",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The statements below are the steps involved during the propagation of impulse at the synapse.\nI. The released acetylcholine molecules diffuse across the synaptic cleft and fuse with the receptors at\nthe postsynaptic membrane.\nII. The arrival of action potential at the synaptic knob causes the influx of calcium ions into the synaptic\nknob.\nIII. The depolarisation of the post-synaptic membrane occurs and produces action potential.\nIV. Calcium ions cause the vesicles to fuse with the pre-synaptic membrane.\nWhich of the following is the correct sequence of the steps in the propagation of impulse at the\nsynapse?",
+   "option_a": "I, II, III, IV",
+   "option_b": "I, III, IV, II",
+   "option_c": "II, IV, I, III",
+   "option_d": "III, I, IV, II",
+   "answer": "C",
+   "explanation": "Action potential arrives and Ca2+ enters the knob (II); Ca2+ makes vesicles fuse (IV); acetylcholine diffuses and binds receptors (I); the postsynaptic membrane depolarises (III).",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2005-MAIN-Q21",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which of the following are the functions of the synapse? \nI. To connect two neurons\nII. To act as the impulse inhibition rite\nIII. To increase the rate of propagation of impulse\nIV. To prevent excessive simulation through the fatigue process\nB. I and IV\nC. II and III",
+   "option_a": "I and II",
+   "option_b": "I and IV",
+   "option_c": "II and III",
+   "option_d": "III and IV",
+   "answer": "B",
+   "explanation": "A synapse connects two neurones (I) and prevents excessive stimulation by fatigue (IV). It does not speed up conduction.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2005-MAIN-Q23",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Types of nervous system: (a) parasympathetic nerves, (b) sympathetic nerves. Actions: I stimulate the production of saliva; II contract the bladder; III dilate the pupils; IV inhibit pancreas activity. Which correctly matches each type of nervous system with its actions?",
+   "option_a": "I: parasympathetic; II: parasympathetic; III: sympathetic; IV: sympathetic",
+   "option_b": "I: parasympathetic; II: sympathetic; III: parasympathetic; IV: sympathetic",
+   "option_c": "I: parasympathetic; II: sympathetic; III: sympathetic; IV: parasympathetic",
+   "option_d": "I: sympathetic; II: parasympathetic; III: sympathetic; IV: parasympathetic",
+   "answer": "A",
+   "explanation": "Parasympathetic: saliva production and bladder contraction. Sympathetic: pupil dilation and inhibition of pancreatic activity.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2001-MAIN-Q22",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Plant Q flowers when exposed to a period of darkness longer than the critical night\nlength. Plant Q does not flower when the dark period is interrupted by a flash of red\nlight. Which are true about plant Q? \nPlant Q",
+   "option_a": "Short day plant; Pr is converted to Pfr",
+   "option_b": "Short day plant; Pfr is converted to Pr",
+   "option_c": "Long day plant; Pr is converted to Pfr",
+   "option_d": "Long day plant; Pfr is converted to Pr",
+   "answer": "A",
+   "explanation": "Plant Q flowers only when the dark period is long, so it is a short-day plant. A flash of red light converts Pr to Pfr, which breaks the long night and prevents flowering.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2024-MAIN-Q07",
+   "ans_src": "mpm-official"
+  },
+  {
+   "question": "The plant growth regulators and their functions are given. Growth regulator: I auxin, II gibberellin, III cytokinin. Function: P promotes bolting in cabbage; Q induces the formation of shoot from callus; R inhibits the growth of lateral buds. Which correctly matches each regulator with its function?",
+   "option_a": "I: P; II: Q; III: R",
+   "option_b": "I: P; II: R; III: Q",
+   "option_c": "I: R; II: Q; III: P",
+   "option_d": "I: R; II: P; III: Q",
+   "answer": "D",
+   "explanation": "Auxin keeps apical dominance (inhibits lateral buds, R); gibberellin promotes bolting (P); cytokinin with auxin induces shoots from callus (Q).",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2021-U2-Q08",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Some hormones and their target tissues: Hormone: aldosterone, epinephrine, prolactin. Target tissue: I kidney tubule; II mammary gland; III sympathetic receptor. Which hormones correspond correctly to their target tissue?",
+   "option_a": "Aldosterone: I; Epinephrine: II; Prolactin: III",
+   "option_b": "Aldosterone: I; Epinephrine: III; Prolactin: II",
+   "option_c": "Aldosterone: III; Epinephrine: I; Prolactin: II",
+   "option_d": "Aldosterone: III; Epinephrine: II; Prolactin: I",
+   "answer": "B",
+   "explanation": "Aldosterone acts on the kidney tubule (I), epinephrine on sympathetic receptors (III) and prolactin on the mammary gland (II).",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2015-MAIN-Q08",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The modes of action of hormones are described as follows: I. It triggers a cascade effect. II. It activates gene expression. III. It binds to a receptor protein on the surface of the target cell. IV. It penetrates the plasma membrane and binds to a receptor inside the target cell. Which of the descriptions are true of non-steroid hormones?",
+   "option_a": "I and III",
+   "option_b": "I and IV",
+   "option_c": "II and III",
+   "option_d": "II and IV",
+   "answer": "A",
+   "explanation": "A non-steroid hormone binds a surface receptor (III) and triggers a cascade of enzyme activation by second messengers (I).",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2013-U2-Q07",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The modes of action of hormones are described as follows: I. It triggers a cascade effect. II. It activates gene expression. III. It binds to a receptor protein on the surface of the target cell. IV. It penetrates the plasma membrane and binds to a receptor inside the target cell. Which descriptions are true of a steroid hormone?",
+   "option_a": "I and III",
+   "option_b": "I and IV",
+   "option_c": "II and III",
+   "option_d": "II and IV",
+   "answer": "D",
+   "explanation": "A steroid hormone penetrates the membrane and binds an intracellular receptor (IV), then activates gene expression (II).",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2011-MAIN-Q24",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "A group of hormones and their functions: Hormone: I auxin, II ethylene, III gibberellins, IV cytokinins. Function: p stimulating flowering; q delay senescence; r enhances apical dominance; s promotes fruit ripening. Which hormones correspond to their functions correctly?",
+   "option_a": "I: p; II: q; III: r; IV: s",
+   "option_b": "I: q; II: r; III: s; IV: p",
+   "option_c": "I: r; II: s; III: p; IV: q",
+   "option_d": "I: s; II: p; III: q; IV: r",
+   "answer": "C",
+   "explanation": "Auxin enhances apical dominance (r), ethylene promotes fruit ripening (s), gibberellins stimulate flowering (p) and cytokinins delay senescence (q).",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2011-MAIN-Q25",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which are the common functions of auxin and gibberellin? \nI\nInhibit abscission\nII Induce seed dormancy\nIII Stimulate parthenocarpy\nIV Stimulate stem elongation",
+   "option_a": "I and II",
+   "option_b": "I and IV",
+   "option_c": "II and III",
+   "option_d": "III and IV",
+   "answer": "D",
+   "explanation": "Both auxin and gibberellin stimulate parthenocarpy (III) and stem elongation (IV). Abscission is promoted by ethylene and dormancy by ABA.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2009-MAIN-Q25",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The table shows plant hormones P (cytokinin) and Q (abscisic acid) and their functions: I delays senescence; II induces cell division; III inhibits seed germination; IV promotes closing of stomata during water stress. Which plant hormone corresponds to each function?",
+   "option_a": "I: P; II: P; III: Q; IV: Q",
+   "option_b": "I: P; II: Q; III: P; IV: Q",
+   "option_c": "I: Q; II: P; III: Q; IV: P",
+   "option_d": "I: Q; II: Q; III: Q; IV: P",
+   "answer": "A",
+   "explanation": "Cytokinin (P) delays senescence and induces cell division. Abscisic acid (Q) inhibits seed germination and closes stomata in water stress.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2007-MAIN-Q22",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Match the mechanisms of hormone action (I activation of the gene; II activation of the cAMP) to their actions on the target cell: (P) the hormone activates a specific gene; (Q) a second messenger activates a protein by phosphorylation; (R) transcription and translation occur; (S) the hormone-receptor complex diffuses into the nucleus.",
+   "option_a": "(P) I; (Q) II; (R) I; (S) I",
+   "option_b": "(P) I; (Q) II; (R) I; (S) II",
+   "option_c": "(P) II; (Q) I; (R) II; (S) II",
+   "option_d": "(P) II; (Q) II; (R) I; (S) I",
+   "answer": "A",
+   "explanation": "Gene activation (steroid mechanism, I) involves specific gene activation, transcription and translation, and the hormone-receptor complex entering the nucleus. cAMP activation (II) uses a second messenger to activate proteins by phosphorylation.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2006-MAIN-Q25",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The statements below refer to the mechanism of hormone action. \nI. Hormone diffuses through the plasma membrane.\nII. Hormone binds with a specific receptor protein on the plasma membrane of the cell.\nIII. The hormone-receptor complex enters the nucleus.\nIV. Adenylyl cyclase hydrolyses ATP.\nV. Phosphorylase is activated.\nVI. Transcription and translation occur.\nWhich of the following sequences about the actions of adrenaline and oestrogen are\ncorrect?\nAdrenaline\nI  IV  V\nII  IV  V\nI  III  IV\nII  IV  VI",
+   "option_a": "Adrenaline: I, IV, V; Oestrogen: II, III, VI",
+   "option_b": "Adrenaline: II, IV, V; Oestrogen: I, III, VI",
+   "option_c": "Adrenaline: I, III, IV; Oestrogen: II, V, IV",
+   "option_d": "Adrenaline: II, IV, VI; Oestrogen: I, V, III",
+   "answer": "B",
+   "explanation": "Adrenaline (non-steroid) binds a surface receptor (II), activates adenylyl cyclase (IV) and then phosphorylase (V). Oestrogen (steroid) diffuses in (I), its complex enters the nucleus (III) and transcription and translation occur (VI).",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2005-MAIN-Q25",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Plant hormones and their roles: I gibberellic acid, II cytokinin, III auxin, IV abscisic acid, V ethene. Roles: a) stimulate transport of nutrients from leaves to other parts; b) stimulate closing of stomata under stress; c) stop growth of adventitious roots; d) fruit ripening agent; e) stimulate cell division of the lateral cambium during secondary growth. Which is correct?",
+   "option_a": "I: c; II: a; III: e; IV: b; V: d",
+   "option_b": "I: a; II: c; III: e; IV: b; V: d",
+   "option_c": "I: b; II: c; III: a; IV: e; V: d",
+   "option_d": "I: b; II: a; III: c; IV: e; V: d",
+   "answer": "A",
+   "explanation": "Gibberellic acid inhibits adventitious roots (c), cytokinin stimulates transport of nutrients (a), auxin stimulates the lateral cambium (e), abscisic acid closes stomata (b) and ethene ripens fruit (d).",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2004-MAIN-Q25",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The diagram shows the mechanism of steroid hormone reaction on a certain cell. What are the components of I, II, III and IV?",
+   "option_a": "I: Receptor; II: DNA; III: Ribosome; IV: mRNA",
+   "option_b": "I: DNA; II: Receptor; III: mRNA; IV: Ribosome",
+   "option_c": "I: Receptor; II: DNA; III: mRNA; IV: Ribosome",
+   "option_d": "I: Ribosome; II: DNA; III: mRNA; IV: Receptor",
+   "answer": "C",
+   "explanation": "The steroid-receptor complex (I) binds DNA (II), transcription makes mRNA (III) and the mRNA is translated on a ribosome (IV) to make protein.",
+   "image": "STPM-964-2000-MAIN-Q28.jpg",
+   "alt": "",
+   "src": "STPM-964-2000-MAIN-Q28",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which of the following is not correct response of flowering related to the length of dark\nperiod?",
+   "option_a": "Row A",
+   "option_b": "Row B",
+   "option_c": "Row C",
+   "option_d": "Row D",
+   "answer": "D",
+   "explanation": "A short-day plant needs a long uninterrupted dark period, and a long-day plant needs a short one. In D a light flash interrupts the long night, so the short-day plant would not flower and the long-day plant would. Row D shows the reverse, so it is the incorrect one.",
+   "image": "STPM-964-CH10_2-Q67.jpg",
+   "alt": "",
+   "src": "STPM-964-CH10_2-Q67",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The diagram shows the findings of an experiment on the effect of light on the flowering of a plant. Which are true of the plant? I. The plant is a long day plant. II. The plant is a short day plant. III. Far-red light cancels off the action of red light. IV. Red light can replace the requirement of dark period.",
+   "option_a": "I and III",
+   "option_b": "I and IV",
+   "option_c": "II and III",
+   "option_d": "II and IV",
+   "answer": "C",
+   "explanation": "The plant flowers with a long uninterrupted night (short-day plant, II). Red light in the night prevents flowering, and far-red light reverses the red effect (III).",
+   "image": "STPM-964-2005-MAIN-Q26.jpg",
+   "alt": "",
+   "src": "STPM-964-2005-MAIN-Q26",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "An experiment was carried out using five flowering plants, T1-T5, which require a dark\n(cid:2869)\nperiod of 8\nhours without interruption in order to flower. Light 660 nm (red) and 735\n(cid:2870)\nnm (far red) were flashed during the critical period to the plants as shown in the\ndiagram below. \nWhich of the following conclusions can de deduced from the above experiments?\nI. Flowering plant T requires a continuous dark period of 81/2 hours to change the\nphytochrome far red into phytochrome red form.\nII. Flowering plant T requires a continuous dark period to carry out reactions producing\nflorigen.\nIII. Flowering plant T is not affected by the light period.\nIV. The flowering process of plant T is dependent on the exposure to the last wavelength\nof light.",
+   "option_a": "I and II",
+   "option_b": "III and IV",
+   "option_c": "I, II and IV",
+   "option_d": "II, III and IV",
+   "answer": "C",
+   "explanation": "T3 and T4 flower while T1 and T2 do not, so a continuous long dark period is needed (I, II). The last flash decides the result: red (T2) prevents flowering, far-red (T4, T5) restores it (IV).",
+   "image": "STPM-964-2001-MAIN-Q25.jpg",
+   "alt": "",
+   "src": "STPM-964-2001-MAIN-Q25",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which of the following action potential diagram is correct about axon polarity when the propagation\nof nerve impulse occurs?",
+   "option_a": "Diagram A",
+   "option_b": "Diagram B",
+   "option_c": "Diagram C",
+   "option_d": "Diagram D",
+   "answer": "B",
+   "explanation": "In the active region the outside of the axon is negative and the inside positive (depolarised), while the neighbouring resting regions are positive outside and negative inside. Only diagram B shows this.",
+   "image": "STPM-964-2004-MAIN-Q22.jpg",
+   "alt": "",
+   "src": "STPM-964-2004-MAIN-Q22",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The graph below shows the action potential in a neuron.\nWhich of the following about the graph is correct?",
+   "option_a": "P: Na+ and K+ channels close",
+   "option_b": "Q: K+ channels open and Na+ channels close",
+   "option_c": "R: Na+ channels open and K+ channels close",
+   "option_d": "S: K+ and Na+ channels open",
+   "answer": "A",
+   "explanation": "P is the resting potential, when the voltage-gated channels are closed. At Q Na+ channels open, at R they have closed and K+ channels are open, and at S K+ channels are still open.",
+   "image": "STPM-964-2003-MAIN-Q23.jpg",
+   "alt": "",
+   "src": "STPM-964-2003-MAIN-Q23",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The graph below shows change in potential in a stimulated axon. \nAmong I, II, III and IV in the diagram,\nwhich one is the resting potential?",
+   "option_a": "I",
+   "option_b": "II",
+   "option_c": "III",
+   "option_d": "IV",
+   "answer": "D",
+   "explanation": "The resting potential is the flat baseline before the stimulus, marked by IV. III is the threshold, I the peak and II repolarisation.",
+   "image": "STPM-964-2002-MAIN-Q20.jpg",
+   "alt": "",
+   "src": "STPM-964-2002-MAIN-Q20",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The graph below shows the action potential that is produced by the stimulation of an electrical impulse\non neuron.\nWhat happens at part X?",
+   "option_a": "Potassium ions enter the neuron.",
+   "option_b": "Sodium ions enter neuron.",
+   "option_c": "Potassium ions leave the neuron.",
+   "option_d": "Sodium ions leave the neuron.",
+   "answer": "B",
+   "explanation": "X is the rising phase (depolarisation), caused by Na+ entering through voltage-gated sodium channels.",
+   "image": "STPM-964-2000-MAIN-Q26.jpg",
+   "alt": "",
+   "src": "STPM-964-2000-MAIN-Q26",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The result of the photoperiodism experiment of a plant are shown in the diagram below.\nWhich statements are true about the results of the experiment?\nI.\nThe plant is a long-day plant\nII. The plant is a short-day plant\nIII. A flash of red light interrupts the long dark period will induce the plant to\nflower\nIV. A flash of far-red light interrupts the long dark period will induce the plant to\nflower",
+   "option_a": "I and III",
+   "option_b": "I and IV",
+   "option_c": "II and III",
+   "option_d": "II and IV",
+   "answer": "A",
+   "explanation": "The plant flowers with a short night and when a flash interrupts a long night, so it is a long-day plant (I) and the flash induces flowering (III).",
+   "image": "STPM-964-2021-MAIN-Q09.jpg",
+   "alt": "",
+   "src": "STPM-964-2021-MAIN-Q09",
+   "ans_src": "mpm-official"
+  },
+  {
+   "question": "The flowering pathway of a plant is shown in the diagram below. \nWhat are represented by W,X and Y?\nW",
+   "option_a": "W: Pfr; X: Pr; Y: Florigen",
+   "option_b": "W: Pr; X: Pfr; Y: Florigen",
+   "option_c": "W: Pfr; X: Pr; Y: Phytochrome",
+   "option_d": "W: Pr; X: Pfr; Y: Phytochrome",
+   "answer": "B",
+   "explanation": "In short-day plants flowering needs Pr (formed in darkness or by far-red light), while long-day plants need Pfr (formed by sunlight or red light). Both lead to the production of florigen (Y).",
+   "image": "STPM-964-2019-U2-Q06.jpg",
+   "alt": "",
+   "src": "STPM-964-2019-U2-Q06",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The molecular structures of two classes of hormones, P and Q, are shown in the\ndiagram below. \nWhich is true about the molecular structure of the hormones above?",
+   "option_a": "Only P enters the target cell",
+   "option_b": "P and Q activate an enzyme cascade inside their target cell",
+   "option_c": "Only Q binds to a receptor inside the nucleus of the target cell",
+   "option_d": "P and Q bind to a G-protein-linked receptor on the surface of the target cell",
+   "answer": "C",
+   "explanation": "P is a catecholamine (amine hormone) acting on a surface receptor, and Q is a steroid that enters the cell and binds an intracellular receptor in the nucleus.",
+   "image": "STPM-964-2018-MAIN-Q08.jpg",
+   "alt": "",
+   "src": "STPM-964-2018-MAIN-Q08",
+   "ans_src": "mpm-official"
+  },
+  {
+   "question": "A group of students carried out an experiment to test the existence of florigen as shown\nin the diagram below. Both plants are exposed to a neutral day induction period.\nWhat will happen to both plants?\nI. Both plants flower\nII. Both plants do not flower\nIII. Long day plant flowers sooner than it normally would\nIV. Day neutral plant flowers sooner than it normally would",
+   "option_a": "I and II",
+   "option_b": "I and IV",
+   "option_c": "II and III",
+   "option_d": "III and IV",
+   "answer": "D",
+   "explanation": "Under a neutral day only the day-neutral plant makes florigen. It passes through the graft, so the long-day plant flowers sooner than normal (III). (Low confidence on IV.)",
+   "image": "STPM-964-2016-U2-Q09.jpg",
+   "alt": "",
+   "src": "STPM-964-2016-U2-Q09",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The effects of a hormone, X, on twigs of coffee plant is shown in the diagram below.\nWhich statements are true about X?\nI. X is ethylene, which causes abscission of coffee beans\nII. The effects of X could be counteracted by auxin\nIII. X is abscissic acid, which promotes senescence of leaves\nIV. X is a type of gas with CH2=CH2 formula, which defoliates leaves and coffee\nbeans",
+   "option_a": "I and III",
+   "option_b": "I and IV",
+   "option_c": "II and III",
+   "option_d": "II and IV",
+   "answer": "B",
+   "explanation": "The ripe apple releases ethylene, a gas (CH2=CH2) that causes abscission of leaves and coffee beans (I, IV). (Statement II also looks true.)",
+   "image": "STPM-964-2016-MAIN-Q05.jpg",
+   "alt": "",
+   "src": "STPM-964-2016-MAIN-Q05",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "An experiment on flowering of a long day plant with a 12 hour critical night length is\nshown in the diagram below. \nWhich of the following shows the correct results of the experiment?\nSituation 1",
+   "option_a": "Situation 1: Flowering; Situation 2: Flowering; Situation 3: Not flowering",
+   "option_b": "Situation 1: Flowering; Situation 2: Not flowering; Situation 3: Flowering",
+   "option_c": "Situation 1: Not flowering; Situation 2: Flowering; Situation 3: Not flowering",
+   "option_d": "Situation 1: Not flowering; Situation 2: Not flowering; Situation 3: Flowering",
+   "answer": "A",
+   "explanation": "A long-day plant flowers when the night is shorter than 12 h (situation 1) and when a red flash interrupts a long night (situation 2). A far-red flash straight after reverses the red flash, so situation 3 does not flower.",
+   "image": "STPM-964-2014-U2-Q08.jpg",
+   "alt": "",
+   "src": "STPM-964-2014-U2-Q08",
+   "ans_src": "claude-reasoned"
   }
  ],
  "b11": [
