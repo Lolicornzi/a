@@ -13309,7 +13309,8 @@
    "answer": "C",
    "explanation": "Progesterone drops (II), prostaglandins increase (III).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2025-U2-Q10"
   },
   {
    "question": "Which is the reason for the drastically dropping of progesterone level in a pregnant mother just before parturition?",
@@ -13320,7 +13321,8 @@
    "answer": "C",
    "explanation": "Progesterone drop stimulates prostaglandin secretion.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2024-U2-Q10"
   },
   {
    "question": "The concentration of three hormones, P, Q and R, and their functions during pregnancy are: I. Promotes maintenance of corpus luteum II. Inhibits contraction of uterus III. Prepares mammary glands for lactation. Which hormone corresponds correctly to its function?",
@@ -13331,7 +13333,9 @@
    "answer": "B",
    "explanation": "P=Oestrogen (III), Q=Progesterone (II), R=hCG (I).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2024-MAIN-Q08",
+   "ans_src": "mpm-official"
   },
   {
    "question": "If 100 primary spermatocytes are present during spermatogenesis, how many secondary spermatocytes and spermatids will be produced? Secondary spermatocytes",
@@ -13342,7 +13346,9 @@
    "answer": "D",
    "explanation": "100 primary -> 200 secondary -> 400 spermatids.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2024-MAIN-Q09",
+   "ans_src": "mpm-official"
   },
   {
    "question": "Which embryonic layer develops into brain?",
@@ -13353,7 +13359,9 @@
    "answer": "C",
    "explanation": "Brain develops from ectoderm.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2023-MAIN-Q07",
+   "ans_src": "mpm-official"
   },
   {
    "question": "Which human reproductive hormone corresponds correctly to its function? Hormone",
@@ -13364,7 +13372,8 @@
    "answer": "A",
    "explanation": "FSH involves in gamete formation.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2022-U2-Q10"
   },
   {
    "question": "Which are the functions of progesterone during pregnancy? I. Inhibits the secretion of prolactin II. Inhibits the degeneration of the corpus luteum III. Stimulates the secretion of luteinising hormone IV. Stimulates the development of the mammary glands",
@@ -13375,7 +13384,9 @@
    "answer": "B",
    "explanation": "Progesterone inhibits prolactin (I) and develops mammary glands (IV).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2022-MAIN-Q08",
+   "ans_src": "mpm-official"
   },
   {
    "question": "Which hormonal condition initiates the process of parturition in humans?",
@@ -13386,7 +13397,8 @@
    "answer": "B",
    "explanation": "Increasing oestrogen initiates parturition.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2021-U2-Q07"
   },
   {
    "question": "Which are true about the extra-embryonic membranes of mammals? I. The allantois forms fluid that encloses the embryo II. The amnion forms a sac filled with amniotic fluid that protects the embryo III. The chorion forms a layer that surrounds the embryo for gaseous exchange IV. The yolk sac forms the umbilical cord that transports nutrients to the embryo",
@@ -13397,7 +13409,9 @@
    "answer": "C",
    "explanation": "Amnion (II) and chorion (III).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2021-MAIN-Q06",
+   "ans_src": "mpm-official"
   },
   {
    "question": "Which hormone corresponds correctly to its function? Function Stimulates milk production Increases heart and metabolic rates Regulates the concentration of sodium and potassium ions in the blood Stimulates the development of endometrium Hormone",
@@ -13408,7 +13422,9 @@
    "answer": "C",
    "explanation": "Aldosterone regulates Na+/K+.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2020-MAIN-Q06",
+   "ans_src": "mpm-official"
   },
   {
    "question": "Which structure originates from the endoderm of the embryo?",
@@ -13419,7 +13435,9 @@
    "answer": "D",
    "explanation": "Inner lining of digestive tract from endoderm.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2020-MAIN-Q07",
+   "ans_src": "mpm-official"
   },
   {
    "question": "Which are true about gastrula? I. The presence of three germ layers II. A hollow fluid-filled ball of cells III. The blastocoel is replaced by archenteron IV. The presence of dorsal neural tube to the notochord",
@@ -13430,7 +13448,8 @@
    "answer": "A",
    "explanation": "Gastrula: three germ layers (I), archenteron replaces blastocoel (III).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2016-MAIN-Q08"
   },
   {
    "question": "Which of the following indicates the correct sequence in the development of an embryo?",
@@ -13441,7 +13460,8 @@
    "answer": "C",
    "explanation": "Fertilisation -> zygote -> cleavage -> blastula -> gastrula.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2014-U2-Q10"
   },
   {
    "question": "The umbilical blood vessels in a human are derived from the",
@@ -13452,7 +13472,8 @@
    "answer": "A",
    "explanation": "Allantois.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-CH11_1-Q23"
   },
   {
    "question": "The function of oxytocin during pregnancy is to stimulate",
@@ -13463,7 +13484,8 @@
    "answer": "B",
    "explanation": "Oxytocin stimulates uterine contraction.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2013-MAIN-Q07"
   },
   {
    "question": "Which of the following structures will lose its function after the presence of placenta in the development of mammalian foetus?",
@@ -13474,7 +13496,8 @@
    "answer": "B",
    "explanation": "Yolk sac loses function once placenta forms.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2004-MAIN-Q31"
   },
   {
    "question": "Which of the following is correct about germ layers and the structure produced during development? Endoderm Ectoderm Mesoderm Tracheal epithelium  Adrenal cortex Mouth epithelium",
@@ -13485,7 +13508,8 @@
    "answer": "C",
    "explanation": "Endoderm->Tracheal, Mesoderm->Adrenal cortex, Ectoderm->Mouth.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2004-MAIN-Q33"
   },
   {
    "question": "The following are the stages of early development of vertebrate embryos. I.  The cleavage II.  The organogenesis III.  The blastula formation IV.  The gastrula formation Which of the following is the correct sequence of the early development of embryos?",
@@ -13496,7 +13520,8 @@
    "answer": "A",
    "explanation": "I -> III -> IV -> II.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2006-MAIN-Q29"
   },
   {
    "question": "Which of the following are true of allantois? I.  It develops from the hind-gut of the foetus. II.  It forms the placenta together with the chorion. III.  There are blood vessels from the foetus to the placenta within it. IV.  It is an extra-embryonic membrane that completely surrounds the foetus.",
@@ -13507,7 +13532,8 @@
    "answer": "A",
    "explanation": "I, II, and III are true of allantois.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2006-MAIN-Q30"
   },
   {
    "question": "Which of the following is true of blastula?",
@@ -13518,7 +13544,8 @@
    "answer": "C",
    "explanation": "Blastula: hollow ball of cells at end of cleavage.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2008-MAIN-Q28"
   },
   {
    "question": "Which of the following is not a stage of the embryonic development in humans?",
@@ -13529,7 +13556,8 @@
    "answer": "B",
    "explanation": "Fertilisation precedes embryonic development.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2008-MAIN-Q27"
   },
   {
    "question": "Which extra-embryonic membrane forms the outermost layer of the human placenta?",
@@ -13540,7 +13568,8 @@
    "answer": "B",
    "explanation": "Chorion forms outermost layer of placenta.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2010-MAIN-Q26"
   },
   {
    "question": "Gastrulation in humans results in the formation of",
@@ -13551,7 +13580,8 @@
    "answer": "D",
    "explanation": "Gastrulation forms three germ layers.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2010-MAIN-Q28"
   },
   {
    "question": "The scheme below shows the control of hormone Q & R in the growth of insects at larval and adult stages. Which of these statements is correct about the control of hormones Q and R in the growth of insects?",
@@ -13562,7 +13592,8 @@
    "answer": "D",
    "explanation": "Ecdysone (R) stimulates larval moulting with JH (Q).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2001-MAIN-Q28"
   },
   {
    "question": "The following are events that occur during seed germination. I.  Synthesis and secretion of enzymes II.  Activation of the aleurone layer III.  Flow of sugars to the embryo IV.  Release of gibberellin V.  Hydrolysis of starch Which of the following is the correct sequence of events during seed germination?",
@@ -13573,7 +13604,8 @@
    "answer": "C",
    "explanation": "IV -> II -> I -> V -> III.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2005-MAIN-Q32"
   },
   {
    "question": "Which of the following parameters is plotted against time to obtain a relative growth rate curve of a plant?",
@@ -13584,7 +13616,8 @@
    "answer": "D",
    "explanation": "Relative growth rate = gain as % of previous mass.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2006-MAIN-Q31"
   },
   {
    "question": "Which organism displays an intermitten growth pattern?",
@@ -13595,7 +13628,8 @@
    "answer": "A",
    "explanation": "Dragonfly displays intermittent growth.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2011-MAIN-Q31"
   },
   {
    "question": "Which statement is true of isometric growth?",
@@ -13606,7 +13640,8 @@
    "answer": "A",
    "explanation": "Isometric: organ grows at same rate as rest of body.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2013-MAIN-Q09"
   },
   {
    "question": "The type of growth pattern in insects is known as",
@@ -13617,7 +13652,8 @@
    "answer": "D",
    "explanation": "Insects show intermittent growth.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2014-U2-Q11"
   },
   {
    "question": "Testa develops from",
@@ -13628,7 +13664,8 @@
    "answer": "C",
    "explanation": "Testa develops from integument.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2015-MAIN-Q09"
   },
   {
    "question": "Which organism shows allometric growth?",
@@ -13639,7 +13676,8 @@
    "answer": "D",
    "explanation": "Human shows allometric growth.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2015-MAIN-Q10"
   },
   {
    "question": "A plant geneticist wanted to produce a plant that is more resistant to drought through genetic engineering. Which hormone must have its gene expression upregulated?",
@@ -13650,7 +13688,8 @@
    "answer": "A",
    "explanation": "Abscisic acid confers drought resistance.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2015-MAIN-Q11"
   },
   {
    "question": "Which type of growth pattern is exhibited by lobsters?",
@@ -13661,7 +13700,8 @@
    "answer": "B",
    "explanation": "Lobsters show intermittent growth.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2016-U2-Q08"
   },
   {
    "question": "Which are true about neurosecretion secreted by the neurosecretory cell in grasshopper? I. Produced by the corpus luteum II. Stimulates the secretion of ecdysone from the prothoracic gland III. Stored in the corpus cardiacum IV. Inhibits the effect of juvenile hormone",
@@ -13672,7 +13712,8 @@
    "answer": "C",
    "explanation": "Stimulates ecdysone (II), stored in corpus cardiacum (III).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2017-U2-Q08"
   },
   {
    "question": "Which is true about ecdysone?",
@@ -13683,7 +13724,8 @@
    "answer": "C",
    "explanation": "Brain hormone controls ecdysone secretion.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2018-U2-Q09"
   },
   {
    "question": "Which stages in embryonic development of a hibiscus do meiosis occur? I. During the formation of embryo sac from megaspore II. During the formation of megaspore from megasporocyte III. During the formation of microspore from microsporocyte IV. During the formation of tube nucleus and generative nucleus in the pollen grain",
@@ -13694,7 +13736,8 @@
    "answer": "C",
    "explanation": "Meiosis in megaspore (II) and microspore (III) formation.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2019-U2-Q07"
   },
   {
    "question": "Which process is not involved in seed germination?",
@@ -13705,7 +13748,8 @@
    "answer": "A",
    "explanation": "Abscission is not involved in germination.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2019-U2-Q08"
   },
   {
    "question": "Which statement is not true about seed germination?",
@@ -13716,7 +13760,9 @@
    "answer": "A",
    "explanation": "Respiratory rate INCREASES during germination.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2019-MAIN-Q09",
+   "ans_src": "mpm-official"
   },
   {
    "question": "Which statements are true about double fertilization in angiosperms? I. The fertilization occurs in ovule II. The generative nucleus undergoes meiosis to form two haploid male gametes III. One male gamete fuses with an egg cell to form a diploid zygote IV. One male gamete fuses with the polar nuclei to form diploid endosperm nucleus",
@@ -13727,7 +13773,8 @@
    "answer": "A",
    "explanation": "Occurs in ovule (I); male gamete + egg = diploid zygote (II).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2020-U2-Q09"
   },
   {
    "question": "The nutrients required by the embryo during germination of a monocotyledonous seed are stored in the",
@@ -13738,7 +13785,8 @@
    "answer": "B",
    "explanation": "Monocot nutrients stored in endosperm.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2020-U2-Q10"
   },
   {
    "question": "Which is true about seed germination?",
@@ -13749,7 +13797,8 @@
    "answer": "B",
    "explanation": "Obtains energy from endosperm.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2021-U2-Q09"
   },
   {
    "question": "Which organism exhibits an isometric growth?",
@@ -13760,7 +13809,8 @@
    "answer": "A",
    "explanation": "Frog exhibits isometric growth.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2021-U2-Q10"
   },
   {
    "question": "Which of the following will develop into suspensor during embryonic development in seeds?",
@@ -13771,7 +13821,9 @@
    "answer": "B",
    "explanation": "Basal cell develops into suspensor.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2021-MAIN-Q07",
+   "ans_src": "mpm-official"
   },
   {
    "question": "The seed does not germinate even though in the presence of water probably due to",
@@ -13782,7 +13834,9 @@
    "answer": "C",
    "explanation": "Presence of abscisic acid maintains dormancy.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2021-MAIN-Q08",
+   "ans_src": "mpm-official"
   },
   {
    "question": "Which structures are diploid in an angiosperm? I.  Endosperm II.  Pollen grain III.  Megasporocyte IV.  Microsporocyte",
@@ -13793,7 +13847,8 @@
    "answer": "D",
    "explanation": "Megasporocyte (III) & microsporocyte (IV) are diploid.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2022-U2-Q07"
   },
   {
    "question": "Which part of the flower develops to the corresponding part of fruit? Part of fruit Flesh of fruit Hilum Pericarp Testa",
@@ -13804,7 +13859,8 @@
    "answer": "D",
    "explanation": "Integument develops into testa.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2023-U2-Q09"
   },
   {
    "question": "Which is not true about carpel?",
@@ -13815,7 +13871,9 @@
    "answer": "B",
    "explanation": "Anther and filament are stamen, not carpel.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2023-MAIN-Q08",
+   "ans_src": "mpm-official"
   },
   {
    "question": "Which statements are true about seed germination of corns? I.  The imbibition process causes the seed coat cracks II.  Maltase hydrolyses stored starch into maltose for the growth and development of embryo III.  The embryo produces gibberellic acid that signals the aleurone layer to produce α-amylase IV.  The conversion of food stored in the cotyledon into ATP by anaerobic respiration supplies the energy",
@@ -13826,7 +13884,9 @@
    "answer": "A",
    "explanation": "Imbibition cracks seed coat (I); GA signals aleurone (III).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2023-MAIN-Q09",
+   "ans_src": "mpm-official"
   },
   {
    "question": "Which structure is involved in the transfer of nutrient to the embryo of a plant?",
@@ -13837,7 +13897,9 @@
    "answer": "B",
    "explanation": "Suspensor transfers nutrients to embryo.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2024-MAIN-Q10",
+   "ans_src": "mpm-official"
   },
   {
    "question": "Which hormone is released by corpus cardiacum?",
@@ -13848,7 +13910,8 @@
    "answer": "D",
    "explanation": "Corpus cardiacum releases PTTH.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2025-U2-Q08"
   },
   {
    "question": "The growth curves of several organisms are shown below. Which growth curves correspond correctly to its organisms? III I",
@@ -13859,7 +13922,242 @@
    "answer": "B",
    "explanation": "I=Fish, II=Humans, III=Perennial plant.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2025-MAIN-Q10"
+  },
+  {
+   "question": "Which statements are true about the embryonic development?\nI. The bones originate from the ectoderm\nII. The end product of gastrulation is blastula\nIII. Amnion originates from epiblast of the embryo\nIV. The extraembryonic membranes include amnion, chorion and allantois",
+   "option_a": "I and II",
+   "option_b": "I and III",
+   "option_c": "II and IV",
+   "option_d": "III and IV",
+   "answer": "D",
+   "explanation": "Amnion develops from the epiblast (III) and the extra-embryonic membranes are amnion, chorion, yolk sac and allantois (IV). Bones come from mesoderm, and gastrulation produces the gastrula, not the blastula.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2024-U2-Q08",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which germ layers correspond correctly to the organs that originate from the germ layers?",
+   "option_a": "Ectoderm: Brain; Mesoderm: Kidney; Endoderm: Pancreas",
+   "option_b": "Ectoderm: Brain; Mesoderm: Dermis; Endoderm: Kidney",
+   "option_c": "Ectoderm: Liver; Mesoderm: Dermis; Endoderm: Pancreas",
+   "option_d": "Ectoderm: Liver; Mesoderm: Gut; Endoderm: Ovary",
+   "answer": "A",
+   "explanation": "Brain is ectoderm, kidney is mesoderm and pancreas is endoderm.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2023-U2-Q08",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The embryonic layers and their derivative organs are given in the table below.\nEmbryonic layer: I. Ectoderm | II. Mesoderm | III. Endoderm\nDerivative organ: P: Bone | Q: Liver | R: Muscle | S: Pancreas | T: Hair follicle | U: Sweat gland\nWhich embryonic layers correspond correctly to their derivative organs?",
+   "option_a": "I: P and R; II: Q and S; III: T and U",
+   "option_b": "I: P and T; II: Q and S; III: R and U",
+   "option_c": "I: T and U; II: P and R; III: Q and S",
+   "option_d": "I: R and S; II: Q and U; III: P and T",
+   "answer": "C",
+   "explanation": "Hair follicles and sweat glands come from ectoderm, bone and muscle from mesoderm, and liver and pancreas from endoderm.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2022-MAIN-Q09",
+   "ans_src": "mpm-official"
+  },
+  {
+   "question": "The blood vessels that transport substances between maternal and foetal tissues in human are derived from",
+   "option_a": "Allantois",
+   "option_b": "Amnion",
+   "option_c": "Chorion",
+   "option_d": "Yolk sac",
+   "answer": "A",
+   "explanation": "The umbilical blood vessels, which carry blood between mother and foetus, develop from the allantois.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2019-MAIN-Q05",
+   "ans_src": "mpm-official"
+  },
+  {
+   "question": "Some hormones and their target tissues are shown in the table below.\nHormone: Aldosterone | Epinephrine | Prolactin\nTarget tissue:\nI. Kidney tubule\nII. Mammary gland\nIII. Sympathetic receptor\nWhich hormones correspond to their target tissue correctly?",
+   "option_a": "Aldosterone: I; Epinephrine: II; Prolactin: III",
+   "option_b": "Aldosterone: I; Epinephrine: III; Prolactin: II",
+   "option_c": "Aldosterone: III; Epinephrine: I; Prolactin: II",
+   "option_d": "Aldosterone: III; Epinephrine: II; Prolactin: I",
+   "answer": "B",
+   "explanation": "Aldosterone acts on the kidney tubule, epinephrine on sympathetic receptors and prolactin on the mammary gland.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2015-MAIN-Q08",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The hormones secreted by the pituitary gland and their functions are given in the table below.\nHormone: LH | ADH | Oxytocin\nFunction:\nI. Induces uterine contraction\nII. Produces more concentrated urine\nIII. Maintains progesterone production by the corpus luteum\nWhich hormones correspond correctly to their function?",
+   "option_a": "LH: I; ADH: II; Oxytocin: III",
+   "option_b": "LH: I; ADH: III; Oxytocin: II",
+   "option_c": "LH: II; ADH: III; Oxytocin: I",
+   "option_d": "LH: III; ADH: II; Oxytocin: I",
+   "answer": "D",
+   "explanation": "LH maintains progesterone production by the corpus luteum, ADH produces more concentrated urine and oxytocin induces uterine contraction.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2013-U2-Q08",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The germinal layers and the organs which formed from them during organogenesis in human are shown in the table below.\nGerminal layer:\nI. Ectoderm\nII. Mesoderm\nIII. Endoderm\nOrgan: P. Brain | Q. Pancreas | R. Muscle\nWhich germinal layers correspond to the organs which formed from them correctly?",
+   "option_a": "I: P; II: Q; III: R",
+   "option_b": "I: P; II: R; III: Q",
+   "option_c": "I: Q; II: P; III: R",
+   "option_d": "I: Q; II: R; III: P",
+   "answer": "B",
+   "explanation": "Brain comes from ectoderm, muscle from mesoderm and pancreas from endoderm.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2013-MAIN-Q08",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The table below shows three organs and the germinal layers that formed them.\nOrgan:\nI. Spinal cord\nII. Kidney\nIII. Liver\nGerminal layer: (a) Endoderm | (b) Mesoderm | (c) Ectoderm\nWhich of the following is the correct match for the above three organs and germinal layers that formed them?",
+   "option_a": "I: (a); II: (c); III: (b)",
+   "option_b": "I: (b); II: (a); III: (c)",
+   "option_c": "I: (b); II: (c); III: (a)",
+   "option_d": "I: (c); II: (b); III: (a)",
+   "answer": "D",
+   "explanation": "Spinal cord is ectoderm, kidney is mesoderm and liver is endoderm.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2004-MAIN-Q29",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which of these separates a foetus' blood from its mother's in mammals?",
+   "option_a": "Placenta",
+   "option_b": "Endothelium",
+   "option_c": "Chorion membrane",
+   "option_d": "Amnion membrane",
+   "answer": "A",
+   "explanation": "The placenta keeps foetal and maternal blood separate, so they do not mix, while exchanging materials by diffusion and active transport. (Low confidence; the wording could also intend the endothelium or chorion.)",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2001-MAIN-Q26",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The germ layers and the structures which develop from them are shown in the table below.\nGerm layer:\nI. Ectoderm\nII. Mesoderm\nIII. Endoderm\nStructure: L. Epithelial lining of digestive and respiratory systems | M. Epidermis of skin and nervous system | N. Muscle, excretory system and reproductive system\nWhich germ layers correspond to the structures which develop from them?",
+   "option_a": "I: L; II: N; III: M",
+   "option_b": "I: M; II: N; III: L",
+   "option_c": "I: M; II: L; III: N",
+   "option_d": "I: N; II: M; III: L",
+   "answer": "B",
+   "explanation": "Ectoderm forms the epidermis and nervous system (M), mesoderm forms muscle, excretory and reproductive systems (N) and endoderm forms the lining of the digestive and respiratory systems (L).",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2011-MAIN-Q29",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The table below shows three types of organisms and their patterns of growth.\nType of organism:\nI. Fish\nII. Human\nIII. Grasshopper\nPattern of growth: P. Allometric | Q. Isometric | R. Intermittent\nWhich types of organisms would have allometric, isometric and intermittent growths?",
+   "option_a": "I: P; II: Q; III: R",
+   "option_b": "I: Q; II: R; III: P",
+   "option_c": "I: Q; II: P; III: R",
+   "option_d": "I: R; II: Q; III: P",
+   "answer": "C",
+   "explanation": "Fish grow isometrically, humans allometrically and grasshoppers intermittently.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2007-MAIN-Q29",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The table below shows the functions of gibberellin, aleurone and water in the seed germination of peas.\nComponent:\nI. Gibberellin\nII. Aleurone\nIII. Water\nFunction: X. Synthesises digestive enzymes | Y. Triggers the synthesis of α-amylase | Z. Releases gibberellin\nWhich functions correspond to gibberellin, aleurone and water?",
+   "option_a": "I: Y; II: X; III: Z",
+   "option_b": "I: Y; II: Z; III: X",
+   "option_c": "I: Z; II: X; III: Y",
+   "option_d": "I: Z; II: Y; III: X",
+   "answer": "A",
+   "explanation": "Water makes the embryo release gibberellin (Z), which triggers synthesis of alpha-amylase (Y) in the aleurone layer, which synthesises digestive enzymes (X).",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2009-MAIN-Q30",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The hormone which is responsible for uniformity in flowering of pineapple is",
+   "option_a": "Auxin",
+   "option_b": "Gibberellin",
+   "option_c": "Cytokinin",
+   "option_d": "Ethylene",
+   "answer": "D",
+   "explanation": "Ethylene (for example from ethephon) is used to make pineapples flower uniformly.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2015-U2-Q06",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Some seed components and their functions during seed development are shown in the table below.\nComponent:\nI. Basal cell\nII. Terminal cell\nIII. Triploid nucleus\nFunction: p. Gives rise to embryo | q. Develops into suspensor | r. Gives rise to endosperm\nWhich seed components correspond correctly to their respective functions?",
+   "option_a": "I: p; II: q; III: r",
+   "option_b": "I: p; II: r; III: q",
+   "option_c": "I: q; II: p; III: r",
+   "option_d": "I: q; II: r; III: p",
+   "answer": "C",
+   "explanation": "The basal cell becomes the suspensor (q), the terminal cell gives rise to the embryo (p) and the triploid nucleus gives rise to the endosperm (r).",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2015-U2-Q08",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which is true of the cells found in the anther and carpel of lily flower?",
+   "option_a": "Diploid: Pollen mother cells, embryo sac mother cells, and fused polar-nuclei; Haploid: Pollen grains, embryo sac, male and female gametes",
+   "option_b": "Diploid: Pollen grains, embryo sac, male and female gametes; Haploid: Pollen mother cells, embryo sac mother cells and fused polar nuclei",
+   "option_c": "Diploid: Pollen mother cells, embryo sac mother cells, male and female gametes; Haploid: Pollen grains, embryo sac and fused polar-nuclei",
+   "option_d": "Diploid: Pollen grains, embryo sac and fused polar nuclei; Haploid: Pollen mother cells, embryo sac mother cells, male and female gametes",
+   "answer": "A",
+   "explanation": "Mother cells and the fused polar nuclei are diploid; pollen grains, the embryo sac and the male and female gametes are haploid.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2016-MAIN-Q09",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The percentages of total growth of human body parts, P, Q and R, for an individual starting from age 4 to 20 years are shown in the table below.\nAge 4: P=57%, Q=77%, R=9% | Age 8: P=151%, Q=90%, R=12% | Age 12: P=181%, Q=97%, R=14% | Age 16: P=115%, Q=100%, R=28% | Age 20: P=100%, Q=100%, R=100%\nWhich is true of P, Q and R?",
+   "option_a": "P: Head; Q: Ovary; R: Lymphoid",
+   "option_b": "P: Head; Q: Lymphoid; R: Ovary",
+   "option_c": "P: Lymphoid; Q: Ovary; R: Head",
+   "option_d": "P: Lymphoid; Q: Head; R: Ovary",
+   "answer": "D",
+   "explanation": "Lymphoid tissue peaks at about 180% around age 12 and then declines (P), the head is nearly fully grown early (Q), and the ovary stays small until puberty (R).",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2017-MAIN-Q14",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which is not required in seed germination?",
+   "option_a": "Abscisic acid",
+   "option_b": "Gibberellic acid",
+   "option_c": "Hydrolysis of starch",
+   "option_d": "Imbibition",
+   "answer": "A",
+   "explanation": "Abscisic acid maintains dormancy and is not required for germination, whereas gibberellic acid, starch hydrolysis and imbibition are.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2020-MAIN-Q09",
+   "ans_src": "mpm-official"
+  },
+  {
+   "question": "Which organisms correspond correctly to its type of growth patterns?",
+   "option_a": "Mango tree: Unlimited growth; Lizard: Isometric growth; Prawn: Intermittent growth",
+   "option_b": "Mango tree: Limited growth; Lizard: Allometric growth; Prawn: Isometric growth",
+   "option_c": "Mango tree: Unlimited growth; Lizard: Allometric growth; Prawn: Intermittent growth",
+   "option_d": "Mango tree: Limited growth; Lizard: Isometric growth; Prawn: Allometric growth",
+   "answer": "A",
+   "explanation": "Mango trees show unlimited growth, lizards isometric growth and prawns intermittent growth.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2021-MAIN-Q10",
+   "ans_src": "mpm-official"
   }
  ],
  "b12": [
