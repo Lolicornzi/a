@@ -14560,7 +14560,8 @@
    "answer": "A",
    "explanation": "Sweating triggers increased aldosterone secretion.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-1999-MAIN-Q28"
   },
   {
    "question": "Which of the following is no true when a person has defects in the Islet of Langerhans cells?",
@@ -14571,7 +14572,8 @@
    "answer": "C",
    "explanation": "Lack of insulin causes LOW, not high, muscle glycogen.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-1999-MAIN-Q27"
   },
   {
    "question": "Which of the following explains what happens to the excess amino acid in mammal protein metabolism? I.  Excreted as albumin in urine II.  Deamination occurs and amino acid is excreted as ammonia in urine III.  Deamination occurs and amino group is excreted as urea IV.  Through transamination to produce other amino acid needed",
@@ -14582,7 +14584,8 @@
    "answer": "D",
    "explanation": "Deamination to urea (III) and transamination (IV).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2000-MAIN-Q23"
   },
   {
    "question": "The property of nephron fluid in the distal tubule is",
@@ -14593,7 +14596,8 @@
    "answer": "D",
    "explanation": "Hypotonic due to PCT sugar absorption and Henle ion absorption.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2001-MAIN-Q20"
   },
   {
    "question": "The condition when the sugar in the blood exceeds the normal level is known as",
@@ -14604,7 +14608,8 @@
    "answer": "D",
    "explanation": "Hyperglycemia.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2001-MAIN-Q19"
   },
   {
    "question": "If the β-cells of the pancreas of a mouse do not function, what will happen to the mouse? I.  Glycolysis is stimulated. II. III. IV. V. The synthssis of lipids is sdmuiated. The synthesis of proteins is stimulated. The breakdown of glycogen is stimulated. The production of glucose from sources other than glycogen is stimulated.",
@@ -14615,7 +14620,8 @@
    "answer": "B",
    "explanation": "Without insulin, glycogenolysis (IV) and gluconeogenesis (V) are stimulated.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2003-MAIN-Q19"
   },
   {
    "question": "The most important buffering component that regulates pH of human blood is",
@@ -14626,7 +14632,8 @@
    "answer": "C",
    "explanation": "Carbonic acid-bicarbonate buffer.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2005-MAIN-Q19"
   },
   {
    "question": "The function of microvilli on the proximal tubule of the nephron is to",
@@ -14637,7 +14644,8 @@
    "answer": "B",
    "explanation": "Microvilli provide large surface area for reabsorption.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2007-MAIN-Q13"
   },
   {
    "question": "Which response occurs when a person loses a lot of blood?",
@@ -14648,7 +14656,8 @@
    "answer": "C",
    "explanation": "Blood loss increases renin -> angiotensin production.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2008-MAIN-Q19"
   },
   {
    "question": "Which statement is true of the hormone secreted by β-cells of the islet of Langerhans?",
@@ -14659,7 +14668,8 @@
    "answer": "C",
    "explanation": "Insulin causes greater glucose uptake by muscle cells.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2009-MAIN-Q21"
   },
   {
    "question": "Which process takes place in the liver?",
@@ -14670,7 +14680,8 @@
    "answer": "B",
    "explanation": "Cholesterol synthesis occurs in the liver.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2009-MAIN-Q20"
   },
   {
    "question": "Which process in protein metabolism involves transmination?",
@@ -14681,7 +14692,8 @@
    "answer": "C",
    "explanation": "Transamination produces non-essential amino acids.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2011-MAIN-Q18"
   },
   {
    "question": "Part of nephron that reabsorbs water in response to the presence of ADH is",
@@ -14692,7 +14704,8 @@
    "answer": "B",
    "explanation": "ADH acts on distal tubule and collecting ducts.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2013-U2-Q10"
   },
   {
    "question": "Which is true of the physiological control in thermoregulation of endotherms?",
@@ -14703,7 +14716,8 @@
    "answer": "C",
    "explanation": "Endotherm body heat is higher than environment.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2014-MAIN-Q09"
   },
   {
    "question": "What happens when the osmoreceptor in the hypothalamus detects an increase in water potential of blood?",
@@ -14714,7 +14728,8 @@
    "answer": "D",
    "explanation": "High blood water potential -> less ADH -> more dilute urine.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2014-MAIN-Q10"
   },
   {
    "question": "What will happen to lactic acid in the body of a person who is resting after a vigorous exercise?",
@@ -14725,7 +14740,8 @@
    "answer": "C",
    "explanation": "Lactic acid converted to pyruvate in liver (Cori cycle).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2015-U2-Q09"
   },
   {
    "question": "Which conditions are trye about the levels of hormones in the blood of a runner who has run for two hours? Aldosterone ADH",
@@ -14736,7 +14752,8 @@
    "answer": "A",
    "explanation": "Both ADH and aldosterone increase.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2015-U2-Q10"
   },
   {
    "question": "Various adaptations for osmoregulation in plants are given below. I. The presence of needle-like leaves II. The plants can tolerate high salinity III. The presence of extensive root system to obtain water IV. The presence of special glands on the leaves known as hydathodes Which is correct for halophyte and xerophyte?",
@@ -14747,7 +14764,8 @@
    "answer": "C",
    "explanation": "Halophyte: II, IV; Xerophyte: I, III.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2016-U2-Q11"
   },
   {
    "question": "Which statements are not true about diabetes mellitus? I. The secretion of ADH is low II. Insulin receptor is not functional III. β-cells fail to secrete insulin IV. Causes excessive urination",
@@ -14758,7 +14776,8 @@
    "answer": "A",
    "explanation": "Low ADH (I) is diabetes insipidus; II/III/IV are true of diabetes mellitus (known ambiguous STPM question).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2016-MAIN-Q10"
   },
   {
    "question": "Excessive sweating could cause a",
@@ -14769,7 +14788,8 @@
    "answer": "C",
    "explanation": "Excessive sweating stimulates ADH secretion.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2016-MAIN-Q11"
   },
   {
    "question": "What happens when the osmoreceptor in the hypothalamus detects a decrease in blood osmotic potential?",
@@ -14780,7 +14800,8 @@
    "answer": "B",
    "explanation": "Posterior pituitary secretes more ADH.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2017-U2-Q12"
   },
   {
    "question": "Which statement is true when there is a decrease in blood sodium level?",
@@ -14791,7 +14812,8 @@
    "answer": "C",
    "explanation": "Renin catalyses formation of angiotensin.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2017-MAIN-Q12"
   },
   {
    "question": "A student drank very little water and he played football during the physical education class. Which process would occur in his body after he played football? I.  ADH secretion is inhibited II.  Hypotonic urine is produced III.  Blood osmotic pressure increased IV.  More water is drawn out of the collecting ducts",
@@ -14802,7 +14824,8 @@
    "answer": "D",
    "explanation": "Blood osmotic pressure increases (III), more water drawn out of CD (IV).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2018-U2-Q10"
   },
   {
    "question": "Which is true about the function of the loop of Henle?",
@@ -14813,7 +14836,8 @@
    "answer": "C",
    "explanation": "Filtrate becomes concentrated moving down descending limb.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2018-U2-Q11"
   },
   {
    "question": "The increase in urine excretion after excessive drinking of alcohol is due to",
@@ -14824,7 +14848,8 @@
    "answer": "A",
    "explanation": "Alcohol inhibits ADH secretion.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2019-MAIN-Q11"
   },
   {
    "question": "During a cold winter’s night, a homeless man’s body temperature keeps on dropping until he experiences a state of hypothermia, which leads to a coma and eventually died. Which statement explains the situation experienced by the homeless man?",
@@ -14835,7 +14860,8 @@
    "answer": "D",
    "explanation": "Positive feedback occurs when thermoregulation fails.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2019-U2-Q10"
   },
   {
    "question": "What will happen when a person drinks a lot of water quickly?",
@@ -14846,7 +14872,8 @@
    "answer": "C",
    "explanation": "Less ADH released from posterior pituitary.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2019-U2-Q11"
   },
   {
    "question": "Why does a healthy individual that sweats a lot excretes less urine?",
@@ -14857,7 +14884,8 @@
    "answer": "B",
    "explanation": "More ADH increases water reabsorption.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2020-MAIN-Q10"
   },
   {
    "question": "Which are the effects of positive feedback mechanism? I. The secretion of less insulin is triggered by hunger II. The secretion of adrenaline increases the rate of glycogenolysis III. A low critical temperature decreases the metabolic rate which causes hypothermia IV. A high critical temperature increases the metabolic rate which causes hyperthermia",
@@ -14868,7 +14896,8 @@
    "answer": "D",
    "explanation": "Hypothermia (III) and hyperthermia (IV) positive feedback.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2020-MAIN-Q11"
   },
   {
    "question": "Which is the importance of regulation of metabolites in homeostasis?",
@@ -14879,7 +14908,8 @@
    "answer": "B",
    "explanation": "Metabolites affect osmotic pressure, blood pressure, and pH.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2020-U2-Q11"
   },
   {
    "question": "Which of the following is not the response of human body to a low blood volume?",
@@ -14890,7 +14920,8 @@
    "answer": "C",
    "explanation": "Na+ reabsorption occurs in ascending, not descending, limb.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2020-U2-Q12"
   },
   {
    "question": "Which is true about transamination in protein metabolism?",
@@ -14901,7 +14932,8 @@
    "answer": "C",
    "explanation": "Transamination synthesises glutamic acid.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2021-MAIN-Q12"
   },
   {
    "question": "Which is true about aldosterone in osmoregulation?",
@@ -14912,7 +14944,8 @@
    "answer": "C",
    "explanation": "Aldosterone increases Na+ reabsorption.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2021-U2-Q12"
   },
   {
    "question": "Which are true about the homeostatic responses of a person who stays in a cold room for 15 minutes? I. The metabolic rate increases II. The activity of the muscle decreases III. The blood vessel of the skin constrict IV. The heat is radiated from the surface of the skin",
@@ -14923,7 +14956,8 @@
    "answer": "A",
    "explanation": "Cold room: metabolic rate increases (I), skin vessels constrict (III).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2022-MAIN-Q11"
   },
   {
    "question": "Which is the function of Kupffer cells in the liver?",
@@ -14934,7 +14968,8 @@
    "answer": "D",
    "explanation": "Kupffer cells destroy old red blood cells.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2022-U2-Q09"
   },
   {
    "question": "Which morphology adaptation helps in reducing water loss in a mangrove tree?",
@@ -14945,7 +14980,8 @@
    "answer": "B",
    "explanation": "Thick waxy cuticle reduces water loss.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2022-U2-Q11"
   },
   {
    "question": "Which is true about the homeostatic response of human body that loses a large volume of blood due to injury?",
@@ -14956,7 +14992,8 @@
    "answer": "A",
    "explanation": "Large blood loss triggers large production of renin.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2023-MAIN-Q10"
   },
   {
    "question": "The adaptations of four plants are given. Plant W: needle-like leaves; X: viviparous seeds; Y: extensive root system; Z: lenticels. Which plants correspond correctly to their types of plants?",
@@ -14966,8 +15003,9 @@
    "option_d": "Xerophytes: W, Z; Halophytes: X, Y",
    "answer": "C",
    "explanation": "Xerophytes: W, Y; Halophytes: X, Z.",
-   "image": "",
-   "alt": ""
+   "image": "STPM-964-2023-MAIN-Q13.jpg",
+   "alt": "",
+   "src": "STPM-964-2023-MAIN-Q13"
   },
   {
    "question": "Which is true about the immediate effect after an excessive bleeding in humans?",
@@ -14978,7 +15016,8 @@
    "answer": "D",
    "explanation": "Aldosterone transport to DCT is high.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2023-U2-Q12"
   },
   {
    "question": "Which gland produces antidiuretic hormone?",
@@ -14989,7 +15028,8 @@
    "answer": "A",
    "explanation": "Hypothalamus produces ADH.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2024-MAIN-Q11"
   },
   {
    "question": "The adaptations of plants in their habitats are given below. I.  Succulent stem II. Sunken stomata III. Waxy cuticle on leaves IV. Extensive fibrous root system   Which are the adaptations of xerophytes to reduce water loss?",
@@ -15000,7 +15040,8 @@
    "answer": "C",
    "explanation": "Sunken stomata (II) and waxy cuticle (III).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2024-MAIN-Q12"
   },
   {
    "question": "Which statement is true about pH regulation in the human body? - increase when blood pH increases",
@@ -15011,7 +15052,8 @@
    "answer": "B",
    "explanation": "Buffers prevent large pH changes in body fluids.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2024-U2-Q11"
   },
   {
    "question": "If the body temperature of an adult increases, which reaction will take place?",
@@ -15022,7 +15064,8 @@
    "answer": "B",
    "explanation": "Peripheral blood vessels dilate.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2024-U2-Q12"
   },
   {
    "question": "Which is not true about homeostasis that occurs in organisms?",
@@ -15033,7 +15076,8 @@
    "answer": "A",
    "explanation": "Homeostasis mainly involves negative, not positive, feedback.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2025-MAIN-Q11"
   },
   {
    "question": "In the ornithine cycle, ammonia and energy are required during",
@@ -15044,7 +15088,8 @@
    "answer": "B",
    "explanation": "Ornithine to citrulline requires NH3 and ATP.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2025-MAIN-Q12"
   },
   {
    "question": "Which process is involved in the breakdown of glycogen to glucose?",
@@ -15055,7 +15100,372 @@
    "answer": "C",
    "explanation": "Glycogenolysis breaks down glycogen to glucose.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2025-U2-Q11"
+  },
+  {
+   "question": "Liver is said to be the organ that is directly involved in the homeostasis mechanism because I. the liver is able to synthesize glucose from non carbohydrate substance and release it into the circulatory system when needed II. the liver receives nutrients from the intestine and releases it to the circulatory system in an appropriate ratio III. the liver produces bile which is kept in the gall bladder IV. the liver functions in the detoxification process so that the blood compositions are always free from toxic substances",
+   "option_a": "I only",
+   "option_b": "II and III",
+   "option_c": "I, II, and III",
+   "option_d": "I, II, and IV",
+   "answer": "D",
+   "explanation": "The liver synthesises glucose (gluconeogenesis), regulates nutrients released to the blood and detoxifies; storing bile in the gall bladder is not a homeostatic role. (5-option original; E removed.)",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-1999-MAIN-Q26",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Diagram below shows biochemical pathway in the liver cell. The reactions that are influenced by hormones are I to V. Which of the following reactions are influenced by insulin?",
+   "option_a": "I, II, and III",
+   "option_b": "I, II, and V",
+   "option_c": "I, III, and IV",
+   "option_d": "II, III, and IV",
+   "answer": "B",
+   "explanation": "Insulin promotes glucose uptake (I), glycogenesis (II) and fat synthesis (V). (5-option original; E removed.)",
+   "image": "STPM-964-2000-MAIN-Q24.jpg",
+   "alt": "",
+   "src": "STPM-964-2000-MAIN-Q24",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which of the following statements are true about the antidiuresis hormone? I. The hormone is secreted by the lobe of anterior pituitary gland. II. The hormone increases the water permeability of the walls of collecting ducts of kidney III. The hormone is secreted when the concentration of sodium chloride in the blood increases. IV. Deficiency of the hormone in the body causes the condition diabetes mellitus. V. The concentration of the hormone in the blood is high when the water concentration of the body is low.",
+   "option_a": "I, II and IV",
+   "option_b": "I, III and IV",
+   "option_c": "II, III and V",
+   "option_d": "III, IV and V",
+   "answer": "C",
+   "explanation": "ADH raises collecting-duct permeability (II), is released when blood NaCl is high (III) and is high when body water is low (V).",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2001-MAIN-Q23",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The following are five processes that occur in the liver and their functions. Process Functions I. Glycogenesis a) Production of urea II. Glycogenolysis b) Breakdown of lactate III. Gluconeogenesis c) Synthesis of glucose from non-carbohydrates substances IV. Cori Cycle d) Breakdown of glycogen to glucose V. Ornithine cycle e) Change of glucose to glycogen Which of the following are correctly paired? I II III IV V",
+   "option_a": "I: d); II: e); III: c); IV: a); V: b)",
+   "option_b": "I: c); II: d); III: e); IV: b); V: a)",
+   "option_c": "I: e); II: d); III: c); IV: b); V: a)",
+   "option_d": "I: e); II: c); III: d); IV: a); V: b)",
+   "answer": "C",
+   "explanation": "Glycogenesis = glucose to glycogen (e); glycogenolysis = glycogen to glucose (d); gluconeogenesis = glucose from non-carbohydrates (c); Cori cycle = lactate breakdown (b); ornithine cycle = urea production (a).",
+   "image": "STPM-964-2002-MAIN-Q19.jpg",
+   "alt": "",
+   "src": "STPM-964-2002-MAIN-Q19",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The table below shows the substances that diffuse out via passive or active transportation from the nephron and part of the nephron where it occurs. Nephron part Substance(s) that diffuse out I. Proximal convoluted tubule a) Sodium II. Descending loop of Henle b) Glucose, sodium chloride, water III. Ascending loop of Henle c) Sodium ion, hydrogen carbonate ion, IV. Distal convoluted tubule water d) Water Which of the following are correctly paired? I II III IV",
+   "option_a": "I: b); II: d); III: a); IV: c)",
+   "option_b": "I: b); II: d); III: c); IV: a)",
+   "option_c": "I: c); II: a); III: d); IV: b)",
+   "option_d": "I: c); II: d); III: a); IV: b)",
+   "answer": "A",
+   "explanation": "Proximal tubule: glucose, NaCl, water (b); descending limb: water (d); ascending limb: sodium (a); distal tubule: Na+, HCO3-, water (c).",
+   "image": "STPM-964-2002-MAIN-Q18.jpg",
+   "alt": "",
+   "src": "STPM-964-2002-MAIN-Q18",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Table below shows four hormones and their physiological effects. Which of the following is correct for the hormones and their physiological effects?",
+   "option_a": "I: (a); II: (d); III: (c); IV: (b)",
+   "option_b": "I: (b); II: (c); III: (a); IV: (d)",
+   "option_c": "I: (c); II: (d); III: (b); IV: (a)",
+   "option_d": "I: (d); II: (c); III: (a); IV: (b)",
+   "answer": "B",
+   "explanation": "Aldosterone: Na+/K+ balance (b); insulin lowers glucose (c); thyroxine controls metabolic rate (a); glucagon raises glucose (d).",
+   "image": "STPM-964-2003-MAIN-Q24.jpg",
+   "alt": "",
+   "src": "STPM-964-2003-MAIN-Q24",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Diagram below shows the ornithine cycle. What substances do P, Q, R and S represent?",
+   "option_a": "P: Urea; Q: CO₂; R: Citrulline; S: Arginine",
+   "option_b": "P: Urea; Q: Citrulline; R: Arginine; S: CO₂",
+   "option_c": "P: CO₂; Q: Arginine; R: Citrulline; S: Urea",
+   "option_d": "P: CO₂; Q: Citrulline; R: Arginine; S: Urea",
+   "answer": "D",
+   "explanation": "P = CO2 (with NH3 forms carbamoyl phosphate), Q = citrulline, R = arginine, S = urea released from arginine.",
+   "image": "STPM-964-2003-MAIN-Q20.jpg",
+   "alt": "",
+   "src": "STPM-964-2003-MAIN-Q20",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The diagram below shows the control of aldosterone secretion and its role. Which of the following is true of Q and R?",
+   "option_a": "Q: Adrenal cortex; R: Increased Na + reabsorption",
+   "option_b": "Q: Adrenal cortex; R: Increased Ca 2+ reabsorption",
+   "option_c": "Q: Increased Na + reabsorption; R: Adrenal cortex",
+   "option_d": "Q: Increased Ca reabsorption; R: Adrenal cortex",
+   "answer": "A",
+   "explanation": "Angiotensin stimulates the adrenal cortex (Q) to secrete aldosterone, which increases Na+ reabsorption in the tubule cells (R).",
+   "image": "STPM-964-2005-MAIN-Q20.jpg",
+   "alt": "",
+   "src": "STPM-964-2005-MAIN-Q20",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which of the following statements describe the regulation of blood glucose? I. Insulin increases permeability of most cells to glucose. II. Insulin stimulates the conversion of excess glucose to glycogen. III. The pancreas secretes insulin when blood glucose level increases. IV. The pancreas secretes glucagon when blood glucose level decreases.",
+   "option_a": "I and II",
+   "option_b": "I, III and IV",
+   "option_c": "II, III and IV",
+   "option_d": "I, II, III and IV",
+   "answer": "D",
+   "explanation": "All four statements correctly describe blood glucose regulation.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2006-MAIN-Q20",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The diagram below shows the ornithine cycle in liver cells. What do R, S and T represent?",
+   "option_a": "R: Arginine; S: Citrulline; T: Ornithine",
+   "option_b": "R: Citrulline; S: Arginine; T: Ornithine",
+   "option_c": "R: Ornithine; S: Arginine; T: Citrulline",
+   "option_d": "R: Ornithine; S: Citrulline; T: Arginine",
+   "answer": "D",
+   "explanation": "R = ornithine, S = citrulline, T = arginine; arginine is split into urea and ornithine. (Moderate confidence.)",
+   "image": "STPM-964-2007-MAIN-Q17.jpg",
+   "alt": "",
+   "src": "STPM-964-2007-MAIN-Q17",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "A structure found in a mammalian kidney is shown in the diagram below.",
+   "option_a": "the selective reabsorption of certain substances at Y",
+   "option_b": "the diameter of X is larger than that of Z",
+   "option_c": "the thickness of the endothelial lining of the capillary walls of the glomerulus",
+   "option_d": "the size of certain substances present in the fluid at Y are larger than the size of the pores of the basement membrane of the capillary walls of the glomerulus",
+   "answer": "D",
+   "explanation": "Large molecules cannot pass through the basement membrane pores during ultrafiltration, so they are absent from the filtrate in Bowman's capsule.",
+   "image": "STPM-964-2010-MAIN-Q19.jpg",
+   "alt": "",
+   "src": "STPM-964-2010-MAIN-Q19",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "What happens to the rate of glycogenesis, glycogenosis, gluconeogenesis when the glucose level in the blood falls below normal level?",
+   "option_a": "Glycogenesis: Increase; Glycogenosis: Decrease; Gluconoegenesis: Decrease",
+   "option_b": "Glycogenesis: Decrease; Glycogenosis: Increase; Gluconoegenesis: Increase",
+   "option_c": "Glycogenesis: Increase; Glycogenosis: Decrease; Gluconoegenesis: Increase",
+   "option_d": "Glycogenesis: Decrease; Glycogenosis: Decrease; Gluconoegenesis: Decrease",
+   "answer": "B",
+   "explanation": "When blood glucose is low glycogenesis decreases, glycogenolysis and gluconeogenesis increase.",
+   "image": "STPM-964-2011-MAIN-Q19.jpg",
+   "alt": "",
+   "src": "STPM-964-2011-MAIN-Q19",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "A cross section of a liver lobule is shown in the diagram below. Which structure represents the sinusoid of the liver?",
+   "option_a": "P",
+   "option_b": "Q",
+   "option_c": "R",
+   "option_d": "S",
+   "answer": "B",
+   "explanation": "Sinusoid is the dark blood channel between hepatocyte rows, labelled Q. (Moderate confidence, figure-based.)",
+   "image": "STPM-964-2013-U2-Q11.jpg",
+   "alt": "",
+   "src": "STPM-964-2013-U2-Q11",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Some terms and their corresponding biological processes are shown in the table below. Term Biological process I. Transamination p. Removal of amino group from amino acid to form ammonia II. Glycogenesis q. Synthesis of glucose from non-carbohydrate substance III. Deamination r. Synthesis of new amino acid by the enzymatic transfer of amino group IV. Gluconeogenesis s. Conversion of glucose to glycogen Which terms correspond correctly with their respective biological processes? I II III IV",
+   "option_a": "I: p; II: r; III: q; IV: s",
+   "option_b": "I: q; II: p; III: s; IV: r",
+   "option_c": "I: r; II: p; III: q; IV: s",
+   "option_d": "I: r; II: s; III: p; IV: q",
+   "answer": "D",
+   "explanation": "Transamination = r; glycogenesis = s; deamination = p; gluconeogenesis = q.",
+   "image": "STPM-964-2013-MAIN-Q11.jpg",
+   "alt": "",
+   "src": "STPM-964-2013-MAIN-Q11",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The fate of excess proteins in hepatocytes is shown in the diagram below. Which is not true of X and Y?",
+   "option_a": "Q is pyruvate",
+   "option_b": "R enters Krebs cycle",
+   "option_c": "P is carbomyl phosphate",
+   "option_d": "X is the mitochondria and Y is the cytoplasm",
+   "answer": "A",
+   "explanation": "Q is citrulline (it combines with aspartate to form argininosuccinate), not pyruvate.",
+   "image": "STPM-964-2014-U2-Q12.jpg",
+   "alt": "",
+   "src": "STPM-964-2014-U2-Q12",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Juxtaglomerular apparatus which involved in the regulation of sodium ions in blood is shown in the diagram below. What is the role of cell P when sodium ion concentration is low in the blood?",
+   "option_a": "Detects low blood pressure to secrete renin",
+   "option_b": "Detects low blood pressure to secrete rennin",
+   "option_c": "Detects low sodium ion concentration to secrete aldosterone",
+   "option_d": "Detects low sodium ion concentration to secrete angiotensin",
+   "answer": "A",
+   "explanation": "Juxtaglomerular cells detect low blood pressure/sodium and secrete renin.",
+   "image": "STPM-964-2015-MAIN-Q13.jpg",
+   "alt": "",
+   "src": "STPM-964-2015-MAIN-Q13",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The structure of nephron is shown in the diagram below. Which osmolarity of interstitial fluid is true in P, Q, R, and S?",
+   "option_a": "P: 100; Q: 300; R: 600; S: 1200",
+   "option_b": "P: 100; Q: 1200; R: 600; S: 300",
+   "option_c": "P: 600; Q: 100; R: 300; S: 1200",
+   "option_d": "P: 600; Q: 1200; R: 100; S: 300",
+   "answer": "D",
+   "explanation": "Interstitial osmolarity rises from cortex to the medulla tip, so the loop tip (Q) is highest. (Moderate confidence.)",
+   "image": "STPM-964-2016-U2-Q14.jpg",
+   "alt": "",
+   "src": "STPM-964-2016-U2-Q14",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "A cross section of a liver lobule is shown in the diagram below. Which structure represents the bile duct of a liver?",
+   "option_a": "P",
+   "option_b": "Q",
+   "option_c": "R",
+   "option_d": "S",
+   "answer": "B",
+   "explanation": "The bile duct is the small duct structure labelled Q. (Moderate confidence, figure-based.)",
+   "image": "STPM-964-2017-U2-Q09.jpg",
+   "alt": "",
+   "src": "STPM-964-2017-U2-Q09",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "What will happen when the human body temperature increases? I. The rate of metabolism will decreases II. The arterioles in skin will undergo vasoconstriction III. The thyroid gland will release more thyroxin IV. The hair erector muscles will contract",
+   "option_a": "I and III",
+   "option_b": "I and IV",
+   "option_c": "II and III",
+   "option_d": "II and IV",
+   "answer": "A",
+   "explanation": "Higher body temperature lowers metabolic rate; the other statements as printed are doubtful. (Low confidence.)",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2017-U2-Q10",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "A cross section of a liver lobule is shown in the diagram below. Which structure represents hepatic portal vein?",
+   "option_a": "P",
+   "option_b": "Q",
+   "option_c": "R",
+   "option_d": "S",
+   "answer": "A",
+   "explanation": "The hepatic portal vein is the large vessel at the left of the lobule, labelled P. (Moderate confidence.)",
+   "image": "STPM-964-2017-MAIN-Q09.jpg",
+   "alt": "",
+   "src": "STPM-964-2017-MAIN-Q09",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The structure of a nephron of a human kidney is shown in the diagram below. Which region is involved in the reabsorption of ions?",
+   "option_a": "P",
+   "option_b": "Q",
+   "option_c": "R",
+   "option_d": "S",
+   "answer": "A",
+   "explanation": "The proximal tubule near the glomerulus reabsorbs ions. (Low confidence, figure-based.)",
+   "image": "STPM-964-2017-MAIN-Q11.jpg",
+   "alt": "",
+   "src": "STPM-964-2017-MAIN-Q11",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The section of nephron which involves in the regulation of salt, water and blood pH is the",
+   "option_a": "loop of Henle",
+   "option_b": "proximal convoluted tubule",
+   "option_c": "distal convoluted tubule",
+   "option_d": "juxtaglomerular apparatus",
+   "answer": "C",
+   "explanation": "The distal convoluted tubule regulates salt, water and blood pH.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2018-MAIN-Q09",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The hepatic vascular system is shown in the diagram below. Which is true about P, Q, R and S?",
+   "option_a": "Option A (see table in figure)",
+   "option_b": "Option B (see table in figure)",
+   "option_c": "Option C (see table in figure)",
+   "option_d": "Option D (see table in figure)",
+   "answer": "B",
+   "explanation": "Hepatic artery brings oxygenated blood from the aorta, portal vein deoxygenated blood from the intestine, and the central/hepatic vein returns deoxygenated blood to the vena cava. (Options are shown in the figure.)",
+   "image": "STPM-964-2019-MAIN-Q14.jpg",
+   "alt": "",
+   "src": "STPM-964-2019-MAIN-Q14",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which statements are true about homeostatic regulation of the body temperature in human? I. The pituitary gland receives the generated impulse II. The skin and the core body temperatures are usually equal III. The body conditions tends to be unstable due to hypothermia IV. The negative feedback mechanism regulates the body temperature",
+   "option_a": "I and II",
+   "option_b": "I and III",
+   "option_c": "II and IV",
+   "option_d": "III and IV",
+   "answer": "D",
+   "explanation": "Hypothermia makes body conditions unstable and body temperature is regulated by negative feedback.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2021-MAIN-Q11",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which are the excretory products of humans? I. Urea II. Faeces III. Mucous IV. Bilirubin",
+   "option_a": "I and III",
+   "option_b": "I and IV",
+   "option_c": "II and III",
+   "option_d": "II and IV",
+   "answer": "B",
+   "explanation": "Urea and bilirubin are excretory products; faeces and mucus are not excreted metabolic wastes.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2021-U2-Q11",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "A cross section of a liver lobule is shown in the diagram below. Which structure represents sinusoid?",
+   "option_a": "K",
+   "option_b": "L",
+   "option_c": "M",
+   "option_d": "N",
+   "answer": "C",
+   "explanation": "The sinusoid is the blood channel between hepatocytes, labelled M. (Moderate confidence.)",
+   "image": "STPM-964-2022-MAIN-Q12.jpg",
+   "alt": "",
+   "src": "STPM-964-2022-MAIN-Q12",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "A biochemical reaction that occurs in liver is shown below. Which events are represented by X and Y?",
+   "option_a": "X: Glycogenesis; Y: Gluconeogenesis",
+   "option_b": "X: Glycogenolysis; Y: Gluconeogenesis",
+   "option_c": "X: Glycogenesis; Y: Glycogenolysis",
+   "option_d": "X: Glycogenolysis; Y: Glycogenesis",
+   "answer": "C",
+   "explanation": "Glucose to glycogen is glycogenesis (X); glycogen to glucose is glycogenolysis (Y).",
+   "image": "STPM-964-2023-U2-Q11.jpg",
+   "alt": "",
+   "src": "STPM-964-2023-U2-Q11",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The events that occur in a normal kidney are given below. I. The secretion of aldosterone increases II. The excretion of urea through kidney increases III. The formation of angiotensin I is catalysed by renin IV. The permeability of the distal convoluted tubule towards sodium decreases Which events only occur when a person sweats a lot during strenuous activities?",
+   "option_a": "I and III",
+   "option_b": "I and IV",
+   "option_c": "II and III",
+   "option_d": "II and IV",
+   "answer": "A",
+   "explanation": "Heavy sweating lowers blood volume, increasing renin (angiotensin I) and aldosterone.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2025-U2-Q13",
+   "ans_src": "claude-reasoned"
   }
  ],
  "b13": [
@@ -15068,7 +15478,8 @@
    "answer": "C",
    "explanation": "T cell divides more (clonal expansion).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-1999-MAIN-Q32"
   },
   {
    "question": "Which of the following is true about antigen? I.  It is a protein or combination of protein with polysaccharide. II. It is found at the wall or outer membrane of the invading organism. III. It is produced by lymphocyte. IV. It is produced as the reaction to the presence of non-self substance.",
@@ -15079,7 +15490,8 @@
    "answer": "A",
    "explanation": "Protein/polysaccharide (I) on invading organism surface (II).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-1999-MAIN-Q33"
   },
   {
    "question": "The following events occur during the infection of HIV. I.  RNA virus forms DNA. II.  RNA virus and an irreversible transcriptase are released. III.  DNA virus combines with T4 cell of DNA. IV.  Protein virus attaches to the protein on T4 cell surface. V.  Virus replication occurs in T4 cell. Which of the following is the correct order for the above events?",
@@ -15090,7 +15502,8 @@
    "answer": "D",
    "explanation": "IV -> II -> I -> III -> V.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-1999-MAIN-Q34"
   },
   {
    "question": "Which of the following is correctly matched for each type of cell and its function?",
@@ -15101,7 +15514,8 @@
    "answer": "B",
    "explanation": "Plasma cell produces antibody.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2000-MAIN-Q29"
   },
   {
    "question": "Among the following, which is/ are the symptoms of AIDS in human beings? I.  Continuous diarrhea II. Decrease in body weight III. Herpes simplex infection IV. Inflammation of lymph nodes",
@@ -15112,7 +15526,8 @@
    "answer": "D",
    "explanation": "I, II, III, and IV.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2000-MAIN-Q30"
   },
   {
    "question": "Which of these is the main function of lymph system?",
@@ -15123,7 +15538,8 @@
    "answer": "B",
    "explanation": "Transports lymph from interstitial fluid to blood circulation.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2001-MAIN-Q12"
   },
   {
    "question": "Which of the following enables HIV to act dormantly in the human body?",
@@ -15145,7 +15561,8 @@
    "answer": "D",
    "explanation": "Lymphokine (I), Cytotoxic T (III), Helper T (IV).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2004-MAIN-Q27"
   },
   {
    "question": "Which of the following statements are true about T cells? I.  T cells produce antibodies. II.  T cells reach their maturity in the bone marrow. III.  Cytotoxic T cells kill the cells which are infected by antigen. IV.  Suppressor T cells suppress the action of cytotoxic T cells.",
@@ -15156,7 +15573,8 @@
    "answer": "D",
    "explanation": "Cytotoxic T kills infected cells (III); suppressor T suppresses Tc (IV).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2004-MAIN-Q28"
   },
   {
    "question": "What do IV, X and V represent in the following simplified flow chart of the humoral response? W  X      Y     Memory B cell",
@@ -15167,7 +15585,8 @@
    "answer": "A",
    "explanation": "W=B cell, X=Memory B cell, Y=Antibody.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2005-MAIN-Q27"
   },
   {
    "question": "Which of the following are true of B cell? I.  It forms immunity through the humoral response. II.  It forms immunity through the cell mediated mechanism. III.  It is produced and it achieves maturity in the bone marrow. IV.  It is produced in the bone marrow and it achieves maturity in the thymus gland.",
@@ -15178,7 +15597,8 @@
    "answer": "B",
    "explanation": "Humoral response (I), matures in bone marrow (III).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2005-MAIN-Q28"
   },
   {
    "question": "The following are several steps in the reproductive cycle of HIV. I. The formation of a provirus II. The transcription of viral DNA III. The removal of capsid proteins and the release of viral genomes IV. The formation of DNA catalysed by reverse transcriptase enzyme Which of the following is the correct sequence of the reproductive cycle of HIV?",
@@ -15189,7 +15609,8 @@
    "answer": "C",
    "explanation": "III -> IV -> I -> II.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2006-MAIN-Q26"
   },
   {
    "question": "Three stages of defence against pathogenic bacteria are listed below: I. The action of T cells and antibody-producing cells. II. The phagocytic action of macrophages. III. The production of antimicrobial enzymes and IgA by the mucous membranes. What is the correct sequence of these stages?",
@@ -15211,7 +15632,8 @@
    "answer": "B",
    "explanation": "Produce memory cells (I), humoral response (IV).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2015-U2-Q13"
   },
   {
    "question": "Which immunoglobulin is present in mother’s milk?",
@@ -15222,7 +15644,8 @@
    "answer": "A",
    "explanation": "IgA is in mother's milk.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2016-U2-Q05"
   },
   {
    "question": "Which of the following are the characteristics of humoral immune response? I. Produces perforin II. Produces plasma cells III. Involves soluble antigens IV. Involves cytotoxic T cells",
@@ -15233,7 +15656,8 @@
    "answer": "C",
    "explanation": "Produces plasma cells (II), involves soluble antigens (III).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2018-MAIN-Q12"
   },
   {
    "question": "Which immunoglobulin passes through the placenta from mother to foetus?",
@@ -15244,7 +15668,8 @@
    "answer": "B",
    "explanation": "IgG crosses placenta.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2018-MAIN-Q13"
   },
   {
    "question": "Which class of immunoglobulin involves in agglutination?",
@@ -15255,7 +15680,8 @@
    "answer": "D",
    "explanation": "IgM involves in agglutination.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2019-U2-Q12"
   },
   {
    "question": "The characteristics of immune responses are given below. I. Produce antibodies II. Target and destroy tumours III. Have specific immune response IV.  Have immunological memories Which are the similarities between cell-mediated and humoral immune responses?",
@@ -15266,7 +15692,749 @@
    "answer": "D",
    "explanation": "Specific response (III) and immunological memory (IV).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2024-MAIN-Q13"
+  },
+  {
+   "question": "Based on the table below, match the types of immune response to the structures involved. Type of immune Structure I. Specific (P) Skin II. Non-specific (Q) Antibodies (R) Lymphocytes (S) Phagocytic white blood cells (P) (Q) (R) (S)",
+   "option_a": "(P): I; (Q): I; (R): II; (S): II",
+   "option_b": "(P): I; (Q): II; (R): I; (S): II",
+   "option_c": "(P): II; (Q): I; (R): I; (S): II",
+   "option_d": "(P): II; (Q): I; (R): II; (S): I",
+   "answer": "C",
+   "explanation": "Skin and phagocytes are non-specific; antibodies and lymphocytes are specific.",
+   "image": "STPM-964-2006-MAIN-Q27.jpg",
+   "alt": "",
+   "src": "STPM-964-2006-MAIN-Q27",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The site on the antigen recognized and attached by the antibody is called",
+   "option_a": "an epitope",
+   "option_b": "an active site",
+   "option_c": "an antigen binding site",
+   "option_d": "a major histocompatibility complex",
+   "answer": "A",
+   "explanation": "The part of an antigen bound by an antibody is the epitope.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2007-MAIN-Q24",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "During the primary immune response, the main antigen-presenting cells are",
+   "option_a": "plasma cells",
+   "option_b": "macrophages",
+   "option_c": "B lymphocytes",
+   "option_d": "T lymphocytes",
+   "answer": "B",
+   "explanation": "Macrophages are the main antigen-presenting cells in the primary response.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2007-MAIN-Q23",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "What is injected into the body of a person bitten by a dog?",
+   "option_a": "Dead bacteria",
+   "option_b": "Weakened viruses",
+   "option_c": "Serum containing antigens",
+   "option_d": "Serum containing specific antibodies",
+   "answer": "D",
+   "explanation": "Passive immunisation uses serum containing specific antibodies.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2008-MAIN-Q25",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "In the process of initiating humoral-immune response in humans, the role of the helper T cell is to secrete",
+   "option_a": "perforin to lyse the infected cell",
+   "option_b": "interleukin I to stimulate B lymphocytes to differentiate into plasma and memory cells",
+   "option_c": "interleukin II to stimulate B lymphocytes to differentiate into plasma and memory cells",
+   "option_d": "interleukin II to stimulate T lymphocytes to differentiate into cytotoxic T and memory cells",
+   "answer": "C",
+   "explanation": "Helper T cells secrete interleukin II, stimulating B cells to become plasma and memory cells.",
+   "image": "",
+   "alt": "",
+   "src": "",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Three types of cells involved in immune response and their functions are shown in the table below. Which cells correspond to their functions?",
+   "option_a": "I: P; II: Q; III: R",
+   "option_b": "I: P; II: R; III: Q",
+   "option_c": "I: Q; II: P; III: R",
+   "option_d": "I: Q; II: R; III: P",
+   "answer": "D",
+   "explanation": "B cell differentiates into memory and plasma cells; helper T cell secretes cytokines; cytotoxic T cell destroys cancer cells.",
+   "image": "STPM-964-2010-MAIN-Q23.jpg",
+   "alt": "",
+   "src": "STPM-964-2010-MAIN-Q23",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The immune response of a human body after a second pathogen infection is shown in the graph below. What causes a rapid and higher response upon the second exposure? I. The presence of memory B cell after the first infection II. The presence of memory T cell after the first infection III. The presence of helper cell after the first infection IV. The presence of killer T cell after the first infection",
+   "option_a": "I and II",
+   "option_b": "I and III",
+   "option_c": "II and IV",
+   "option_d": "III and IV",
+   "answer": "A",
+   "explanation": "Memory B and memory T cells from the first infection give the rapid, larger secondary response.",
+   "image": "STPM-964-2011-MAIN-Q26.jpg",
+   "alt": "",
+   "src": "STPM-964-2011-MAIN-Q26",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The cells of the immune system and their functions are shown in the table below. Cell Functions B cell P Secretes interleukin II Helper T cell Q Triggers allergy symptons Macrophages R Carries out humoral immunity IV. Mast cell S Kills microorganisms by phagocytosis Which cell correspond to their function I II III IV",
+   "option_a": "I: P; II: Q; III: S; IV: R",
+   "option_b": "I: R; II: P; III: S; IV: Q",
+   "option_c": "I: R; II: S; III: Q; IV: P",
+   "option_d": "I: S; II: P; III: R; IV: Q",
+   "answer": "B",
+   "explanation": "B cell = humoral immunity; helper T = IL-2; macrophage = phagocytosis; mast cell = allergy.",
+   "image": "STPM-964-2011-MAIN-Q27.jpg",
+   "alt": "",
+   "src": "STPM-964-2011-MAIN-Q27",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which of the following statements is true of T cells hut not true of B cells?",
+   "option_a": "They are produced in cells which originate in the bone marrow.",
+   "option_b": "They react with antigens to produce a clone of immunocytes.",
+   "option_c": "They must pass through the thymus gland before they can become fully functional.",
+   "option_d": "They have antigen receptors on their cell surface membranes.",
+   "answer": "C",
+   "explanation": "Only T cells must mature in the thymus.",
+   "image": "",
+   "alt": "",
+   "src": "",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which of the following is not true of the human immune system?",
+   "option_a": "It produces a more rapid secondary response.",
+   "option_b": "The secondary response is stimulated when the same antigen infects the body for a second time.",
+   "option_c": "It produces antibodies with receptors for several different antigens.",
+   "option_d": "A single antigen may be recognised by different immune cells.",
+   "answer": "C",
+   "explanation": "Each B cell makes antibodies specific to one antigen, so the statement is not true.",
+   "image": "",
+   "alt": "",
+   "src": "",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The table below lists the types of immune response and the different cells involved in these responses: Response Cell I. Humoral a) TH cells II. Cell-mediated b) cytotoxic cells c) plasma cells d) B cells e) suppressor cells f) memory cells Which of the following answers shows the correct matching between immune response and cells involved? I II",
+   "option_a": "I: (a), (c), (d), (f); II: (a), (b), (e), (f)",
+   "option_b": "I: (b), (c), (e), (f); II: (a), (d)",
+   "option_c": "I: (e), (f); II: (a), (b), (c), (d)",
+   "option_d": "I: (a), (b), (f); II: (c), (d), (e), (f)",
+   "answer": "A",
+   "explanation": "Humoral: TH, plasma, B and memory cells; cell-mediated: TH, cytotoxic, suppressor and memory cells.",
+   "image": "STPM-ch13-q28.jpg",
+   "alt": "",
+   "src": "",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "An overview of the immune response which occurs in the human body are shown in the diagram below. Which statement is correct about the above diagram?",
+   "option_a": "Cell X secretes lymphokine and then divides to form cell Y and cell Z in the presence of substance T",
+   "option_b": "Cell Y makes other lymphokines willing to produce antibodies",
+   "option_c": "Cell Z responds quickly to a repeated infection of certain illness",
+   "option_d": "Substance S regulates lymphocytes which is involved in immune response",
+   "answer": "A",
+   "explanation": "Cell X secretes lymphokine and divides to form effector cell Y and memory cell Z. (Moderate confidence.)",
+   "image": "STPM-964-2013-MAIN-Q12.jpg",
+   "alt": "",
+   "src": "STPM-964-2013-MAIN-Q12",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which process occurs only in the cell-mediated immune response?",
+   "option_a": "Lysis of infected cells",
+   "option_b": "Production of memory cells",
+   "option_c": "Antigen displayed by the macrophage",
+   "option_d": "Activation of helper cells by antigen presenting cells",
+   "answer": "A",
+   "explanation": "Lysis of infected cells is done by cytotoxic T cells in the cell-mediated response only.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2013-MAIN-Q13",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which is not true of B-lymphocyte?",
+   "option_a": "It migrates to the lymph node",
+   "option_b": "It engulfs and destroys antigen",
+   "option_c": "It differentiates into plasma cell",
+   "option_d": "It triggers the secondary immune response",
+   "answer": "B",
+   "explanation": "B lymphocytes do not engulf antigens; phagocytes do.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2013-U2-Q13",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Cells which are involved in humoral response include",
+   "option_a": "Plasma cells",
+   "option_b": "Helper T cells",
+   "option_c": "Memory cells",
+   "option_d": "Cytotoxic T cells",
+   "answer": "A",
+   "explanation": "Plasma cells secrete the antibodies of the humoral response.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2013-U2-Q14",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The antibody classes and their functions are shown in the table below. Antibody Function I. IgM p. Secreted from bloodstream into tears and mucus to bind to microbes II. IgA q. Effective in agglutinating antigens and in reactions involving complement III. IgG r. Triggers the release of histamine that causes an allergic reaction IV. IgE s. Moves across the placenta and confers passive immunity on the foetus Which antibodies correspond to their functions correctly? I II III IV",
+   "option_a": "I: q; II: p; III: s; IV: r",
+   "option_b": "I: q; II: s; III: p; IV: r",
+   "option_c": "I: r; II: p; III: s; IV: q",
+   "option_d": "I: r; II: s; III: q; IV: p",
+   "answer": "A",
+   "explanation": "IgM agglutinates (q); IgA is secreted into mucus (p); IgG crosses the placenta (s); IgE triggers histamine release (r).",
+   "image": "STPM-964-2014-MAIN-Q12.jpg",
+   "alt": "",
+   "src": "STPM-964-2014-MAIN-Q12",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Foreign graft skin will be rejected because the [",
+   "option_a": "Recipient immunoglobulin E will stimulate allergic response",
+   "option_b": "Donor cells have the same class I MHC proteins as the recipient cells",
+   "option_c": "Recipient cytotoxic T cell produces perforin to destroy the donated skin cells",
+   "option_d": "Recipient helper T cells produce interleukin-2 to stimulate the secretion of antibodies",
+   "answer": "C",
+   "explanation": "Cytotoxic T cells recognise foreign MHC on the graft and destroy it with perforin.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2014-MAIN-Q13",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Systemic lupus erythematosus is an autoimmune disease which",
+   "option_a": "Releases histamine to create an allergic response in the patient’s body",
+   "option_b": "Produces many T cells to release perforin that will lysis the infected cells",
+   "option_c": "Fails to produce B cells that release antibodies in the humoral immune response",
+   "option_d": "Produces antibodies against histones and DNA released by the breakdown of body cells",
+   "answer": "D",
+   "explanation": "SLE: antibodies attack the body's own histones and DNA.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2014-U2-Q13",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The development of lymphocytes is shown in the diagram below Which is true of P and Q? I. The receptor contains Y-shaped structure II. Attack cells that contain specific antigens III. Do not secrete antibodies IV. Secrete proteins P Q",
+   "option_a": "P: I and II; Q: III and IV",
+   "option_b": "P: I and IV; Q: II and III",
+   "option_c": "P: II and III; Q: I and IV",
+   "option_d": "P: II and IV; Q: I and III",
+   "answer": "B",
+   "explanation": "P (B cell) has Y-shaped receptors and secretes antibody proteins; Q (T cell) attacks cells and does not secrete antibodies. (Moderate confidence.)",
+   "image": "STPM-964-2014-U2-Q15.jpg",
+   "alt": "",
+   "src": "STPM-964-2014-U2-Q15",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Structure of a virus that causes certain disease in humans is shown in the diagram below. Why does the immune system fail to destroy the virus? I. Loss of humoral and cell-mediated immunity II. Helper T cell level increases due to invasion by the virus III. The mutation rate of virus is high IV. The virus is protected by a protein coat",
+   "option_a": "I and II",
+   "option_b": "I and III",
+   "option_c": "II and IV",
+   "option_d": "III and IV",
+   "answer": "B",
+   "explanation": "HIV destroys helper T cells (loss of both responses) and mutates rapidly.",
+   "image": "STPM-964-2015-MAIN-Q12.jpg",
+   "alt": "",
+   "src": "STPM-964-2015-MAIN-Q12",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Rita has the following symptoms  Pain and swelling of joints  Sensitive to sunlight  Skin rashes  Headache  Hair loss Rita most probably suffers from",
+   "option_a": "Dermatomyositis",
+   "option_b": "Multiple sclerosis",
+   "option_c": "Rheumatoid arthritis",
+   "option_d": "Systemic lupus erythematosus",
+   "answer": "D",
+   "explanation": "Joint pain, photosensitivity, rash, headache and hair loss indicate systemic lupus erythematosus.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2015-U2-Q12",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which statements are not true about diabetes mellitus? I. The secretion of ADH is low II. Insulin receptor is not functional III. β-cells fail to secrete insulin IV. Causes excessive urination",
+   "option_a": "I and II",
+   "option_b": "I and IV",
+   "option_c": "II and III",
+   "option_d": "III and IV",
+   "answer": "A",
+   "explanation": "ADH is not low in diabetes mellitus (that is diabetes insipidus). (Low confidence on second item.)",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2016-MAIN-Q10",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which statement is true about the component of the immune system?",
+   "option_a": "Antibody is a protein, which is secreted by T lymphocyte to bind to a particular antigen",
+   "option_b": "Antigen is any substance that causes a response from B or T cells",
+   "option_c": "Epitope is a small portion of an antibody that binds to an antigen",
+   "option_d": "Thymus is a place where B lymphocytes develop and mature",
+   "answer": "B",
+   "explanation": "An antigen is any substance that triggers B or T cell response.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2016-MAIN-Q12",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The donor’s and the recipient’s major histocompatibility complex must be matched prior to the organ transplant because",
+   "option_a": "The recipient needs to use more immunosuppressants",
+   "option_b": "There is an increased risk of organ rejection and infections in the recipient’s body after the transplant",
+   "option_c": "No immune response is triggered in the recipient’s body after the transplant",
+   "option_d": "There are less antigens on the donated organ recognised by the recipient’s body as non-self",
+   "answer": "B",
+   "explanation": "Mismatched MHC raises risk of rejection and infection.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2016-MAIN-Q13",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The flows of lymph and vein blood are dependent on",
+   "option_a": "The two way valves of both vessels",
+   "option_b": "The pumping action of the heart",
+   "option_c": "The contraction of lymphatic and blood vessels",
+   "option_d": "The contraction of skeletal muscle and the differences in thoracic pressure due to respiratory movement",
+   "answer": "D",
+   "explanation": "Lymph and venous blood flow rely on skeletal muscle contraction and thoracic pressure changes.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2016-U2-Q03",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which component of the cell mediated immunity is responsible for the rejection of tissue grafts and organ transplant?",
+   "option_a": "Interleukin-I",
+   "option_b": "Interleukin-II",
+   "option_c": "Antigen presenting cell",
+   "option_d": "Major histocompatibility complex",
+   "answer": "D",
+   "explanation": "MHC proteins on graft cells cause rejection.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2016-U2-Q13",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which is the first event which stimulates a primary immune response in Ahmad if he has been infected by a virus?",
+   "option_a": "The virus is phagocytosised by APC cells",
+   "option_b": "Perforin is produced by cytotoxic T cells",
+   "option_c": "The virus is recognised as non-self",
+   "option_d": "A viral protein complex is presented to MHC",
+   "answer": "A",
+   "explanation": "The APC engulfs the virus first, then presents it.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2017-MAIN-Q07",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The types of antibodies and their functions are shown in the table below. Which antibodies correctly correspond to their respective functions?",
+   "option_a": "IgA: Q; IgE: S; IgG: R; IgM: P",
+   "option_b": "IgA: R; IgE: P; IgG: S; IgM: Q",
+   "option_c": "IgA: R; IgE: P; IgG: Q; IgM: S",
+   "option_d": "IgA: Q; IgE: R; IgG: S; IgM: P",
+   "answer": "A",
+   "explanation": "IgA blocks attachment to mucous membrane (Q); IgE stimulates mast cells (S); IgG crosses the placenta (R); IgM agglutinates (P).",
+   "image": "STPM-964-2017-U2-Q11.jpg",
+   "alt": "",
+   "src": "STPM-964-2017-U2-Q11",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which is the first line defence against pathogenic infections in humans?",
+   "option_a": "Blood",
+   "option_b": "Mucous",
+   "option_c": "Macrophages",
+   "option_d": "Lymphocytes",
+   "answer": "B",
+   "explanation": "Mucus (with skin) is the first line of defence.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2017-U2-Q13",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which are true about lymphatic vessels? I. The lymph enters the lymphatic system via blind-ended lymphatic capillaries II. The lymph flows through the lymph nodes that are able to absorb fatty acids III. The lymphatic ducts have valves to prevent backflow of lymph IV. The flow of lymph is aided by the contraction of skeletal muscle",
+   "option_a": "I and II",
+   "option_b": "I and IV",
+   "option_c": "II and III",
+   "option_d": "III and IV",
+   "answer": "B",
+   "explanation": "Lymph enters blind-ended capillaries and is moved by skeletal muscle contraction; lymph nodes do not absorb fatty acids. (Moderate confidence.)",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2018-U2-Q12",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which is true about cell-mediated immune response?",
+   "option_a": "Perforin is released to lyse the infected cells",
+   "option_b": "Macrophages engulf and digest the infected cells",
+   "option_c": "The activated cytotoxic T cell produces antibody to fight the pathogen",
+   "option_d": "The activated cytotoxic T cell binds to an antigen-MHC class II complex on the infected cell",
+   "answer": "A",
+   "explanation": "Cytotoxic T cells release perforin to lyse infected cells.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2018-U2-Q13",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which is the function of helper T cell?",
+   "option_a": "Engulfs invading bacteria",
+   "option_b": "The precursor of macrophage",
+   "option_c": "Produces antibody during the secondary infection",
+   "option_d": "Releases cytokines to stimulate the division of B cells",
+   "answer": "D",
+   "explanation": "Helper T cells release cytokines that stimulate B cell division.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2019-MAIN-Q12",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which is not true of transplanted tissue rejection by a recipient’s body?",
+   "option_a": "T cell recognises the MHC molecule on the plasma membrane of the cell of the transplanted tissue as a foreign body",
+   "option_b": "B lymphocytes produce antibodies which cause inflammation and cell destruction",
+   "option_c": "Helper T cell will produce perforin which lyses the transplanted tissue",
+   "option_d": "The tissues of donor and recipient are not matched",
+   "answer": "C",
+   "explanation": "Cytotoxic T cells, not helper T cells, produce perforin.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2019-MAIN-Q13",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Prolonged fever, skin rash, mouth ulcer, alopecia, arthritis, pleuritis, bone marrow suppression and kidney dysfunction are the clinical symptoms of",
+   "option_a": "SLE",
+   "option_b": "AIDS",
+   "option_c": "Cholera",
+   "option_d": "Dengue",
+   "answer": "A",
+   "explanation": "Those are clinical features of systemic lupus erythematosus.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2019-U2-Q13",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which cell corresponds correctly to its function? Cell Function",
+   "option_a": "Cell: B cell; Function: Attacks infected cells",
+   "option_b": "Cell: Mast cell; Function: Releases histamines to trigger allergic function",
+   "option_c": "Cell: Helper T cell; Function: Triggers faster secondary immune response",
+   "option_d": "Cell: Cytotoxic T cell; Function: Acts on soluble antigen",
+   "answer": "B",
+   "explanation": "Mast cells release histamine in allergic reactions.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2020-MAIN-Q12",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which are true about foreign tissues rejection by the body? I. Due to allergic response II. The result of cell mediated immune response III. The engulfment of foreign tissues by macrophage IV. MHC protein markers on the surface of cells acts as a specific antigens",
+   "option_a": "I and II",
+   "option_b": "I and III",
+   "option_c": "II and IV",
+   "option_d": "III and IV",
+   "answer": "C",
+   "explanation": "Rejection is a cell-mediated response triggered by foreign MHC markers.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2020-MAIN-Q13",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which statement is true about systemic lupus erythematosus?",
+   "option_a": "The disease is easily transmitted through vectors",
+   "option_b": "The leucocytes attack the erythrocytes in the body of the sufferer",
+   "option_c": "The immune system fails to distinguish between self and non-self",
+   "option_d": "More men are affected because the disease is controlled by sex-linked genes",
+   "answer": "C",
+   "explanation": "In SLE the immune system fails to distinguish self from non-self.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2020-MAIN-Q14",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which are true about systemic lupus erythematosus? I. Non hereditary II. More common in women III. Affects the skin and joints only IV. Cannot be treated by antibiotics",
+   "option_a": "I and II",
+   "option_b": "I and III",
+   "option_c": "II and IV",
+   "option_d": "III and IV",
+   "answer": "C",
+   "explanation": "SLE is more common in women and is not treated by antibiotics.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2020-U2-Q13",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The development of lymphocytes is shown in the diagram below. Which is true about P and Q?",
+   "option_a": "P: Involves in humoral immune response; Q: Involves in cell-mediated immunity",
+   "option_b": "P: Involves in cell-mediated immunity; Q: Involves in humoral immune response",
+   "option_c": "P: Secretes cytokines as end result; Q: Secretes antibodies as end result",
+   "option_d": "P: Consists of helper T cells; Q: Consists of memory and plasma cells",
+   "answer": "A",
+   "explanation": "P (B cell line from bone marrow) = humoral; Q (T cell line via thymus) = cell-mediated.",
+   "image": "STPM-964-2021-MAIN-Q13.jpg",
+   "alt": "",
+   "src": "STPM-964-2021-MAIN-Q13",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which statement does not describe the effect of cyclosporine after an organ is transplanted into the recipient’s body?",
+   "option_a": "The transplanted organ will be rejected by the recipient’s immune system",
+   "option_b": "The recipient’s body is more prone to virus infection",
+   "option_c": "The recipient’s body ability to fight infection is reduced",
+   "option_d": "The transplanted organ is recognised by the recipient’s immune system as self",
+   "answer": "A",
+   "explanation": "Cyclosporine suppresses immunity, so the organ is not rejected.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2021-MAIN-Q14",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "An antibody-antigen reaction is shown in the diagram below. Which are true about the above reaction? I. A neutralisation reaction II. A complement fixation reaction III. The virus is inhibited from binding to the host cell IV. The virus causes the infected cell swells and lyses",
+   "option_a": "I and III",
+   "option_b": "I and IV",
+   "option_c": "II and III",
+   "option_d": "II and IV",
+   "answer": "A",
+   "explanation": "Antibodies bind the virus surface: neutralisation, preventing binding to the host cell.",
+   "image": "STPM-964-2021-U2-Q13.jpg",
+   "alt": "",
+   "src": "STPM-964-2021-U2-Q13",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "After a week, the recipient’s body starts to reject the transplanted skin. What causes the rejection of the skin?",
+   "option_a": "The mast cells of the graft tissues release histamines and chemicals that cause inflammation",
+   "option_b": "The epitopes of the graft tissue cause the autoimmune disease in the recipient’s body",
+   "option_c": "The MHC molecules on the graft tissue are foreign to the recipient’s body",
+   "option_d": "The graft tissue fails to respond to the immunosuppressant",
+   "answer": "C",
+   "explanation": "Foreign MHC molecules on the graft cause rejection.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2021-U2-Q14",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which is the function of immunoglobulin M?",
+   "option_a": "Responds towards allergic reaction",
+   "option_b": "Binds to and neutralises the toxins",
+   "option_c": "Promotes agglutination reactions",
+   "option_d": "Blocks the attachment of pathogen to mucous membrane",
+   "answer": "C",
+   "explanation": "IgM promotes agglutination.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2022-MAIN-Q13",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which is true about a patient who might experience a rejection reaction after receiving a transplanted liver?",
+   "option_a": "The immune system recognises the transplanted liver as self",
+   "option_b": "The MHC molecules of the transplanted liver are identical to his own",
+   "option_c": "The antibodies released by the body’s immune response lyses the transplanted liver cells",
+   "option_d": "The MHC molecules of the transplanted liver stimulate the immune response of the recipient body to reject it",
+   "answer": "D",
+   "explanation": "Foreign MHC molecules stimulate the recipient's immune response.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2022-MAIN-Q14",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which are the functions of tonsil in the lymphatic system? I. Acts as site of maturation of white blood cells II. Protects the respiratory system froom infections III. Destroys and removes worn-out blood cells from the blood IV. Phagocytises and destroys antigens by using the macrophage",
+   "option_a": "I and III",
+   "option_b": "I and IV",
+   "option_c": "II and III",
+   "option_d": "II and IV",
+   "answer": "D",
+   "explanation": "Tonsils protect the respiratory/digestive entrance and phagocytose antigens.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2022-U2-Q12",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which statement is true about systemic lupus erythematosus?",
+   "option_a": "The failure of lymphocytes to produce lymphokines",
+   "option_b": "The defects in the immune system that affects the healthy joints",
+   "option_c": "The attack on the healthy tissues in many parts of the body by immune system",
+   "option_d": "The ability of body’s immune system to distinguish between self and non-self antigen",
+   "answer": "C",
+   "explanation": "SLE: immune attack on healthy tissues in many parts of the body.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2022-U2-Q13",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The development of the immature T cells completes when the cell moves to the",
+   "option_a": "Bone marrow",
+   "option_b": "Lymph nodes",
+   "option_c": "Spleen",
+   "option_d": "Thymus",
+   "answer": "D",
+   "explanation": "T cells mature in the thymus.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2023-MAIN-Q11",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which is true about systemic lupus erythematosus?",
+   "option_a": "Helper T cells are rapidly destroyed",
+   "option_b": "The generated antibodies attack the myelin sheaths",
+   "option_c": "The generated antibodies attack the histones and DNA",
+   "option_d": "Expression of MHC class I in helper T cells decreases",
+   "answer": "C",
+   "explanation": "SLE antibodies attack histones and DNA.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2023-MAIN-Q12",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The schematic diagram of an immune response in humans is shown below. Which are the functions of P and Q?",
+   "option_a": "P: Activates helper T cells; Q: releases perforin",
+   "option_b": "P: Activates B cell; Q: releases perforin",
+   "option_c": "P: Activates helper T cell; Q: releases cytokines",
+   "option_d": "P: Activates B cell; Q: releases cytokines",
+   "answer": "A",
+   "explanation": "P activates helper T cells; Q (cloned cytotoxic T cells) releases perforin.",
+   "image": "STPM-964-2023-U2-Q13.jpg",
+   "alt": "",
+   "src": "STPM-964-2023-U2-Q13",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "What would happen if a non-self organ is transplanted to a recipient?",
+   "option_a": "Helper T lymphocyte binds to the antigen on the non-self organ, secretes cytokines and rejects the organ",
+   "option_b": "Cytotoxic T lymphocyte binds to the MHC antigen on the non-self organ, secretes perforin and rejects the organ",
+   "option_c": "Helper T lymphocyte binds to the CD4 protein on the non-self organ, secretes cytokines and rejects the organ",
+   "option_d": "Cytotoxic T lymphocyte binds to the CD4 protein on the non-self organ, secretes perforin and rejects the organ",
+   "answer": "B",
+   "explanation": "Cytotoxic T cells bind foreign MHC and release perforin to reject the organ.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2023-U2-Q14",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which statement is not true about self markers?",
+   "option_a": "Self markers are present on the surface of all nucleated body cells",
+   "option_b": "Self markers of the cells from a different organisms are identified as non-antigenic",
+   "option_c": "Major histocompatibility complex protein on the cell surface serve as self markers",
+   "option_d": "Different organisms have distinct self markers which prevent transplantation of tissues",
+   "answer": "D",
+   "explanation": "Differences in self markers cause rejection, so the statement is not true. (Low confidence.)",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2024-MAIN-Q14",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "A situation regarding human’s immune response is given below. After recovering from chicken pox, a person normally has little chance of reinfection. If reinfection still occurs, the symptoms would be very mild. Which statement does not support the above situation?",
+   "option_a": "The secondary immune response is initiated",
+   "option_b": "The memory B cells are stimulated to release antibody rapidly",
+   "option_c": "The cytotoxic T cells are activated rapidly by memory cytotoxic T cells",
+   "option_d": "Macrophages can recognise and engulf the chicken pox virus more quickly",
+   "answer": "D",
+   "explanation": "Macrophages are non-specific and do not respond faster after first infection.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2024-U2-Q13",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which is the reason of a person infected with human immunodeficiency virus (HIV) to be more susceptible to cancer?",
+   "option_a": "The virus reduces the number of helper T cells",
+   "option_b": "The viral RNA integrates with human genome",
+   "option_c": "The virus is able to replicate hundreds of new copies in a few days",
+   "option_d": "The virus has a very high mutation rate and evolves within the body",
+   "answer": "A",
+   "explanation": "HIV reduces helper T cells, weakening tumour surveillance.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2024-U2-Q14",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which is true about humoral immune response?",
+   "option_a": "Destruction of infected cells occurs during the response",
+   "option_b": "Macrophage and TH cell are involved in the response",
+   "option_c": "Production of antigen specific antibody",
+   "option_d": "Production of perforin by Tc cell",
+   "answer": "C",
+   "explanation": "Humoral response produces antigen-specific antibodies.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2025-MAIN-Q13",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Prior to the organ transplant, a procedure of matching the donor’s and the recipient’s major histocompatibility complexes must be done. Which is the purpose of performing the procedure?",
+   "option_a": "To assess the reaction of recipient’s antibody",
+   "option_b": "To ensure the donated organ has less antigens recognised as non-self",
+   "option_c": "To assess the risk of infection in the recipient after the organ transplant",
+   "option_d": "To ensure the cells of the donor have the same proteins as the cells of the recipient",
+   "answer": "B",
+   "explanation": "MHC matching reduces antigens recognised as non-self.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2025-MAIN-Q14",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which is not true about HIV infection?",
+   "option_a": "Cytotoxic T cell decreases",
+   "option_b": "Helper T cell increases",
+   "option_c": "The infection of the brain cells and macrophages",
+   "option_d": "Reverse-transcription of RNA genome to form DNA",
+   "answer": "B",
+   "explanation": "HIV infection decreases helper T cells.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2025-U2-Q12",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The development of adaptive immunity is shown in the diagram below. Which is represented by P and Q?",
+   "option_a": "P: Antigen-presenting cell; Q: Interleukin 1",
+   "option_b": "P: Antigen-presenting cell; Q: Interleukin 2",
+   "option_c": "P: B cell; Q: Interleukin 1",
+   "option_d": "P: B cell; Q: Interleukin 2",
+   "answer": "D",
+   "explanation": "P is the B cell that becomes a plasma cell; helper T cell secretes interleukin 2 (Q).",
+   "image": "STPM-964-2025-U2-Q14.jpg",
+   "alt": "",
+   "src": "STPM-964-2025-U2-Q14",
+   "ans_src": "claude-reasoned"
   }
  ],
  "b14": [
@@ -15565,7 +16733,8 @@
    "answer": "C",
    "explanation": "Anopheles sp.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2013-MAIN-Q14"
   },
   {
    "question": "Which statements are true of cholera? I. It is caused by protozoa II. It is an endemic disease III. It is an intestinal infection disease IV. It is a water-borne and food-borne disease",
@@ -15576,7 +16745,8 @@
    "answer": "D",
    "explanation": "III and IV.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2013-MAIN-Q15"
   },
   {
    "question": "Which are symptoms of cholera? Sweating profusely I.  Diarrhoea II.  Vomiting III. IV.  High body temperature",
@@ -15587,7 +16757,8 @@
    "answer": "A",
    "explanation": "I and II.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2013-U2-Q15"
   },
   {
    "question": "Which statement is not true of the dengue fever?",
@@ -15598,7 +16769,8 @@
    "answer": "B",
    "explanation": "Does not replicate inside erythrocytes.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2014-MAIN-Q14"
   },
   {
    "question": "Which is correct regarding the disease and its infectious agent? Disease",
@@ -15609,7 +16781,8 @@
    "answer": "C",
    "explanation": "Malaria: Protozoa.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2014-U2-Q14"
   },
   {
    "question": "A child has a high fever of 40.5°C, red rashes and low platelet count. The doctor explains that the fever is caused by RNA virus known as",
@@ -15620,7 +16793,8 @@
    "answer": "A",
    "explanation": "Flavivirus.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2015-MAIN-Q14"
   },
   {
    "question": "A person with sickle cell anaemia is",
@@ -15631,7 +16805,8 @@
    "answer": "C",
    "explanation": "Less prone to malaria.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2015-U2-Q15"
   },
   {
    "question": "Which are true about dengue? I.  May cause the leakage of fluid from blood vessels II. The level of platelets in the body decreases III. Shivering and diarrhoea IV. The level of lymphocytes increases",
@@ -15642,7 +16817,8 @@
    "answer": "A",
    "explanation": "I and II.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2016-MAIN-Q14"
   },
   {
    "question": "Which stage of the life cycle of Plasmodium occurs in human’s liver?",
@@ -15653,7 +16829,8 @@
    "answer": "A",
    "explanation": "Sporozoites divide asexually to merozoites.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2016-MAIN-Q15"
   },
   {
    "question": "Which factors are responsible for the resurgence of tuberculosis cases in Malaysia? I.  An increase in the number of vectors II.  An increase in infected migrant workers III.  An increase in drug-resistant forms Mycobacterium IV.  An increase in number of epidermis due to climatic change",
@@ -15664,7 +16841,8 @@
    "answer": "C",
    "explanation": "II and III.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2016-U2-Q15"
   },
   {
    "question": "Which are the symptoms of the first infection of dengue virus? Temperature of the body falls below normal with profuse sweating I.  Body rashes II.  High fever, muscle and joint ashes III.  Haemorrhagic patches in skin, gums and gastrointestinal tract IV.",
@@ -15675,7 +16853,8 @@
    "answer": "A",
    "explanation": "I and II.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2017-MAIN-Q13"
   },
   {
    "question": "Which is the correct sequence of the life cycle of Plasmodium sp.?",
@@ -15686,7 +16865,8 @@
    "answer": "A",
    "explanation": "Sporozoite, merozoite, gametocyte, zygote.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2017-MAIN-Q15"
   },
   {
    "question": "Which are the symptoms of the second infection by a dengue virus of a different strain? I. High fever, muscle and joint aches II. Haemorrhagic patches in skin, gums and the gastrointestinal tract III. Body rashes IV. Very low platelet counts",
@@ -15697,7 +16877,8 @@
    "answer": "D",
    "explanation": "II and IV.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2017-U2-Q14"
   },
   {
    "question": "A group of hostel students fall sick after being infected by E. coli. Which are the possible sources of infection? I.  A teacher who suffers from cholera II.  Bottled reverse osmosis water III.  Unpasteurised fruit juice IV.  Vegetable salad",
@@ -15708,7 +16889,8 @@
    "answer": "D",
    "explanation": "III and IV.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2018-MAIN-Q14"
   },
   {
    "question": "Which statements are true about tuberculosis? I. It is caused by rod-shaped bacteria II. It is caused by comma-shaped bacteria III. The bacteria multiply and secrete neuraminidase IV. The bacteria multiply inside the macrophage and form cavities",
@@ -15719,7 +16901,8 @@
    "answer": "B",
    "explanation": "I and IV.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2018-MAIN-Q15"
   },
   {
    "question": "A disease starts to spread in a crowded and poorly-maintained village situated near a riverbank. The villagers lack the awareness concerning the importance of cleanliness in food handling. The disease quickly becomes an epidemic and spreads to nearby village.",
@@ -15730,7 +16913,8 @@
    "answer": "D",
    "explanation": "Bacteria (cholera).",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2018-U2-Q14"
   },
   {
    "question": "Which is not true about tuberculosis?",
@@ -15741,7 +16925,8 @@
    "answer": "B",
    "explanation": "TB is airborne, not water.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2018-U2-Q15"
   },
   {
    "question": "Which is true about infectious disease?",
@@ -15752,7 +16937,8 @@
    "answer": "C",
    "explanation": "Invade, multiply, some contagious.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2019-U2-Q14"
   },
   {
    "question": "Which actions should be taken to prevent and control dengue? I.  Wears light coloured, long and loose clothing II.  Consumption of preventative drugs III.  Mosquito fogging in the early morning and late evening IV.  Releases sterile female Aedes mosquitoes into the environment",
@@ -15763,7 +16949,8 @@
    "answer": "A",
    "explanation": "I and III.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2019-U2-Q15"
   },
   {
    "question": "Various methods of preventing infectious diseases are given below. I. Eats well cooked food II. Drinks boiled and treated water III. Vaccinates infants and children IV. Covers mouth during sneezing and coughing Which methods are used to prevent cholera?",
@@ -15774,7 +16961,8 @@
    "answer": "A",
    "explanation": "I and II.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2020-MAIN-Q15"
   },
   {
    "question": "Which is the mode of transmission of tuberculosis?",
@@ -15785,7 +16973,8 @@
    "answer": "A",
    "explanation": "Air.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2022-MAIN-Q15"
   },
   {
    "question": "Which are the methods to prevent cholera? Proper sewage treatment and sanitation I.  Vaccination II. Eating nutritious food III.  Remove any stagnant water IV.",
@@ -15796,7 +16985,8 @@
    "answer": "B",
    "explanation": "I and IV.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2022-U2-Q14"
   },
   {
    "question": "Which is not true about the parasite of malaria?",
@@ -15807,7 +16997,8 @@
    "answer": "D",
    "explanation": "Travels to liver, not lungs.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2022-U2-Q15"
   },
   {
    "question": "Which is the sequence of the life cycle of Plasmodium sp.?",
@@ -15818,7 +17009,8 @@
    "answer": "A",
    "explanation": "Sporozoite, merozoite, gametocyte, zygote.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2023-MAIN-Q15"
   },
   {
    "question": "Which is the similarity between cholera and tuberculosis?",
@@ -15829,7 +17021,8 @@
    "answer": "D",
    "explanation": "Both caused by bacteria.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2024-MAIN-Q15"
   },
   {
    "question": "Which stages of the life cycle of Plasmodium occur in the digestive tract of mosquitoes? I. The division of sporozoites asexually to produce merozoites II. The development of merozoites into gametocytes III. Fertilisation of male and female gametes IV. Formation of sporozoites",
@@ -15840,7 +17033,8 @@
    "answer": "D",
    "explanation": "III and IV.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2024-U2-Q15"
   },
   {
    "question": "The symptoms of an infectious disease are given below.   Muscle aches   High fever and shivering   Low level of haemoglobin Which disease could have the above symptoms?",
@@ -15851,7 +17045,8 @@
    "answer": "C",
    "explanation": "Malaria.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2025-MAIN-Q15"
   },
   {
    "question": "The description of infectious diseases are given below. I. Spreads through suspended tiny droplets II.  Causes bladder to release excessive water III. IV. The toxin causes gut lining to be water permeable The infected individual loses excessive chloride ions Which are true about cholera?",
@@ -15862,7 +17057,177 @@
    "answer": "D",
    "explanation": "III and IV.",
    "image": "",
-   "alt": ""
+   "alt": "",
+   "src": "STPM-964-2025-U2-Q15"
+  },
+  {
+   "question": "Which of the following diseases can be cured by using antibiotics?",
+   "option_a": "Small pox and cholera",
+   "option_b": "Cholera and tuberculosis",
+   "option_c": "Dengue fever and tuberculosis",
+   "option_d": "Dengue fever and malaria",
+   "answer": "B",
+   "explanation": "Cholera and tuberculosis are bacterial and treatable with antibiotics.",
+   "image": "",
+   "alt": "",
+   "src": "",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The incubation period of a disease is A the time taken for the patient to recover B the time taken for the body to mount an immune",
+   "option_a": "the time taken for the patient to recover",
+   "option_b": "the time taken for the body to mount an immune response against the disease",
+   "option_c": "the time taken for the pathogen to adapt to the internal environment of the host",
+   "option_d": "the time taken between infection and the appearance of signs and symptoms",
+   "answer": "D",
+   "explanation": "The incubation period is the time between infection and appearance of symptoms.",
+   "image": "",
+   "alt": "",
+   "src": "",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The following measures are used to control disease. Which measure would help prevent which disease?",
+   "option_a": "Malaria: R; Cholera: S; Tuberculosis: P",
+   "option_b": "Malaria: R and S; Cholera: Q; Tuberculosis: P",
+   "option_c": "Malaria: P and Q; Cholera: S; Tuberculosis: Q and R",
+   "option_d": "Malaria: Q and R; Cholera: P and S; Tuberculosis: P and Q",
+   "answer": "A",
+   "explanation": "Malaria: cover water containers (R); cholera: safe drinking water (S); tuberculosis: vaccination (P).",
+   "image": "STPM-ch14-q23.jpg",
+   "alt": "",
+   "src": "",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The diagram below shows some properties of infectious diseases. shows properties of tuberculosis?",
+   "option_a": "Area A",
+   "option_b": "Area B",
+   "option_c": "Area C",
+   "option_d": "Area D",
+   "answer": "C",
+   "explanation": "TB is bacterial, spread by droplets and can be drug resistant: the area common to all three circles.",
+   "image": "STPM-ch14-q25.jpg",
+   "alt": "",
+   "src": "",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which causative agent corresponds to its mode of transmission of the tuberculosis disease correctly? Causative agent Mode of transmission",
+   "option_a": "Causative agent: Bacteria; Mode of transmission: Airborne",
+   "option_b": "Causative agent: Bacteria; Mode of transmission: Waterborne",
+   "option_c": "Causative agent: Virus; Mode of transmission: Airborne",
+   "option_d": "Causative agent: Virus; Mode of transmission: Waterborne",
+   "answer": "A",
+   "explanation": "Tuberculosis is caused by bacteria and spread through the air.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2014-MAIN-Q15",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "A type of microorganism that can cause disease is shown in the diagram below. Which disease is caused by this microorganism?",
+   "option_a": "Cholera",
+   "option_b": "Dengue",
+   "option_c": "Malaria",
+   "option_d": "Tuberculosis",
+   "answer": "D",
+   "explanation": "Rod-shaped bacilli: Mycobacterium tuberculosis.",
+   "image": "STPM-964-2015-MAIN-Q15.jpg",
+   "alt": "",
+   "src": "STPM-964-2015-MAIN-Q15",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Which statements are true about malaria? I. In the gut of a mosquito, zygote of Plasmodium undergoes many divisions to produce sporozoites which will migrate to the salivary gland of the mosquito II. Sporozoites move from the salivary gland of the mosquito into the bloodstream of a human host to complete the sexual cycle III. The chills and fever could occur in an infected person when infected cells burst and release toxin substances into the blood IV. Low platelet count and development of skin rashes are the common symptoms",
+   "option_a": "I and II",
+   "option_b": "I and III",
+   "option_c": "II and IV",
+   "option_d": "III and IV",
+   "answer": "B",
+   "explanation": "Sporozoites form in the mosquito and enter the human bloodstream. (Moderate confidence.)",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2015-U2-Q14",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "A Gram-negative bacterium that may cause an epidemic disease is shown in the diagram below. Which are the symptoms of the disease caused by the bacteria? I. Rashes II. Vomiting III. Severe dehydration IV. Ruptured blood capillary",
+   "option_a": "I and II",
+   "option_b": "I and III",
+   "option_c": "II and III",
+   "option_d": "III and IV",
+   "answer": "C",
+   "explanation": "Vibrio cholerae (Gram-negative) causes vomiting and severe dehydration.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2016-U2-Q07",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The average cases of cholera per 100,000 residents according to states are shown in the table below. Which is best to explain why S and T show higher cases of getting cholera compared to other states?",
+   "option_a": "Lack of proper sewage treatment and sanitation",
+   "option_b": "Poor drainage system and the presence of areas with stagnant water",
+   "option_c": "Overcrowded living conditions",
+   "option_d": "Lack of BCG vaccination to children especially in rural areas",
+   "answer": "A",
+   "explanation": "Lack of sewage treatment and sanitation spreads cholera.",
+   "image": "STPM-964-2017-U2-Q15.jpg",
+   "alt": "",
+   "src": "STPM-964-2017-U2-Q15",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Several infectious diseases and their causal agents are given in table below. Which diseases correspond correctly to their causal agent?",
+   "option_a": "Bacteria: X, Y; Protozoa: Z; Virus: W",
+   "option_b": "Bacteria: Y; Protozoa: X, Z; Virus: W",
+   "option_c": "Bacteria: W; Protozoa: Y; Virus: X, Z",
+   "option_d": "Bacteria: X; Protozoa: W, Z; Virus: Y",
+   "answer": "A",
+   "explanation": "Dengue is viral; cholera and TB are bacterial; malaria is protozoan.",
+   "image": "STPM-964-2019-MAIN-Q15.jpg",
+   "alt": "",
+   "src": "STPM-964-2019-MAIN-Q15",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Some diseases and their causative agents are given in the table below. Disease Causative agent I. Malaria P. Mycobacterium sp. II. Dengue Q. Vibrio sp. III. Cholera R. Plasmodium sp. IV. Tuberculosis S. Flavivirus sp. Which diseases correspond correctly to their causative agents? I II III IV",
+   "option_a": "I: Q; II: S; III: P; IV: R",
+   "option_b": "I: S; II: R; III: Q; IV: P",
+   "option_c": "I: R; II: P; III: S; IV: Q",
+   "option_d": "I: R; II: S; III: Q; IV: P",
+   "answer": "D",
+   "explanation": "Malaria: Plasmodium; dengue: Flavivirus; cholera: Vibrio; TB: Mycobacterium.",
+   "image": "STPM-964-2020-U2-Q14.jpg",
+   "alt": "",
+   "src": "STPM-964-2020-U2-Q14",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "Malaria can be found in tropical and subtropical regions. Which parasite corresponds correctly to its vector and symptoms? Parasite Vector Symptoms",
+   "option_a": "Parasite: Plasmodium vivax; Vector: Aedes sp.; Symptoms: Skin rash, haemorrhagic fever",
+   "option_b": "Parasite: Plasmodium falciparum; Vector: Aedes sp.; Symptoms: Shivering, high fever",
+   "option_c": "Parasite: Plasmodium vivax; Vector: Anopheles sp.; Symptoms: Skin rash, haemorrhagic fever",
+   "option_d": "Parasite: Plasmodium falciparum; Vector: Anopheles sp.; Symptoms: Shivering, high fever",
+   "answer": "D",
+   "explanation": "P. falciparum is spread by Anopheles and causes shivering and high fever.",
+   "image": "",
+   "alt": "",
+   "src": "STPM-964-2021-U2-Q15",
+   "ans_src": "claude-reasoned"
+  },
+  {
+   "question": "The microorganisms that cause an infectious disease are shown in the diagram below. Which infectious disease is caused by the microorganisms?",
+   "option_a": "Dengue",
+   "option_b": "Cholera",
+   "option_c": "Malaria",
+   "option_d": "Tuberculosis",
+   "answer": "D",
+   "explanation": "Rod-shaped bacilli: Mycobacterium tuberculosis.",
+   "image": "STPM-964-2023-U2-Q15.jpg",
+   "alt": "",
+   "src": "STPM-964-2023-U2-Q15",
+   "ans_src": "claude-reasoned"
   }
  ],
  "b02": [
